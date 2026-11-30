@@ -3098,15 +3098,15 @@
   "regime": "KRW_STRENGTH",
   "secondary": "RECESSION_RISK",
   "confidence": 0.4427,
-  "risk_on": -0.2294,
+  "risk_on": -0.2286,
   "coverage": 0.75,
   "weights": {
-   "CASH": 0.2388,
-   "US_EQUITY": 0.2134,
-   "US_TREASURY": 0.1644,
-   "GOLD": 0.1392,
-   "KOREA_EQUITY": 0.0943,
-   "USD": 0.0778,
+   "CASH": 0.2387,
+   "US_EQUITY": 0.2135,
+   "US_TREASURY": 0.1643,
+   "GOLD": 0.1391,
+   "KOREA_EQUITY": 0.0944,
+   "USD": 0.0777,
    "BITCOIN": 0.0722
   },
   "neutral": {
