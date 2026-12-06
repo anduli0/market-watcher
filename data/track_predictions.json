@@ -3254,16 +3254,16 @@
   "regime": "KRW_STRENGTH",
   "secondary": "RECESSION_RISK",
   "confidence": 0.3257,
-  "risk_on": -0.2106,
+  "risk_on": -0.2097,
   "coverage": 0.75,
   "weights": {
-   "CASH": 0.2283,
-   "US_EQUITY": 0.2232,
-   "US_TREASURY": 0.161,
-   "GOLD": 0.1361,
-   "KOREA_EQUITY": 0.0984,
+   "CASH": 0.2282,
+   "US_EQUITY": 0.2234,
+   "US_TREASURY": 0.1609,
+   "GOLD": 0.136,
+   "KOREA_EQUITY": 0.0985,
    "USD": 0.0797,
-   "BITCOIN": 0.0731
+   "BITCOIN": 0.0732
   },
   "neutral": {
    "CASH": 0.1,
