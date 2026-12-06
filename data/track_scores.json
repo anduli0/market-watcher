@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T23:47:02.004709+00:00",
+ "updated_at": "2026-12-06T05:37:37.634834+00:00",
  "summary": {
   "horizon_days": 5,
   "n_predictions": 125,
@@ -7,8 +7,8 @@
   "n_directional": 95,
   "hit_rate": 0.5789,
   "avg_stated_confidence": 0.5881,
-  "avg_excess_pct": -0.068,
-  "cum_excess_pct": -6.388,
+  "avg_excess_pct": -0.069,
+  "cum_excess_pct": -6.495,
   "updated_at": null
  },
  "scores": [
@@ -17,10 +17,10 @@
    "regime": "US_TECH_LEADERSHIP",
    "risk_on": 0.074,
    "confidence": 0.6857,
-   "portfolio_return_pct": -0.797,
-   "neutral_return_pct": -0.564,
-   "excess_pct": -0.233,
-   "risk_spread_pct": 0.084,
+   "portfolio_return_pct": -0.79,
+   "neutral_return_pct": -0.554,
+   "excess_pct": -0.236,
+   "risk_spread_pct": 0.126,
    "hit": true
   },
   {
@@ -28,10 +28,10 @@
    "regime": "US_TECH_LEADERSHIP",
    "risk_on": 0.0742,
    "confidence": 0.6877,
-   "portfolio_return_pct": -0.8,
-   "neutral_return_pct": -0.564,
-   "excess_pct": -0.236,
-   "risk_spread_pct": 0.084,
+   "portfolio_return_pct": -0.793,
+   "neutral_return_pct": -0.554,
+   "excess_pct": -0.239,
+   "risk_spread_pct": 0.126,
    "hit": true
   },
   {
@@ -39,10 +39,10 @@
    "regime": "US_TECH_LEADERSHIP",
    "risk_on": 0.0711,
    "confidence": 0.66,
-   "portfolio_return_pct": -0.79,
-   "neutral_return_pct": -0.564,
-   "excess_pct": -0.226,
-   "risk_spread_pct": 0.084,
+   "portfolio_return_pct": -0.783,
+   "neutral_return_pct": -0.554,
+   "excess_pct": -0.229,
+   "risk_spread_pct": 0.126,
    "hit": true
   },
   {
@@ -50,10 +50,10 @@
    "regime": "RECESSION_RISK",
    "risk_on": -0.2879,
    "confidence": 0.5949,
-   "portfolio_return_pct": -0.723,
-   "neutral_return_pct": -0.564,
-   "excess_pct": -0.159,
-   "risk_spread_pct": 0.084,
+   "portfolio_return_pct": -0.717,
+   "neutral_return_pct": -0.554,
+   "excess_pct": -0.163,
+   "risk_spread_pct": 0.126,
    "hit": false
   },
   {
@@ -61,10 +61,10 @@
    "regime": "RECESSION_RISK",
    "risk_on": -0.2874,
    "confidence": 0.5941,
-   "portfolio_return_pct": -0.722,
-   "neutral_return_pct": -0.564,
-   "excess_pct": -0.158,
-   "risk_spread_pct": 0.084,
+   "portfolio_return_pct": -0.717,
+   "neutral_return_pct": -0.554,
+   "excess_pct": -0.163,
+   "risk_spread_pct": 0.126,
    "hit": false
   },
   {
@@ -72,10 +72,10 @@
    "regime": "RECESSION_RISK",
    "risk_on": -0.2877,
    "confidence": 0.5946,
-   "portfolio_return_pct": -0.722,
-   "neutral_return_pct": -0.564,
-   "excess_pct": -0.158,
-   "risk_spread_pct": 0.084,
+   "portfolio_return_pct": -0.717,
+   "neutral_return_pct": -0.554,
+   "excess_pct": -0.163,
+   "risk_spread_pct": 0.126,
    "hit": false
   },
   {
@@ -83,10 +83,10 @@
    "regime": "RECESSION_RISK",
    "risk_on": -0.2883,
    "confidence": 0.5955,
-   "portfolio_return_pct": -0.723,
-   "neutral_return_pct": -0.564,
-   "excess_pct": -0.159,
-   "risk_spread_pct": 0.084,
+   "portfolio_return_pct": -0.717,
+   "neutral_return_pct": -0.554,
+   "excess_pct": -0.163,
+   "risk_spread_pct": 0.126,
    "hit": false
   },
   {
@@ -94,10 +94,10 @@
    "regime": "US_TECH_LEADERSHIP",
    "risk_on": 0.067,
    "confidence": 0.5782,
-   "portfolio_return_pct": -0.857,
-   "neutral_return_pct": -0.564,
-   "excess_pct": -0.293,
-   "risk_spread_pct": 0.084,
+   "portfolio_return_pct": -0.849,
+   "neutral_return_pct": -0.554,
+   "excess_pct": -0.295,
+   "risk_spread_pct": 0.126,
    "hit": true
   },
   {
@@ -105,10 +105,10 @@
    "regime": "US_TECH_LEADERSHIP",
    "risk_on": 0.067,
    "confidence": 0.5786,
-   "portfolio_return_pct": -0.857,
-   "neutral_return_pct": -0.564,
-   "excess_pct": -0.293,
-   "risk_spread_pct": 0.084,
+   "portfolio_return_pct": -0.849,
+   "neutral_return_pct": -0.554,
+   "excess_pct": -0.295,
+   "risk_spread_pct": 0.126,
    "hit": true
   },
   {
@@ -116,10 +116,10 @@
    "regime": "US_TECH_LEADERSHIP",
    "risk_on": 0.0721,
    "confidence": 0.6469,
-   "portfolio_return_pct": -0.796,
-   "neutral_return_pct": -0.564,
-   "excess_pct": -0.232,
-   "risk_spread_pct": 0.084,
+   "portfolio_return_pct": -0.788,
+   "neutral_return_pct": -0.554,
+   "excess_pct": -0.234,
+   "risk_spread_pct": 0.126,
    "hit": true
   },
   {
@@ -127,10 +127,10 @@
    "regime": "US_TECH_LEADERSHIP",
    "risk_on": 0.0704,
    "confidence": 0.6082,
-   "portfolio_return_pct": -0.793,
-   "neutral_return_pct": -0.564,
-   "excess_pct": -0.229,
-   "risk_spread_pct": 0.084,
+   "portfolio_return_pct": -0.786,
+   "neutral_return_pct": -0.554,
+   "excess_pct": -0.232,
+   "risk_spread_pct": 0.126,
    "hit": true
   },
   {
@@ -138,10 +138,10 @@
    "regime": "US_TECH_LEADERSHIP",
    "risk_on": 0.069,
    "confidence": 0.5723,
-   "portfolio_return_pct": -0.784,
-   "neutral_return_pct": -0.564,
-   "excess_pct": -0.219,
-   "risk_spread_pct": 0.084,
+   "portfolio_return_pct": -0.776,
+   "neutral_return_pct": -0.554,
+   "excess_pct": -0.222,
+   "risk_spread_pct": 0.126,
    "hit": true
   },
   {
@@ -149,10 +149,10 @@
    "regime": "US_TECH_LEADERSHIP",
    "risk_on": 0.0689,
    "confidence": 0.5718,
-   "portfolio_return_pct": -0.783,
-   "neutral_return_pct": -0.564,
-   "excess_pct": -0.219,
-   "risk_spread_pct": 0.084,
+   "portfolio_return_pct": -0.775,
+   "neutral_return_pct": -0.554,
+   "excess_pct": -0.221,
+   "risk_spread_pct": 0.126,
    "hit": true
   },
   {
@@ -160,10 +160,10 @@
    "regime": "US_TECH_LEADERSHIP",
    "risk_on": 0.0691,
    "confidence": 0.5725,
-   "portfolio_return_pct": -0.785,
-   "neutral_return_pct": -0.564,
-   "excess_pct": -0.221,
-   "risk_spread_pct": 0.084,
+   "portfolio_return_pct": -0.777,
+   "neutral_return_pct": -0.554,
+   "excess_pct": -0.223,
+   "risk_spread_pct": 0.126,
    "hit": true
   },
   {
@@ -171,10 +171,10 @@
    "regime": "US_TECH_LEADERSHIP",
    "risk_on": 0.0688,
    "confidence": 0.5706,
-   "portfolio_return_pct": -0.782,
-   "neutral_return_pct": -0.564,
-   "excess_pct": -0.218,
-   "risk_spread_pct": 0.084,
+   "portfolio_return_pct": -0.775,
+   "neutral_return_pct": -0.554,
+   "excess_pct": -0.221,
+   "risk_spread_pct": 0.126,
    "hit": true
   },
   {
@@ -182,10 +182,10 @@
    "regime": "US_TECH_LEADERSHIP",
    "risk_on": 0.069,
    "confidence": 0.5745,
-   "portfolio_return_pct": -0.78,
-   "neutral_return_pct": -0.564,
-   "excess_pct": -0.216,
-   "risk_spread_pct": 0.084,
+   "portfolio_return_pct": -0.772,
+   "neutral_return_pct": -0.554,
+   "excess_pct": -0.218,
+   "risk_spread_pct": 0.126,
    "hit": true
   },
   {
@@ -193,10 +193,10 @@
    "regime": "US_TECH_LEADERSHIP",
    "risk_on": 0.0692,
    "confidence": 0.5881,
-   "portfolio_return_pct": -0.788,
-   "neutral_return_pct": -0.564,
-   "excess_pct": -0.224,
-   "risk_spread_pct": 0.084,
+   "portfolio_return_pct": -0.781,
+   "neutral_return_pct": -0.554,
+   "excess_pct": -0.227,
+   "risk_spread_pct": 0.126,
    "hit": true
   },
   {
@@ -204,10 +204,10 @@
    "regime": "US_TECH_LEADERSHIP",
    "risk_on": 0.0696,
    "confidence": 0.5888,
-   "portfolio_return_pct": -0.79,
-   "neutral_return_pct": -0.564,
-   "excess_pct": -0.226,
-   "risk_spread_pct": 0.084,
+   "portfolio_return_pct": -0.783,
+   "neutral_return_pct": -0.554,
+   "excess_pct": -0.229,
+   "risk_spread_pct": 0.126,
    "hit": true
   },
   {
@@ -215,10 +215,10 @@
    "regime": "US_TECH_LEADERSHIP",
    "risk_on": 0.0682,
    "confidence": 0.5595,
-   "portfolio_return_pct": -0.793,
-   "neutral_return_pct": -0.564,
-   "excess_pct": -0.229,
-   "risk_spread_pct": 0.084,
+   "portfolio_return_pct": -0.785,
+   "neutral_return_pct": -0.554,
+   "excess_pct": -0.231,
+   "risk_spread_pct": 0.126,
    "hit": true
   },
   {
@@ -226,10 +226,10 @@
    "regime": "US_TECH_LEADERSHIP",
    "risk_on": 0.0683,
    "confidence": 0.5601,
-   "portfolio_return_pct": -0.788,
-   "neutral_return_pct": -0.564,
-   "excess_pct": -0.224,
-   "risk_spread_pct": 0.084,
+   "portfolio_return_pct": -0.78,
+   "neutral_return_pct": -0.554,
+   "excess_pct": -0.226,
+   "risk_spread_pct": 0.126,
    "hit": true
   },
   {
@@ -237,10 +237,10 @@
    "regime": "US_TECH_LEADERSHIP",
    "risk_on": 0.0697,
    "confidence": 0.5915,
-   "portfolio_return_pct": -0.789,
-   "neutral_return_pct": -0.564,
-   "excess_pct": -0.225,
-   "risk_spread_pct": 0.084,
+   "portfolio_return_pct": -0.781,
+   "neutral_return_pct": -0.554,
+   "excess_pct": -0.227,
+   "risk_spread_pct": 0.126,
    "hit": true
   },
   {
@@ -248,10 +248,10 @@
    "regime": "US_TECH_LEADERSHIP",
    "risk_on": 0.0652,
    "confidence": 0.4884,
-   "portfolio_return_pct": -0.778,
-   "neutral_return_pct": -0.564,
-   "excess_pct": -0.214,
-   "risk_spread_pct": 0.084,
+   "portfolio_return_pct": -0.77,
+   "neutral_return_pct": -0.554,
+   "excess_pct": -0.216,
+   "risk_spread_pct": 0.126,
    "hit": true
   },
   {
@@ -259,10 +259,10 @@
    "regime": "US_TECH_LEADERSHIP",
    "risk_on": 0.1819,
    "confidence": 0.5837,
-   "portfolio_return_pct": -0.615,
-   "neutral_return_pct": -0.564,
-   "excess_pct": -0.051,
-   "risk_spread_pct": 0.084,
+   "portfolio_return_pct": -0.607,
+   "neutral_return_pct": -0.554,
+   "excess_pct": -0.053,
+   "risk_spread_pct": 0.126,
    "hit": true
   },
   {
@@ -270,10 +270,10 @@
    "regime": "US_TECH_LEADERSHIP",
    "risk_on": 0.0635,
    "confidence": 0.4505,
-   "portfolio_return_pct": -0.773,
-   "neutral_return_pct": -0.564,
-   "excess_pct": -0.209,
-   "risk_spread_pct": 0.084,
+   "portfolio_return_pct": -0.765,
+   "neutral_return_pct": -0.554,
+   "excess_pct": -0.211,
+   "risk_spread_pct": 0.126,
    "hit": true
   },
   {
@@ -281,10 +281,10 @@
    "regime": "US_TECH_LEADERSHIP",
    "risk_on": 0.0646,
    "confidence": 0.4735,
-   "portfolio_return_pct": -0.774,
-   "neutral_return_pct": -0.564,
-   "excess_pct": -0.21,
-   "risk_spread_pct": 0.084,
+   "portfolio_return_pct": -0.766,
+   "neutral_return_pct": -0.554,
+   "excess_pct": -0.212,
+   "risk_spread_pct": 0.126,
    "hit": true
   },
   {
@@ -292,10 +292,10 @@
    "regime": "US_TECH_LEADERSHIP",
    "risk_on": 0.0667,
    "confidence": 0.5242,
-   "portfolio_return_pct": -0.78,
-   "neutral_return_pct": -0.564,
-   "excess_pct": -0.216,
-   "risk_spread_pct": 0.084,
+   "portfolio_return_pct": -0.772,
+   "neutral_return_pct": -0.554,
+   "excess_pct": -0.218,
+   "risk_spread_pct": 0.126,
    "hit": true
   },
   {
@@ -303,10 +303,10 @@
    "regime": "US_TECH_LEADERSHIP",
    "risk_on": 0.0846,
    "confidence": 0.4964,
-   "portfolio_return_pct": -0.784,
-   "neutral_return_pct": -0.564,
-   "excess_pct": -0.219,
-   "risk_spread_pct": 0.084,
+   "portfolio_return_pct": -0.776,
+   "neutral_return_pct": -0.554,
+   "excess_pct": -0.222,
+   "risk_spread_pct": 0.126,
    "hit": true
   },
   {
@@ -314,10 +314,10 @@
    "regime": "US_TECH_LEADERSHIP",
    "risk_on": 0.0649,
    "confidence": 0.4915,
-   "portfolio_return_pct": -0.774,
-   "neutral_return_pct": -0.564,
-   "excess_pct": -0.21,
-   "risk_spread_pct": 0.084,
+   "portfolio_return_pct": -0.766,
+   "neutral_return_pct": -0.554,
+   "excess_pct": -0.212,
+   "risk_spread_pct": 0.126,
    "hit": true
   },
   {
@@ -325,10 +325,10 @@
    "regime": "US_TECH_LEADERSHIP",
    "risk_on": 0.1828,
    "confidence": 0.599,
-   "portfolio_return_pct": -0.613,
-   "neutral_return_pct": -0.564,
-   "excess_pct": -0.049,
-   "risk_spread_pct": 0.084,
+   "portfolio_return_pct": -0.605,
+   "neutral_return_pct": -0.554,
+   "excess_pct": -0.051,
+   "risk_spread_pct": 0.126,
    "hit": true
   },
   {
@@ -336,10 +336,10 @@
    "regime": "US_TECH_LEADERSHIP",
    "risk_on": 0.0686,
    "confidence": 0.5676,
-   "portfolio_return_pct": -0.786,
-   "neutral_return_pct": -0.564,
-   "excess_pct": -0.222,
-   "risk_spread_pct": 0.084,
+   "portfolio_return_pct": -0.779,
+   "neutral_return_pct": -0.554,
+   "excess_pct": -0.225,
+   "risk_spread_pct": 0.126,
    "hit": true
   },
   {
@@ -347,10 +347,10 @@
    "regime": "US_TECH_LEADERSHIP",
    "risk_on": 0.1891,
    "confidence": 0.6518,
-   "portfolio_return_pct": -0.618,
-   "neutral_return_pct": -0.564,
-   "excess_pct": -0.053,
-   "risk_spread_pct": 0.084,
+   "portfolio_return_pct": -0.61,
+   "neutral_return_pct": -0.554,
+   "excess_pct": -0.056,
+   "risk_spread_pct": 0.126,
    "hit": true
   },
   {
@@ -358,10 +358,10 @@
    "regime": "US_TECH_LEADERSHIP",
    "risk_on": 0.3349,
    "confidence": 0.5305,
-   "portfolio_return_pct": -0.341,
-   "neutral_return_pct": -0.564,
-   "excess_pct": 0.223,
-   "risk_spread_pct": 0.084,
+   "portfolio_return_pct": -0.333,
+   "neutral_return_pct": -0.554,
+   "excess_pct": 0.221,
+   "risk_spread_pct": 0.126,
    "hit": true
   },
   {
@@ -369,10 +369,10 @@
    "regime": "US_TECH_LEADERSHIP",
    "risk_on": 0.3275,
    "confidence": 0.5212,
-   "portfolio_return_pct": -0.338,
-   "neutral_return_pct": -0.564,
-   "excess_pct": 0.226,
-   "risk_spread_pct": 0.084,
+   "portfolio_return_pct": -0.33,
+   "neutral_return_pct": -0.554,
+   "excess_pct": 0.224,
+   "risk_spread_pct": 0.126,
    "hit": true
   },
   {
@@ -380,10 +380,10 @@
    "regime": "US_TECH_LEADERSHIP",
    "risk_on": 0.3337,
    "confidence": 0.5296,
-   "portfolio_return_pct": -0.341,
-   "neutral_return_pct": -0.564,
-   "excess_pct": 0.223,
-   "risk_spread_pct": 0.084,
+   "portfolio_return_pct": -0.333,
+   "neutral_return_pct": -0.554,
+   "excess_pct": 0.221,
+   "risk_spread_pct": 0.126,
    "hit": true
   },
   {
@@ -391,10 +391,10 @@
    "regime": "US_TECH_LEADERSHIP",
    "risk_on": 0.1848,
    "confidence": 0.621,
-   "portfolio_return_pct": -0.612,
-   "neutral_return_pct": -0.564,
-   "excess_pct": -0.048,
-   "risk_spread_pct": 0.084,
+   "portfolio_return_pct": -0.604,
+   "neutral_return_pct": -0.554,
+   "excess_pct": -0.05,
+   "risk_spread_pct": 0.126,
    "hit": true
   },
   {
@@ -402,10 +402,10 @@
    "regime": "US_TECH_LEADERSHIP",
    "risk_on": 0.3488,
    "confidence": 0.5912,
-   "portfolio_return_pct": -0.334,
-   "neutral_return_pct": -0.564,
-   "excess_pct": 0.23,
-   "risk_spread_pct": 0.084,
+   "portfolio_return_pct": -0.326,
+   "neutral_return_pct": -0.554,
+   "excess_pct": 0.228,
+   "risk_spread_pct": 0.126,
    "hit": true
   },
   {
@@ -413,10 +413,10 @@
    "regime": "US_TECH_LEADERSHIP",
    "risk_on": 0.3486,
    "confidence": 0.6,
-   "portfolio_return_pct": -0.331,
-   "neutral_return_pct": -0.564,
-   "excess_pct": 0.233,
-   "risk_spread_pct": 0.084,
+   "portfolio_return_pct": -0.323,
+   "neutral_return_pct": -0.554,
+   "excess_pct": 0.231,
+   "risk_spread_pct": 0.126,
    "hit": true
   },
   {
@@ -424,10 +424,10 @@
    "regime": "US_TECH_LEADERSHIP",
    "risk_on": 0.3388,
    "confidence": 0.6084,
-   "portfolio_return_pct": -0.328,
-   "neutral_return_pct": -0.564,
-   "excess_pct": 0.236,
-   "risk_spread_pct": 0.084,
+   "portfolio_return_pct": -0.32,
+   "neutral_return_pct": -0.554,
+   "excess_pct": 0.234,
+   "risk_spread_pct": 0.126,
    "hit": true
   },
   {
@@ -435,10 +435,10 @@
    "regime": "US_TECH_LEADERSHIP",
    "risk_on": 0.1931,
    "confidence": 0.6821,
-   "portfolio_return_pct": -0.619,
-   "neutral_return_pct": -0.564,
-   "excess_pct": -0.055,
-   "risk_spread_pct": 0.084,
+   "portfolio_return_pct": -0.612,
+   "neutral_return_pct": -0.554,
+   "excess_pct": -0.057,
+   "risk_spread_pct": 0.126,
    "hit": true
   },
   {
@@ -446,10 +446,10 @@
    "regime": "US_TECH_LEADERSHIP",
    "risk_on": 0.3529,
    "confidence": 0.6192,
-   "portfolio_return_pct": -0.326,
-   "neutral_return_pct": -0.564,
-   "excess_pct": 0.238,
-   "risk_spread_pct": 0.084,
+   "portfolio_return_pct": -0.318,
+   "neutral_return_pct": -0.554,
+   "excess_pct": 0.236,
+   "risk_spread_pct": 0.126,
    "hit": true
   },
   {
@@ -457,10 +457,10 @@
    "regime": "US_TECH_LEADERSHIP",
    "risk_on": 0.3556,
    "confidence": 0.6331,
-   "portfolio_return_pct": -0.326,
-   "neutral_return_pct": -0.564,
-   "excess_pct": 0.238,
-   "risk_spread_pct": 0.084,
+   "portfolio_return_pct": -0.318,
+   "neutral_return_pct": -0.554,
+   "excess_pct": 0.236,
+   "risk_spread_pct": 0.126,
    "hit": true
   },
   {
@@ -468,10 +468,10 @@
    "regime": "US_TECH_LEADERSHIP",
    "risk_on": 0.3495,
    "confidence": 0.6288,
-   "portfolio_return_pct": -0.324,
-   "neutral_return_pct": -0.564,
-   "excess_pct": 0.24,
-   "risk_spread_pct": 0.084,
+   "portfolio_return_pct": -0.316,
+   "neutral_return_pct": -0.554,
+   "excess_pct": 0.238,
+   "risk_spread_pct": 0.126,
    "hit": true
   },
   {
@@ -479,10 +479,10 @@
    "regime": "US_TECH_LEADERSHIP",
    "risk_on": 0.353,
    "confidence": 0.628,
-   "portfolio_return_pct": -0.324,
-   "neutral_return_pct": -0.564,
-   "excess_pct": 0.241,
-   "risk_spread_pct": 0.084,
+   "portfolio_return_pct": -0.316,
+   "neutral_return_pct": -0.554,
+   "excess_pct": 0.238,
+   "risk_spread_pct": 0.126,
    "hit": true
   },
   {
@@ -490,10 +490,10 @@
    "regime": "US_TECH_LEADERSHIP",
    "risk_on": 0.0744,
    "confidence": 0.6918,
-   "portfolio_return_pct": -0.803,
-   "neutral_return_pct": -0.564,
-   "excess_pct": -0.239,
-   "risk_spread_pct": 0.084,
+   "portfolio_return_pct": -0.796,
+   "neutral_return_pct": -0.554,
+   "excess_pct": -0.242,
+   "risk_spread_pct": 0.126,
    "hit": true
   },
   {
@@ -501,10 +501,10 @@
    "regime": "US_TECH_LEADERSHIP",
    "risk_on": 0.3611,
    "confidence": 0.6721,
-   "portfolio_return_pct": -0.317,
-   "neutral_return_pct": -0.564,
-   "excess_pct": 0.247,
-   "risk_spread_pct": 0.084,
+   "portfolio_return_pct": -0.309,
+   "neutral_return_pct": -0.554,
+   "excess_pct": 0.245,
+   "risk_spread_pct": 0.126,
    "hit": true
   },
   {
@@ -512,10 +512,10 @@
    "regime": "US_TECH_LEADERSHIP",
    "risk_on": 0.1971,
    "confidence": 0.719,
-   "portfolio_return_pct": -1.598,
-   "neutral_return_pct": -1.731,
-   "excess_pct": 0.132,
-   "risk_spread_pct": -2.508,
+   "portfolio_return_pct": -1.59,
+   "neutral_return_pct": -1.721,
+   "excess_pct": 0.13,
+   "risk_spread_pct": -2.466,
    "hit": false
   },
   {
