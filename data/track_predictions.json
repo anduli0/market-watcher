@@ -3254,13 +3254,13 @@
   "regime": "KOREA_DECOUPLING",
   "secondary": "KRW_STRENGTH",
   "confidence": 0.4785,
-  "risk_on": -0.0555,
+  "risk_on": -0.0552,
   "coverage": 0.75,
   "weights": {
-   "KOREA_EQUITY": 0.2227,
+   "KOREA_EQUITY": 0.2228,
    "US_EQUITY": 0.2101,
    "CASH": 0.207,
-   "US_TREASURY": 0.1235,
+   "US_TREASURY": 0.1234,
    "GOLD": 0.1033,
    "BITCOIN": 0.0744,
    "USD": 0.059
