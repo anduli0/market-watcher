@@ -3274,5 +3274,31 @@
    "BITCOIN": 0.08,
    "USD": 0.1
   }
+ },
+ "2026-12-08": {
+  "date": "2026-12-08",
+  "regime": "KRW_STRENGTH",
+  "secondary": "RECESSION_RISK",
+  "confidence": 0.4024,
+  "risk_on": -0.2226,
+  "coverage": 0.75,
+  "weights": {
+   "CASH": 0.2352,
+   "US_EQUITY": 0.2168,
+   "US_TREASURY": 0.1632,
+   "GOLD": 0.1381,
+   "KOREA_EQUITY": 0.0957,
+   "USD": 0.0784,
+   "BITCOIN": 0.0725
+  },
+  "neutral": {
+   "CASH": 0.1,
+   "US_EQUITY": 0.35,
+   "US_TREASURY": 0.12,
+   "GOLD": 0.1,
+   "KOREA_EQUITY": 0.15,
+   "USD": 0.1,
+   "BITCOIN": 0.08
+  }
  }
 }
