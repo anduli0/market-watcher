@@ -4,74 +4,74 @@
   "model": "claude-sonnet-4-6",
   "broker": "paper",
   "live_trading": false,
-  "spot": 1342.75,
-  "realized_vol_krw": 6.243,
-  "data_last_collected": "2026-11-10T18:45:32.414039",
+  "spot": 1319.7099609375,
+  "realized_vol_krw": 7.483,
+  "data_last_collected": "2026-12-08T14:59:04.906147",
   "agent_count": 23
  },
  "/api/forecast": {
   "horizons": {
    "1w": {
-    "published_delta_krw": -12.0,
-    "implied_rate": 1328.38,
+    "published_delta_krw": -10.0,
+    "implied_rate": 1308.38,
     "confidence": 0.62,
     "signal": "krw_strong",
     "unchanged_streak_days": 1,
-    "spot_at_run": 1340.3800048828125,
-    "target_date": "2026-11-10",
+    "spot_at_run": 1318.3800048828125,
+    "target_date": "2026-12-08",
     "change_justification": null
    },
    "1m": {
-    "published_delta_krw": -26.0,
-    "implied_rate": 1314.38,
-    "confidence": 0.578,
+    "published_delta_krw": -25.0,
+    "implied_rate": 1293.38,
+    "confidence": 0.733,
     "signal": "krw_strong",
-    "unchanged_streak_days": 2,
-    "spot_at_run": 1340.3800048828125,
-    "target_date": "2026-11-10",
+    "unchanged_streak_days": 1,
+    "spot_at_run": 1318.3800048828125,
+    "target_date": "2026-12-08",
     "change_justification": null
    },
    "3m": {
-    "published_delta_krw": -70.0,
-    "implied_rate": 1270.38,
-    "confidence": 0.296,
-    "signal": "krw_strong",
-    "unchanged_streak_days": 1,
-    "spot_at_run": 1340.3800048828125,
-    "target_date": "2026-11-10",
-    "change_justification": null
-   },
-   "12m": {
-    "published_delta_krw": -19.0,
-    "implied_rate": 1321.38,
-    "confidence": 0.594,
+    "published_delta_krw": -69.0,
+    "implied_rate": 1249.38,
+    "confidence": 0.32,
     "signal": "krw_strong",
     "unchanged_streak_days": 0,
-    "spot_at_run": 1340.3800048828125,
-    "target_date": "2026-11-10",
-    "change_justification": "미-한 10년물 금리차가 +0.46pp로 급격히 축소되며 달러 캐리 인센티브가 약화된 가운데, USD/KRW 1340원 수준이 IMF REER/BEER 적정가치(1270~1290원)를 크게 상회한다는 고평가 인식과 한국 기재부·한은 총재의 원화 저평가 구두 개입이 맞물려 원화 강세 압력이 강화되었습니다. 이에 따라 12개월 예측치가 -12원에서 -19원으로 하향 조정되어 원화 강세 방향성이 더욱 뚜렷해졌습니다."
+    "spot_at_run": 1318.3800048828125,
+    "target_date": "2026-12-08",
+    "change_justification": "반도체 수출 호조에 따른 달러 공급 증가와 USD/CNY 안정세가 원화 강세 압력을 지지하는 가운데, 연준 금리동결(3.89%) 환경에서 달러 약세 기조가 유지되고 있습니다. 다만 예측치가 -70원에서 -69원으로 소폭 조정된 것은 원화 강세 모멘텀이 미미하게 완화되었음을 반영하며, 단기적 불확실성 증가가 반영된 것입니다."
+   },
+   "12m": {
+    "published_delta_krw": -12.0,
+    "implied_rate": 1306.38,
+    "confidence": 0.475,
+    "signal": "krw_strong",
+    "unchanged_streak_days": 0,
+    "spot_at_run": 1318.3800048828125,
+    "target_date": "2026-12-08",
+    "change_justification": "12개월 예측이 -14.0원에서 -12.0원으로 조정된 것은 원화 강세 기대가 소폭 완화되었음을 의미하며, 이는 Fed 동결 장기화 가능성과 달러 스마일 효과로 인해 USD가 예상보다 견조하게 유지될 수 있다는 점이 반영된 결과입니다. 반도체(HBM/AI DRAM) 수출 호조와 GSDEER 기준 원화 저평가(현물 1,318 vs 적정가치 ~1,240~1,260)라는 원화 강세 드라이버는 여전히 유효하나, 그 강도가 다소 희석되면서 목표값이 소폭 상향 조정되었습니다."
    }
   },
-  "report_ko": "## USD/KRW 최종 오케스트레이터 리포트 (기준 스팟: 1,340.38)\n\n---\n\n### **전망 요약**\n\n전 호라이즌에 걸쳐 KRW 완만한 강세 경로가 도출되었다. 1주 후 -8.0원(≈1,332), 1개월 후 -17.5원(≈1,323), 3개월 후 -32.0원(≈1,308), 12개월 후 -50.0원(≈1,290)이며 신뢰도는 각각 0.62·0.61·0.58·0.54이다. 단기(1w·1m)는 금리차 압축과 리스크온이 모멘텀을 주도하여 강세 신호가 가장 선명하다. 중기(3m)는 BoP 구조와 PPP 복귀가 가세하되, 데스크 구조 전제인 '경상흑자의 환류 갭'이 강세 폭을 제한한다. 장기(12m)는 공정가치(1,270~1,310) 수렴 압력이 존재하나, 해외투자 급증에 따른 달러 수요 비대칭과 미국 현지 재투자 구조가 복귀 속도를 제약하며 불확실성이 가장 크다.\n\n---\n\n### **핵심 동인**\n\n**① 금리차 급압축(원화 강세 방향):** US-KR 10Y 스프레드가 +0.46pp로 급격히 좁혀지면서 달러 캐리 메리트가 사실상 소멸했다. 단기 외국인 채권·주식 순매수 유입 가능성이 높아져 1w·1m 원화 지지의 최대 동인이다.\n\n**② 당국 구두개입 및 정책 스탠스(원화 강세 방향):** BOK 이창용 총재의 원화 저평가 발언과 기재부의 1,340선 방어 의지가 단기 추가 약세 가능성에 상단 저항선을 형성한다. EUR/USD 1.11대 유지로 DXY 추가 상승 압력이 제한된다는 점도 가세한다.\n\n**③ 글로벌 리스크온(원화 강세 방향):** VIX ~20.8, S&P 사상 최고권, USD/CNY 6.65 위안 강세 등 EM 통화 전반을 지지하는 환경이 형성되어 있다. CNY 강세는 아시아 통화 전반의 동반 강세를 견인하는 경로로 작동한다.\n\n**④ 경상흑자 환류 갭(원화 약세 압력 — 구조적 완충):** 삼성전자·SK하이닉스 등 주요 수출기업의 미국 현지 팹·AI 투자 재투자, 2025년 해외증권투자 1,403억$(GDP 대비 7.5%) 급증으로 장부상 흑자가 실제 외환 공급으로 전환되지 않는 구조가 고착화되고 있다. 이는 중·장기 원화 강세 폭을 절제하는 핵심 역풍이다.\n\n---\n\n### **섹터 이견과 가중**\n\n학계는 IMF REER/BEER 공정가치(1,270~1,290) 대비 현 스팟의 고평가를 근거로 장기 복귀를 강하게 주장(-33/-50원)하되, Academic_FX 에이전트는 UIP 잔차·리스크 프리미엄 지속을 이유로 보수적 입장을 견지했다. 퍼블릭은 당국 개입·금리차·DXY 경로 등 정책 변수를 중심으로 전 호라이즌에서 가장 신중한 수치(-27/-50원)를 제시했으며, Fed_Policy 에이전트만 DXY 100 돌파 리스크로 1w 거의 중립을 주장했다. 프라이빗은 단기 수급·모멘텀·캐리 소멸에 가장 민감하게 반응해 1w·1m 추정치(-8/-18원)가 가장 선명했고, 3m 이후는 CNY_Asia_EM(-45~-70원) 대 Technical_Flow(-10~-30원)의 내부 이견이 컸다.\n\n수석 조정 결과: **1w·1m**는 프라이빗·퍼블릭에 60% 가중(단기 가격 신호·수급 우위). **3m**는 학계·프라이빗 50% + 퍼블릭 30% + 구조 전제 20%(환류 갭 반영해 프라이빗 -35원보다 소폭 보수화). **12m**는 세 섹터가 거의 수렴(-50~-52원)하나 데스크 구조 전제(달러 수요 비대칭)를 감안해 -50원으로 하방 절제, 신뢰도 최저 설정.\n\n---\n\n### **트레이딩 함의**\n\n**포지션 방향:** 전 구간 KRW 롱(USD/KRW 숏) 기조를 유지한다. 단기(1w~1m)가 신뢰도·방향성 모두 가장 선명하므로 사이즈 집중 구간이다.\n\n**진입 레벨:** 스팟 1,340~1,345 구간을 숏 진입 적정 범위로 본다. 1,350 돌파 시 비선형 당국 개입 가능성이 높아 추격 숏 금지.\n\n**목표 레벨:** 1w 1,332 / 1m 1,323 / 3m 1,308. 3m 목표 도달 후에는 사이즈를 50% 축소하고 12m 1,290을 차익 실현 구간으로 열어둔다.\n\n**사이즈 톤:** 단기 미디엄, 중·장기 스몰. 신뢰도 0.54~0.62 대역으로 풀 사이즈 집중 불가.\n\n**무효화 시나리오:** ① DXY 102 상향 돌파·Fed 매파 서프라이즈로 스팟이 1,355를 종가 기준 돌파 시 1w 숏 청산. ② 미중 무역 갈등 재점화·VIX 30 이상 급등 시 EM 통화 전반 약세로 전략 재검토.\n\n---\n\n### **리스크·관전 포인트**\n\n**① Fed 불확실성 및 DXY 100 돌파 압력:** DXY가 100선을 상향 이탈하면 단기 원화 강세 모멘텀이 반전될 수 있다. 7월 FOMC 톤과 미국 고용·물가 지표 흐름을 주간 단위로 모니터링할 필요가 있다.\n\n**② 해외투자 환류 갭 확대:** 삼성·SK 등의 미국 재투자 집행 규모가 예상을 상회할 경우, 경상흑자 급증에도 불구하고 3m 이후 원화 강세 복귀가 현저히 지연될 수 있다. BOK 이슈노트 갱신 및 BoP 세부 항목(재투자수익 비중)을 분기별로 추적해야 한다.\n\n**③ 지정학·CNY 역풍:** USD/CNY가 6.70 이상으로 반등하거나, 한반도·대만 해협 지정학 리스크가 부각될 경우 아시아 통화 전반의 동반 약세로 모든 호라이즌 추정치가 무효화될 수 있다.",
-  "report_en": "## USD/KRW Final Orchestrator Report (Spot: 1,340.38)\n\n### Outlook Summary\nKRW moderate appreciation is the base case across all horizons: -8.0 KRW (1w, c0.62), -17.5 (1m, c0.61), -32.0 (3m, c0.58), -50.0 (12m, c0.54). Near-term signals are clearest; structural FX recycling gap caps medium/long-term upside for KRW.\n\n### Key Drivers\n(1) **Rate spread compression** (bullish KRW): US-KR 10Y at +0.46pp near-eliminates dollar carry incentive, triggering potential foreign inflows. (2) **Policy stance** (bullish KRW): BOK Governor's KRW undervaluation comment and MoF 1,340 defense signal bounded upside for USD/KRW. (3) **Risk-on** (bullish KRW): VIX ~20.8, S&P highs, USD/CNY 6.65 support EM FX broadly. (4) **FX repatriation gap** (structural KRW drag): Overseas securities investment surged to $140.3bn (7.5% GDP) in 2025; Samsung/SK US fab reinvestment means current account surpluses don't fully convert to KRW demand — structurally limits appreciation pace at 3m+.\n\n### Sector Divergence & Weighting\nAcademic leads on fair-value convergence (BEER 1,270-1,290) but Academic_FX cautioned on UIP residuals. Public was most conservative on all horizons; only Fed_Policy agent was near-neutral for 1w. Private showed tightest 1w/1m consensus (-8/-18) but wide 3m spread (CNY_Asia_EM -45~-70 vs Technical_Flow -10~-30). Weighting: 1w/1m — Private+Public 60% (momentum/flow edge); 3m — Academic+Private 50%, Public 30%, desk structural prior 20% (repatriation gap dampens); 12m — sectors converge near -50~-52, capped at -50 with lowest confidence reflecting structural dollar demand asymmetry.\n\n### Trading Implication\nMaintain KRW long (USD/KRW short) across all horizons; concentrate size at 1w-1m (highest conviction). Entry: 1,340-1,345 spot. Targets: 1,332 (1w) / 1,323 (1m) / 1,308 (3m). Size down 50% at 3m target; trail to 1,290 for 12m. Invalidation: spot close above 1,355 on DXY 102 break or Fed hawkish surprise — cut 1w short immediately.\n\n### Risks\n(1) DXY 100+ break / Fed upside surprise reverses near-term KRW momentum — monitor weekly FOMC tone and US payrolls. (2) Repatriation gap widening — if Samsung/SK US capex exceeds estimates, 3m+ KRW recovery stalls materially despite headline CA surplus; track BOK BoP reinvested earnings sub-item quarterly. (3) CNY reversal / geopolitical shock — USD/CNY above 6.70 or Korea Strait risk event invalidates all horizons simultaneously."
+  "report_ko": "# USD/KRW 위원회 도출 리포트\n**수석 FX 전략가 | 기준 스팟: 1,318.38원 | 작성일: 2026년 6월**\n\n---\n\n## 1. 전망 요약\n\n위원회는 전 호라이즌에 걸쳐 **KRW 강세(USD/KRW 하락)** 를 공식 뷰로 채택했다. 1주 목표는 스팟 대비 **-7.2원(1,311원대, 신뢰도 0.76)** 으로, 단기 뉴스플로우 모멘텀과 반도체 수출 환전 수요가 집중 반영된 구간이다. 1개월 목표는 **-16.7원(1,302원대, 신뢰도 0.81)** 으로 신뢰도가 가장 높고, BOK 완화 기조 선반영과 경상수지 개선 기대가 하락폭을 확대하는 가속 국면에 해당한다. 3개월 목표 **-28.2원(1,290원대, 신뢰도 0.69)** 에서는 REER 저평가 복귀 압력이 추가 절상을 견인하나, 대기업의 미국 현지 재투자에 따른 달러 환류 지연이 하락 속도를 억제하며 완만한 가속 흐름을 형성한다. 12개월 목표 **-38.9원(1,279원대, 신뢰도 0.47)** 은 신뢰도가 현저히 낮아지는데, 구조적 BOP 개선과 모멘텀 소멸 사이의 견해 분산이 커지고 해외 재투자 증가(2025년 1,403억 달러)라는 구조적 원약세 압력이 장기 경로를 복잡하게 만들기 때문이다. 종합하면 1m까지는 뚜렷한 가속, 3m는 완만한 연장, 12m는 추가 절상이 가능하나 확신이 약한 평탄~소폭 가속의 3단계 흐름으로 요약된다.\n\n---\n\n## 2. 핵심 동인\n\n**① HBM·AI 반도체 수출 플로우(원강세 주도):** SK하이닉스·삼성전자의 HBM 수출 급증이 현물시장에 직접적인 달러 공급을 유발하고 있으며, 스팟이 이미 1,314원대 2년 2개월 최저를 기록한 모멘텀이 단기~중기 절상을 가장 강력하게 뒷받침한다. 다만 구조적 backdrop이 지적하듯, 삼성전자·하이닉스의 미국 팹 현지 재투자 계획은 장부상 흑자의 일부를 국내 외환시장으로 환류시키지 않는 구조적 누수 요인이므로 3m·12m에서는 흑자를 원화 강세로 직선 환산하지 않았다.\n\n**② BOK 완화 기조와 미-한 금리스프레드 축소(원강세 지지):** BOK의 점진적 금리 인하 사이클이 한국 단기금리를 낮추더라도, 연준이 고금리를 유지하는 가운데 한국 경상수지 개선이 금리차 약화를 상쇄하고 있다. Rate_Carry 에이전트가 캐리 불리를 이유로 중립을 고수했으나, 신뢰도 30%로 소수 의견에 그쳤으며 플로우 기반 에이전트들의 압도적 강세 신호에 의해 가중치가 최소화됐다.\n\n**③ USD/CNY 안정과 아시아 EM 앵커(원강세 지지):** 위안화가 6.66대에서 안정세를 유지하면서 아시아 신흥시장 통화 전반의 강세 환경을 조성하고 있다. CNY_Asia_EM 에이전트는 3m·12m에서 각각 -38원, -55원으로 가장 공격적인 전망을 제시했으며, 위안화가 7.0을 재차 돌파하는 시나리오가 이 뷰의 핵심 무효화 조건 중 하나다.\n\n**④ GSDEER 기반 REER 저평가 복귀 압력(중기 원강세 지지):** 현재 스팟 1,318원은 공정가치 추정치(1,240~1,260원) 대비 약 4~6% 저평가 상태로, IMF REER 갭 및 OECD PPP 신호가 중기 절상 여력을 지지한다. 단 이미 시장에 일부 선반영된 정보임을 감안해 모형 추정치의 전부를 신규 절상 여력으로 산입하지 않았다.\n\n---\n\n## 3. 섹터 이견과 가중\n\n**학계 그룹**은 단기~중기 절상 방향에는 합의했으나 12m에서 Academic_FX(-10원, 모멘텀 소멸·평균회귀)와 Monetary_BoP(-40원, 구조적 BOP 지속) 간 최대 30원의 격차가 발생했다. 수석은 장기 모형 불확실성을 반영해 중간값(-28원)에 가깝게 절충하고 신뢰도를 0.52로 하향 조정하면서 이론적 근거가 견고한 Monetary_BoP(신뢰도 0.68)에 상대적으로 높은 가중을 부여했다.\n\n**퍼블릭 그룹**에서는 Fed_Policy만이 FOMC 매파 경계감과 미 2년물 금리(4.79%) 상승을 근거로 단기 달러 강세론을 제기했으나, 신뢰도 30%로 나머지 5개 에이전트(BOK·US_Fiscal·Korea_External·ECB·BOJ)의 구조적 근거에 비해 취약하다는 판단 하에 소수 의견으로 처리됐다. 1w·1m 호라이즌에서는 반도체 수출 플로우와 BOK 완화 신호의 복합 근거를 보다 무겁게 반영했다.\n\n**프라이빗 그룹**은 세 그룹 중 가장 강한 방향 합의를 보였으며, 셀사이드 7개 데스크 전원이 위원회 앵커보다 소폭 공격적인 절상 경로를 지지했다. Rate_Carry만이 중립을 고수했으나 나머지 13개 에이전트의 플로우·펀더멘털 연합에 의해 가중치가 최소화됐다. 수석은 12m에서 프라이빗의 평균(-45원)이 과도하다고 판단해 구조적 달러 환류 지연 backdrop을 반영, -38.9원으로 보수 조정했다.\n\n---\n\n## 4. 트레이딩 함의\n\n**스탠스: USD/KRW 숏 (원화 매수, 달러 매도)** 를 선호하며, 사이즈는 1m 신뢰도(0.81)를 감안해 중간~표준 규모로 설정한다. **진입 레벨**은 현 스팟 1,318원~1,322원 구간에서 분할 매도를 권장하며, 1개월 목표 **1,302원**, 3개월 목표 **1,290원** 을 1차·2차 익절 레벨로 설정한다. 단기 되돌림 시 **1,328원** 을 추가 진입 관심 레벨로 활용할 수 있다. **무효화 시나리오**는 두 가지다: ① FOMC에서 예상 외 매파 서프라이즈(금리 동결 혹은 인상 시사)로 DXY가 106선을 재탈환하고 USD/KRW가 1,335원을 종가 기준 돌파할 경우 숏 포지션을 즉시 청산한다. ② USD/CNY가 7.00을 재차 상향 돌파하고 위안화 약세가 아",
+  "report_en": "# USD/KRW Derivation Report\n**Chief FX Strategist | Committee Publication**\n*Spot Reference: 1,318.38 | Report Date: 2026-06*\n\n---\n\n## 1. Outlook Summary\n\nThe committee registers a unanimous directional call of **KRW STRONG** across all four horizons, with the signal strength peaking at the one-month mark and gradually fading into the twelve-month window as structural supply-side frictions accumulate weight.\n\n**1-Week (Δ −7.2 won | Target ~1,311.2 | Confidence 0.76):** The near-term setup is the cleanest in this framework. Momentum in news sentiment, a constructive technical picture—spot having already printed a 26-month low around the 1,314 handle—and a narrowing US-Korea rate spread form a tight, coherent short-term thesis. Positioning flows are fresh, and the sell-side desks are uniformly leaning the same direction, lending the signal both breadth and depth. The 0.76 confidence score reflects genuine near-term clarity.\n\n**1-Month (Δ −16.7 won | Target ~1,301.7 | Confidence 0.81):** This is the committee's highest-conviction horizon. The convergence of BOK policy expectations, Korea's export-driven dollar supply entering the spot market, CNY stability anchoring Asian EM, and a broad dollar smile deterioration forms a mutually reinforcing set of pressures on USD/KRW. The 0.81 confidence is the peak across the term structure, implying the medium-term fundamental narrative is well-supported and that positioning has not yet fully caught up to fair value.\n\n**3-Month (Δ −28.2 won | Target ~1,290.2 | Confidence 0.69):** Appreciation continues but the pace moderates. At this horizon the structural FX-supply constraint begins to exert a measurable drag—repatriation from overseas semiconductor investment is partial, and large-cap Korean manufacturers are recycling a meaningful fraction of US-earned profits back into American fab and AI infrastructure rather than converting to won. The IMF REER undervaluation signal and BOP improvement still argue for further appreciation, but the net FX supply gap tempers the magnitude. Confidence drops to 0.69, the first meaningful confidence step-down.\n\n**12-Month (Δ −38.9 won | Target ~1,279.5 | Confidence 0.47):** The terminal estimate represents the most contested horizon in the committee process. The directional call is maintained—KRW STRONG—but the confidence of 0.47 sits barely above a coin toss, and appropriately so. Academic mean-reversion models project momentum exhaustion and a path back toward 1,300–1,310, while the structural-BoP camp and several sell-side desks target 1,260–1,275. The committee anchored to the quantitative aggregate (−38.9 won), recognising that the structural slow-FX-supply premise imposes a ceiling on how much of the current-account surplus actually converts to spot dollar selling pressure.\n\nThe **path across horizons** is one of controlled, decelerating appreciation: the sharpest incremental move occurs in the 1–3 month window (the step from −7 to −28 won), driven by the confluence of technical breakout follow-through and fundamental validation. Beyond 3 months the curve flattens materially, consistent with a regime where structural dollar retention by Korean corporates blunts the second derivative of won strength even as the direction remains intact.\n\n---\n\n## 2. Key Drivers\n\n**Korea Export Flows & Semiconductor Dollar Supply.** The single most important near-to-medium-term driver is the surge in HBM and AI semiconductor export revenues creating actual dollar sell orders in the onshore spot market. This is not merely a balance-of-payments bookkeeping entry—it represents physical corporate FX conversion demand that has already moved spot to multi-year lows. BOK data confirm the acceleration in goods-account dollar inflows, and desk colour from Samsung Securities and Mirae Asset corroborates elevated corporate hedging and conversion activity. This driver is most potent in the 1w–3m window and partially offsets the structural repatriation drag.\n\n**Broad Dollar Softness & US Fiscal Dynamics.** The US_Fiscal_Dollar agent (confidence 0.60) captures the well-documented deterioration in the dollar's macro underpinning: a widening US fiscal deficit path, signs of foreign reserve diversification away from Treasuries, and a Fed that is structurally closer to its next easing than its next hike despite near-term caution. The dollar smile framework—where USD outperforms in extremes of risk-on or risk-off, but underperforms in mid-cycle normalisations—argues that the current environment sits in the smile's trough. This provides a secular tailwind for all EM Asia currencies, KRW included, most visible at the 1m–3m horizon.\n\n**CNY Stability as the Asian EM Anchor.** USD/CNY trading near 6.66 provides a critical external anchor for USD/KRW. Historical cross-asset regression confirms that CNY is the dominant regional beta driver for KRW at short-to-medium horizons; a stable or appreciating yuan reduces the volatility risk premium embedded in won and permits institutional reallocation toward Korean assets. The CNY_Asia_EM agent posts the most aggressive path (−55 won at 12m) and serves as the upside tail to the committee's base case.\n\n**BOK Policy Path & Rate Spread Compression.** The Bank of Korea's gradual easing cycle, well-telegraphed and modest in pace, is narrowing the US-Korea two-year spread from both ends as the Fed holds and BOK trims. While this mechanically reduces the carry appeal of KRW-denominated assets (the Rate_Carry agent flags this explicitly and holds neutral at Δ0), the committee assessed—correctly, in our view—that the flow dynamic from export dollar conversion and equity inflows more than offsets the carry deterioration at current spread levels. The BOJ yen-carry stabilisation further reduces the risk of a sudden unwinding that could spill into KRW cross liquidations.\n\n---\n\n## 3. Sector Divergence & Weighting\n\nThe **academic cluster** (Monetary_BoP, Academic_FX, Intl_Bodies) generated the widest internal dispersion at the 12-month horizon, with Academic_FX projecting only −10 won on mean-reversion and momentum-exhaustion assumptions while Monetary_BoP held to −40 won on structural REER undervaluation. The chief weighted Monetary_BoP (confidence 0.68) more heavily given its superior empirical grounding in the BOP decomposition framework, but acknowledged Academic_FX's caution by anchoring the 12m terminal to −38.9 won rather than the −40–45 range favoured by the structural models. At shorter horizons, the academic bloc is fully aligned and receives proportionate weight.\n\nThe **public sector cluster** (BOK, US_Fiscal, Korea_External, ECB, BOJ) was the most internally coherent of the three, with only Fed_Policy dissenting. The Fed_Policy agent's concern—that the FOMC could deliver a hawkish surprise given the US two-year yield near 4.79%—was noted but assigned minimal weight given its 0.30 confidence score and the asymmetry between a data-dependent Fed pause and the structural semiconductor flow narrative that is already printing in spot. The five-agent KRW-strong consensus within the public bloc was treated as a high-quality corroborating signal for the 1m–3m base case.\n\nThe **private desk cluster** provided the broadest coverage (thirteen agents, seven named sell-side desks) and the most uniform directional agreement. All desks—GS, JPM, Morgan Stanley, Nomura, Citi, Samsung Securities, and Mirae Asset—registered KRW_STRONG with confidence at 0.65 or above. The only dissent was Rate_Carry (0.30 confidence, Δ0), which the committee downweighted to near-zero given the consensus view that flow dynamics dominate carry at current spread levels. The desk cluster's 12m targets clustered around −45 to −55 won, somewhat more aggressive than the committee's quantitative anchor of −38.9 won; the chief applied a mild trim to the 12m output to account for the structural slow-repatriation drag detailed in the structural backdrop note.\n\n---\n\n## 4. Trading Implication\n\n**Stance:** Short USD/KRW (long won) across the 1w–3m horizon, with size tone graded from moderate (1w) to full (1m) and stepping back toward moderate by 3m. The 12m directional call is maintained but position sizing should be reduced and expressed via options given the 0.47 confidence.\n\n**Entry levels:** Current spot at 1,318.38 offers a viable entry. A tactical pullback toward **1,322–1,325** (intraday supply zone, prior support-turned-resistance) would represent a preferred reload level for new shorts with an improved risk-reward.\n\n**Key watch levels:** The **1,310** level is the first meaningful support and interim profit-taking zone on the short. A sustained break below **1,305** would validate the 3m target and suggest the appreciation impulse is running faster than the base case. On the upside, a close back above **1,328** would challenge near-term momentum and prompt a tactical review.\n\n**Invalidation scenario 1:** A materially hawkish FOMC communication—either an unexpected rate hike or a sharper-than-anticipated upward revision to the dot plot—could reinvigorate the dollar broadly and compress the USD/KRW short. A USD DXY recovery above 105.5 accompanied by US 2Y yields retracing toward 5.00% would trigger a full near-term position reassessment.\n\n**Invalidation scenario 2:** A sharp CNY depreciation, whether policy-driven or via deteriorating US-China trade dynamics pushing USD/CNY above 7.10, would sever the Asian EM anchor and cause rapid KRW underperformance. This scenario would likely force a stop-out of the 1w–1m position and a full recalibration of the 3m–12m path.\n\n---\n\n## 5. Risks & Watch Points\n\n**FOMC Communication Risk.** Despite the committee's low weight on the Fed_Policy agent, the residual risk of a hawkish Fed surprise is not zero. Any employment or inflation print in the coming week that meaningfully exceeds consensus could reignite terminal rate repricing, strengthening the dollar across the board and briefly lifting USD/KRW back toward 1,325–1,330. Market participants should monitor the next scheduled Fed speaker appearances and the upcoming CPI release closely.\n\n**Korea-US Trade/Tariff Overhang.** The bilateral trade relationship carries latent tariff risk. Any re-escalation in US demands for Korean export restraints or new Section 232-style actions targeting Korean steel, autos, or semiconductors could simultaneously weaken the export flow thesis"
  },
  "/api/accuracy": {
   "forecast": {
    "horizons": {
     "1w": {
      "samples": 300,
-     "directional_hit_rate": 0.755,
-     "mae_krw": 18.48
+     "directional_hit_rate": 0.752,
+     "mae_krw": 18.23
     },
     "1m": {
-     "samples": 263,
-     "directional_hit_rate": 0.412,
-     "mae_krw": 67.41
+     "samples": 300,
+     "directional_hit_rate": 0.455,
+     "mae_krw": 60.22
     },
     "3m": {
-     "samples": 219,
-     "directional_hit_rate": 0.014,
-     "mae_krw": 173.78
+     "samples": 255,
+     "directional_hit_rate": 0.012,
+     "mae_krw": 157.66
     },
     "12m": {
      "samples": 0
@@ -179,7 +179,7 @@
      "n": 60
     }
    ],
-   "total_samples": 782
+   "total_samples": 855
   },
   "trading": {
    "closed_trades": 5,
@@ -204,94 +204,94 @@
  },
  "/api/briefing/latest": {
   "brief": {
-   "date": "2026-11-10",
-   "title": "원/달러, 중동 긴장 완화·반도체 강세에 1330원대 재진입 — 완만한 원화 강세 경로 유효",
-   "headline": "미·이란 협상 기대와 KOSPI 외국인 순매수가 맞물려 원/달러가 1,337.5원까지 밀리며 이달 첫 1330원대에 안착, 단기 원화 강세 모멘텀이 위원회 전망과 정합하는 흐름을 보이고 있다.",
-   "forecast_summary": "위원회는 현재 스팟 1,342.28원 대비 1주 내 약 8~9원 하락한 1,333원대, 1개월 내 18원 하락한 1,324원대로의 완만한 원화 강세를 전망하며, 이 구간에서는 미·한 금리 스프레드 압축과 반도체 수출 호조, 리스크온 수급이 세 섹터 모두에서 수렴하는 만큼 신뢰도가 상대적으로 높다. 3개월 시계에서는 BOK 정책 경로와 구조적 수급 요인이 혼재하면서 1,311원대(-31원)로의 추가 강세를 예상하되, 한국 기업의 미국 현지 재투자 확대로 경상흑자의 실질 환류가 제한되는 구조적 역풍이 강세 폭을 제약한다. 1년 시계에서는 해외증권투자 급증(2025년 1,403억 달러)과 삼성전자·SK하이닉스의 미국 팹 투자 확대가 달러 공급 감소로 이어지는 구조적 약세 편향이 중첩되어, 강세 경로는 유지되나 목표치는 1,304원대(-38원)로 제한적이다.",
+   "date": "2026-12-08",
+   "title": "반도체 달러 공급이 이끄는 원화 강세 — FOMC 경계감은 단기 속도 조절 변수",
+   "headline": "장중 1,314원대 2년 2개월 최저를 기록한 원화는 HBM·AI 반도체 수출 환전 수요라는 구조적 달러 공급을 등에 업고 위원회 전 호라이즌에서 추가 강세 경로를 유지하나, 오늘 FOMC 경계감에 따른 달러 반등(1,320.2원 마감)이 단기 속도를 조율하는 변수로 부상했다.",
+   "forecast_summary": "위원회는 1주 목표를 현 스팟 대비 약 10원 낮은 1,308원대로 제시하며, 반도체 수출 환전 플로우와 뉴스플로우 모멘텀이 단기 절상을 주도할 것으로 본다. 1개월 시계에서는 신뢰도가 73%로 가장 높은 가운데 BOK 완화 기조 선반영과 경상수지 개선 기대가 맞물려 1,293원대까지 하락폭이 확대되는 가속 국면이 예상된다. 3개월 이후에는 REER 저평가 복귀 압력이 1,249원대를 향한 추가 절상 여력을 지지하지만, 삼성전자·SK하이닉스 등 대형 수출기업의 미국 현지 팹 재투자로 경상흑자의 일부가 국내 외환시장으로 환류되지 않는 구조적 누수가 하락 속도를 억제하며, 1년 목표 1,306원대는 신뢰도 48%로 불확실성이 상당히 높다.",
    "horizon_breakdown": {
-    "1w": "미·이란 협상 기대에 따른 리스크온 무드와 KOSPI 외국인 순매수(+4.39% 급반등), DXY 약세 흐름이 단기 원화 매수 압력을 집중시키며 1,333원대 진입을 견인할 것으로 본다.",
-    "1m": "BOK 만장일치 동결(3%)의 매파적 해석과 미·한 10년물 금리 스프레드 압축(+0.41pp)이 외국인 채권·주식 자금의 환류 유인을 높이며 1,324원대까지의 점진적 강세를 뒷받침한다.",
-    "3m": "AI·반도체 수출 호조에 따른 경상수지 흑자 지속이 중기 원화 수요 기반을 유지하나, 대형 수출기업의 미국 현지 재투자 확대로 흑자의 실질 환류가 제한되면서 강세 폭이 1,311원대 수준에서 억제된다.",
-    "12m": "해외증권투자 급증과 삼성전자·SK하이닉스 등의 미국 팹 투자 확대가 경상흑자의 달러 환전 수요를 구조적으로 감소시키며, IRF 앵커 기준 +10원 수준의 약세 편향이 순수 강세 경로를 훼손해 1,304원대(-38원)에서 강세 폭이 제한된다."
+    "1w": "HBM 수출 환전 수요가 현물 시장에 직접 달러를 공급하는 모멘텀이 지속되는 가운데, FOMC 경계감에 따른 일시적 달러 반등(1,320원대)이 진입 기회를 제공하며 1,308원대 목표를 향한 단기 절상 흐름이 재개될 것으로 본다.",
+    "1m": "BOK의 점진적 금리 인하 사이클 선반영과 반도체 수출 사이클 지속에 따른 실질 달러 공급 증가가 미-한 금리스프레드 축소 효과와 맞물려 1,293원대까지 하락폭을 확대하는 가장 확신도 높은 구간이다.",
+    "3m": "IMF REER 갭 및 OECD PPP 기준 원화 저평가(공정가치 대비 스팟 약 60~80원 고평가된 달러) 복귀 압력이 추가 절상을 견인하나, 대형 수출기업의 미국 재투자에 따른 달러 환류 지연이 하락 속도를 완만하게 억제하며 1,249원대를 목표로 한 점진적 흐름이 형성된다.",
+    "12m": "구조적 BOP 개선과 GSDEER 공정가치 수렴 압력이 1,306원대를 지지하지만, 해외증권투자 급증(2025년 1,403억 달러)과 투자소득의 국내 환류 비율 저하라는 구조적 원화 약세 압력이 장기 경로를 복잡하게 만들어 신뢰도가 48%에 그친다."
    },
-   "analysis": "오늘 시장의 핵심 동력은 미·이란 협상 기대에 따른 위험선호 회복이었다. 원/달러는 9.6원 급락한 1,337.5원에 마감하며 이달 첫 1330원대에 안착했고, KOSPI가 4.39% 급반등하면서 외국인 순매수 자금이 원화 수요를 직접 뒷받침했다. DXY 역시 96.94 수준으로 밀리며 달러 약세 기조가 단기 원화 강세의 외부 조건을 충족시키고 있다. 위원회 프라이빗 섹터(IB데스크·수급)는 이 흐름을 AI·반도체 수출 호조와 연결 지어 해석한다. IIF가 명시적으로 반도체 강세를 원/달러 13개월 저점의 배경으로 지목했고, 미·한 10년물 금리 스프레드가 +0.41pp로 과거 +1pp 이상 수준 대비 크게 압축되면서 원화 캐리 불이익이 줄어든 점도 외국인 자금 유입 유인을 높이고 있다. 퍼블릭 섹터(BOK_Policy)는 BOK의 만장일치 동결을 피벗이 아닌 매파적 평가로 해석하며, 연준 추가 인하 기대와 맞물린 금리 스프레드 축소가 정책 경로 차원에서도 원화 완만한 강세를 지지한다고 본다. 다만 수석 협의에서 강조된 구조적 역풍을 간과해서는 안 된다. 한국의 해외증권투자가 2024년 670억 달러에서 2025년 1,403억 달러로 급증했고, 삼성전자·SK하이닉스 등 경상흑자의 핵심 주체들이 미국 현지 팹 및 AI 인프라 투자를 확대하면서 흑자가 장부상 커지더라도 실제 원화 매수 외환공급으로 이어지지 않는 구조가 고착되고 있다. IRF 앵커 기준으로 해외투자 +3%는 원/달러 약 +10원의 구조적 약세 편향을 내포하며, 이는 3개월·1년 시계에서 순수 강세 경로를 제약하는 핵심 변수다. 결국 단기(1주·1개월)는 캐리·모멘텀·리스크온이 지배하는 구간으로 원화 강세 신뢰도가 높지만, 중장기로 갈수록 경상흑자의 실질 환류 여부와 해외 재투자 확대라는 구조적 수급 펀더멘털이 강세 폭을 제한하는 방향으로 작용할 것이다.",
-   "key_levels": "단기 핵심 지지선은 1,330원으로, 이 레벨 하향 이탈 시 1,310~1,315원대 추가 강세 구간이 열리며 외국인 수급 모멘텀이 가속될 수 있다. 반면 1,345~1,350원 구간은 단기 저항대로, 이 레벨 재돌파 시 리스크온 모멘텀 약화 또는 달러 강세 반전 신호로 해석해야 한다.",
+   "analysis": "오늘 시장의 핵심 긴장은 단기 FOMC 경계감과 중기 반도체 수출 플로우 사이의 충돌에서 비롯된다. 장중 1,314.4원까지 밀렸던 원/달러가 5.8원 반등해 1,320.2원에 마감한 것은 미국 2년물 금리(4.79%)가 재차 상승하며 달러 인덱스를 지지한 결과로, Fed_Policy 에이전트가 소수 의견으로 제기한 FOMC 경계 시나리오가 단기 속도 조절 변수로 현실화된 셈이다. 그러나 위원회 퍼블릭·프라이빗 그룹의 압도적 다수는 이를 추세 전환이 아닌 일시적 되돌림으로 평가한다. 근거는 명확하다. SK하이닉스·삼성전자의 HBM 수출 급증이 현물 시장에 실질 달러 공급을 지속적으로 유입시키고 있으며, IIF가 반도체 수출 회복세를 코로나 이전 수준으로 명시한 것은 이 플로우가 단발성이 아님을 확인해 준다. USD/CNY가 6.66대에서 안정을 유지하는 것도 아시아 EM 전반의 원화 강세 앵커 역할을 하며 하방 압력을 제한한다. 금리차 측면에서는 BOK가 점진적 완화 기조를 유지하더라도 경상수지 개선이 캐리 불리를 상쇄하고 있어, 학계 그룹이 지적한 미-한 금리스프레드 축소가 오히려 원화 절상 모멘텀을 강화하는 역설적 구도가 형성되고 있다. 크레디 아그리콜이 2027년 USD/KRW 목표를 1,270원으로 제시한 것은 프라이빗 그룹의 GSDEER 공정가치(1,240~1,260원) 수렴 논리와 방향성을 공유하며 중장기 절상 내러티브를 강화한다. 다만 3개월 이후 시계에서는 구조적 배경을 반드시 감안해야 한다. 삼성전자·SK하이닉스의 미국 현지 팹 투자 계획은 경상흑자의 상당 부분이 국내 외환시장으로 환류되지 않는 구조적 누수를 의미하며, 해외증권투자가 2024년 670억 달러에서 2025년 1,403억 달러로 급증한 것은 지속적인 달러 매입 수요로 작용해 원화 강세의 속도를 억제하는 비대칭적 압력으로 기능한다. 기획재정부가 외환보유고 동원 가능성을 시사한 것도 1,290원대 이하 구간에서 당국 개입 경계심이 높아질 수 있음을 시사하며, 이는 3개월 목표 달성 과정에서 변동성을 높이는 요인이 될 수 있다.",
+   "key_levels": "상단 저항은 1,325~1,330원 구간으로, 이 레벨 이탈 시 FOMC 발 달러 강세가 예상보다 강하다는 신호로 해석되며 단기 원화 약세 압력이 가속될 수 있다. 하단 지지는 1,310원으로, 이 레벨 하향 이탈 시 반도체 수출 플로우와 위안화 안정이 맞물려 1,293원대 1개월 목표를 향한 가속 절상이 트리거될 가능성이 높다.",
    "scenario": {
-    "base": "미·이란 협상 기대 유지와 반도체 수출 호조, BOK 매파 동결 기조가 맞물리며 원/달러는 1주 1,333원대, 1개월 1,324원대로 완만한 강세 경로를 밟는 것이 기준 시나리오다.",
-    "bull_usd": "연준 고금리 장기화 재확인 또는 중동 긴장 재고조로 DXY가 반등하고 외국인 KOSPI 순매도 전환 시, 원/달러는 1,350원대를 재돌파하며 원화 약세 압력이 단기 강세 전망을 무효화할 수 있다.",
-    "bear_usd": "연준 조기 인하 신호 강화와 AI·반도체 수출 서프라이즈가 동시에 출현하고 외국인 순매수가 가속될 경우, 원/달러는 1,310원대를 선제적으로 테스트하며 3개월 목표를 단기에 앞당겨 달성할 수 있다."
+    "base": "반도체 수출 환전 플로우가 FOMC 경계감에 따른 단기 달러 반등을 흡수하며 1,308~1,310원대를 향한 점진적 원화 강세 흐름이 재개되는 것이 기준 시나리오다.",
+    "bull_usd": "FOMC에서 예상보다 매파적 신호(추가 인상 시사 또는 장기 고금리 유지 강화)가 나오거나 미국 2년물 금리가 5% 이상으로 재차 상승할 경우, 달러 인덱스 반등과 함께 USD/KRW가 1,330원대로 되돌림되는 달러 강세 시나리오가 현실화될 수 있다.",
+    "bear_usd": "HBM 수출 계약 추가 공시 또는 BOK 금리 동결 이후 경상수지 서프라이즈가 겹칠 경우, 1,310원 지지선이 빠르게 무너지며 1,293원대 1개월 목표를 향한 가속 절상이 조기에 트리거될 수 있다."
    },
    "news_digest": [
-    "원/달러가 9.6원 급락한 1,337.5원에 마감하며 이달 첫 1330원대에 안착한 것은 미·이란 협상 기대에 따른 위험선호 회복이 직접적 트리거로 작용한 결과로, 단기 원화 강세 모멘텀이 위원회 1주 전망(-8.5원, 1,333원대)과 사실상 정합하는 속도로 진행되고 있음을 시사한다.",
-    "IIF가 원/달러 13개월 저점을 반도체 강세와 연결 지어 분석한 것은 프라이빗 섹터의 핵심 근거인 AI·반도체 수출 호조가 단순 단기 모멘텀이 아닌 구조적 경상수지 개선 기대로 시장에 인식되고 있음을 확인시켜 주며, 중기 원화 강세 논거를 강화한다.",
-    "KOSPI가 4.39% 급반등하며 외국인 순매수가 유입된 것은 위원회 프라이빗 섹터가 제시한 리스크온 무드·외국인 수급 개선 시나리오가 현실화되는 신호로, 단기 원화 수요 기반이 실제 자금 흐름으로 뒷받침되고 있음을 보여준다.",
-    "WSJ 달러 인덱스가 96.94로 하락하고 DXY 약세 기조가 지속되는 것은 원화만의 개별 강세가 아닌 달러 전반의 약세 환경이 조성되고 있음을 의미하며, Reuters 조사에서도 달러 약세 전망이 지속될 것으로 나타나 외부 환경이 원화 강세 경로를 지지하고 있다.",
-    "원/달러 급등락에 따른 은행권 자본비율 부담 보도는 환율 변동성 자체가 금융 시스템 리스크로 연결될 수 있음을 상기시키며, 당국의 스무딩 개입 가능성이 1,310원대 이하 급격한 강세를 제한하는 암묵적 하방 지지 요인으로 작용할 수 있음을 시사한다."
+    "장중 1,314.4원까지 하락해 2년 2개월 만에 최저를 기록한 원/달러는 HBM·AI 반도체 수출 환전 수요가 현물 시장에 직접 달러를 공급하고 있음을 확인해 주며, 이는 위원회 전 호라이즌 원화 강세 뷰의 가장 강력한 실증적 근거다.",
+    "오늘 1,320.2원 마감(+5.8원)은 FOMC 경계감에 따른 달러 반등으로, 미국 국채 금리 상승이 단기 속도 조절 변수로 작용하고 있으나 위원회는 이를 추세 전환이 아닌 일시적 되돌림으로 평가한다.",
+    "IIF가 반도체 수출 강도를 코로나 이전 수준 회복으로 명시하고 크레디 아그리콜이 2027년 목표를 1,270원으로 제시한 것은 중장기 원화 절상 내러티브에 외부 기관의 신뢰도를 더하며 프라이빗 그룹의 GSDEER 공정가치 수렴 논리를 뒷받침한다.",
+    "기획재정부의 외환보유고 동원 가능성 시사는 1,290원대 이하 구간에서 당국 스무딩 개입 경계심이 높아질 수 있음을 의미하며, 3개월 목표 달성 과정에서 하락 속도를 억제하는 요인으로 작용할 수 있다.",
+    "경향신문의 '1,200원대 환율 다시 볼 수 있을까' 보도는 시장 내 원화 강세 기대가 소매 투자자 레벨까지 확산되고 있음을 시사하며, 이는 포지셔닝 쏠림에 따른 단기 역방향 변동성 리스크를 내포한다."
    ],
-   "trading_view": "단기(1~2주) 시계에서는 원화 강세 방향에 무게를 두되, 이미 오늘 장중 상당 폭 하락이 진행된 만큼 1,337~1,340원 구간에서의 달러 매도(원화 매수) 포지션은 분할 접근이 적절하다. 1,330원 하향 이탈 시 추가 강세 모멘텀을 확인하며 포지션을 확대할 수 있으나, 1,350원 재돌파는 단기 강세 논거의 무효화 신호로 보고 손절 기준으로 설정해야 한다. 중기(3개월) 시계에서는 경상흑자의 실질 환류 여부와 삼성전자·SK하이닉스의 미국 재투자 규모를 지속 모니터링하며 강세 포지션의 사이즈를 단기 대비 보수적으로 유지할 것을 권고한다.",
+   "trading_view": "단기적으로는 FOMC 경계감에 따른 1,318~1,325원 구간의 달러 반등을 원화 매수(USD/KRW 매도) 진입 기회로 활용하는 전략이 유효하며, 1주 목표 1,308원을 1차 이익 실현 레벨로 설정한다. 포지션 사이즈는 FOMC 결과 확인 전까지 절반 수준으로 유지하고, 1,330원 상향 이탈 시 손절을 트리거하는 리스크 관리 원칙을 적용한다. 1개월 시계의 1,293원대 목표는 신뢰도 73%로 위원회 최고 확신 구간인 만큼, FOMC 이후 달러 약세 확인 시 잔여 포지션을 추가하는 단계적 접근이 적합하다.",
    "risks": [
-    "연준 고금리 장기화 재확인: FOMC 의사록 또는 연준 위원 발언에서 금리 인하 지연 신호가 강화될 경우, 미·한 금리 스프레드 압축 기대가 되돌려지며 단기 원화 강세 논거가 급격히 약화될 수 있다.",
-    "중동 긴장 재고조: 미·이란 협상 기대가 무산되거나 지역 분쟁이 재확산될 경우, 리스크오프 전환과 DXY 반등이 동시에 발생하며 원/달러가 1,350원대를 재돌파할 위험이 있다.",
-    "경상흑자 환류 갭 확대: 삼성전자·SK하이닉스 등 대형 수출기업의 미국 현지 팹 투자 규모가 예상을 초과할 경우, 경상흑자 증가에도 불구하고 실질 달러 공급이 감소하며 중장기 원화 강세 경로가 훼손될 수 있다.",
-    "글로벌 달러 강세 반전 불확실성: DXY 약세 기조가 일시적 반등으로 전환되거나 위안화 약세 압력이 재부각될 경우, 원화에 대한 동조 약세 압력이 단기 모멘텀을 역전시킬 수 있어 위안화 흐름을 병행 모니터링해야 한다."
+    "FOMC 매파 서프라이즈: 연준이 예상보다 강한 매파 신호를 발신하거나 미국 2년물 금리가 5% 이상으로 재상승할 경우, 단기 달러 강세가 1,330원대 저항을 돌파하며 원화 강세 모멘텀이 일시 역전될 수 있다.",
+    "당국 개입 리스크: 기획재정부가 외환보유고 동원을 시사한 만큼, 1,290원대 이하 구간에서 스무딩 개입이 현실화될 경우 3개월 목표 달성 속도가 예상보다 느려질 수 있다.",
+    "구조적 달러 환류 누수: 삼성전자·SK하이닉스의 미국 팹 재투자 확대와 해외증권투자 급증(2025년 1,403억 달러)이 경상흑자의 국내 환류 비율을 낮추며 중장기 원화 강세 폭을 제한하는 비대칭적 압력으로 작용할 수 있다.",
+    "포지셔닝 쏠림과 단기 역방향 변동성: 원화 강세 기대가 소매 투자자 레벨까지 확산된 상황에서 예상치 못한 지정학적 이벤트나 위안화 약세 전환이 발생할 경우, 쏠린 포지션의 급격한 청산으로 단기 변동성이 확대될 수 있다."
    ],
    "sources": [
     {
+     "source": "USD/KRW exchange rate",
+     "title": "Korean Won: Crédit Agricole Sees USD/KRW At 1,270 In 2027 - Exchange Rates UK",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcFBnTlZRaFRJanhRLXU2Y212ZE5kYlZiNUNicHlVWUpUVUx0eUt4a25vclFaNGxoVzVuTFBNTWlhMkhvWFExMndxWndkRTBkSUpYbGdpeWZSWWQxS3JaV0dxalctZWRtV2ZQRk82TEdEbUxZYy1vYmtDWm4wVVhTUHlSN1IzdlhZc1VGbFlIRUgxYnhyVlcydnpaOTNKdXA2Q2Z3WDRsUlpfa2ZRWk1OQ3BoTFZwSGc?oc=5"
+    },
+    {
      "source": "원/달러 환율",
-     "title": "증시 반등에 원/달러 환율 이틀째 하락…1330원대 재진입 - 머니투데이 - 머니투데이",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9WOXRTd2dJaHE3UFBwbGhwTk43ZE9JWjN3eF9ibTVJeVFpcFdoemk2QlQ0NmFDWkwzWVZqdUFISG81VGxJWmlNWkRxM0FCWkVyR3pHcm04M05xYnZMcGhwUy03RUljNGJ5ZW1n0gFwQVVfeXFMUEtQTE1zQmI2bVRLVVBCS09ZVzF4eGg0RENSTURROHZveDFybVQ1c2xZVVk4VFNtRzl4UDNOSFg0VlJKUlItblhtTEhKNWxKUm1xOUg2bG1jTlZUcmxXZDN6ME8xQ3BsWDVqOTBxYThybQ?oc=5"
+     "title": "원/달러 환율 5.8원 오른 1,320.2원…미국 FOMC 경계감 - SBS 뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZUW5DWkdHYXhxM2VSNzQ5aWxpRWstSGxnTC1USU1xVExCT1dRRVRfaER6eXpoempCXzQyQWwwdmVsSGxwWFN6bGZkc2t4ZHpJN0RVdVpkaUhXckF2OVFrUTh6cGV2dUxvVlE?oc=5"
+    },
+    {
+     "source": "원/달러 환율",
+     "title": "원/달러 환율 5.8원 오른 1,320.2원…미국 FOMC 경계감 - 매일경제 마켓",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvdFQzRmhjUHZXUVZyRzNWUTMxOHE5UTFBT2F5QnVXdkh1ZExNX2RKTHBBMXRiQU5NdmxrYzR1LVN1NEY3SmJGVThrUzE3Vm1IOWc?oc=5"
+    },
+    {
+     "source": "원/달러 환율",
+     "title": "‘1200원대’ 환율 다시 볼 수 있을까···반도체 덕에 강해진 원화 - 경향신문",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWUjJlb2xCZVZBc1JTMWVVeEVtZFFVMW9zMUEwQXhJREpLaU50b1BwSm5kQWwycXoxSXhSQjdHM1RxV3FoUmpZTlFZa0RBQTJUaFdwQmREOEg4QQ?oc=5"
+    },
+    {
+     "source": "원/달러 환율",
+     "title": "원/달러 환율 1,314.4원‥장중 2년 2개월 만에 최저 - MBC 뉴스",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9udk9pRDZlbnlPamdYZFczOWNOVW1aS2UwZi15enBTV3BXaFBkUGdUelZFTFpJQnZTWTNyTHRjY3pyZmtRY2piQ2Qxb3MxSU1wRVF2MDRLQS0xWXNmbnRvbEswZnBrR2N4T1JOMUxzV1BObnpG0gF0QVVfeXFMUDVQbnZkMXVNZTlZR3NUUkM3QjkxWDhXRlItQWhhd1FuZDZZWlRPbmFEUWpmUHdXRFRQMlczOXRoTnBKVmt1Tk5KeXRmM0RwQi1MeXNyZ05uTFJIWnhlQWVZTl9ia1dxbWdBZjZfSk11YmsxRUo?oc=5"
+    },
+    {
+     "source": "원/달러 환율",
+     "title": "원/달러 환율 1,314.4원…장중 2년 2개월 만에 최저 - 연합뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ha3NnWm5OOVhIT1E2S2lRT0lOMUhVSG5Wb19FeVBUdlNfYWhoYXhGUTFLS1VUVlEwblc3VzFYU0dhM25hUURkT2dqVjJOWnJOUjlfeXZ3dHpLTjDSAWBBVV95cUxNbkRET0tPS1hUUHk0eGk1YXZXM211bkJqYV9hbmRqZnBKMXZXYmtvQUM2bnVNbGpLT2lzQndraU1heFNyMGR6V0h6UkVjTGpIT0JUMFZfdk1SM2hlaU00VVE?oc=5"
+    },
+    {
+     "source": "원/달러 환율",
+     "title": "원달러 환율 2년만에 최저...1200원대 진입 초읽기 - 매일일보",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE11bEF2REdYanhaTFFhSWROSkVxalZnSGN4Q19hMmpBQ00tY1ZGRkZYTWhfbTgySl94SGVUQXM4ekhiMGxVbk5TZWExaVFTQlAwend3bjYxbDFnT3ExbVAwVTg1cjI?oc=5"
+    },
+    {
+     "source": "원/달러 환율",
+     "title": "[환율 전망] 오늘도 원화에 적용될 관성의 법칙 - KB Think",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0bGIxVDdLSHZIS3E2MUZGb1pyb3FScThSRTFLSi1jX2kxM1RqdkYzUEFBYkpSN29OM2liemdGUDBZbDlCSzdWbTFyeEFJV21PWU9rOEMxVXJoM0RFdkZiNg?oc=5"
     },
     {
      "source": "USD/KRW exchange rate",
-     "title": "Won-Dollar Exchange Rate Hits 13-Month Low…IIF Says \"Semiconductor Strength Driving Recovery to Pre-COVID Levels\" - finance.biggo.com",
+     "title": "Won-Dollar Exchange Rate Hits 13-Month Low…IIF Says \"Semiconductor Strength Driving Recovery to Pre-COVID Levels\" - BigGo Finance",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WQ2E0TXNHMGsyZllocnpWT0EwU1dhbmQ2LVQzNDFCYWdBcmtEdklzcWp0TnltaWFOQ0d0TkZFcWtxSTljS0RpbXE2Zk1KRklEOWNFSEJqc05LM0xpOElVRWktT2tleUZOSF83VktZWmJTaFgxZ2c?oc=5"
     },
     {
-     "source": "원/달러 환율",
-     "title": "원·달러 환율 이틀째 하락해 1337.5원…코스피 4.39% 급반등 - 베타뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4yNHJLVER1ZFVsZ0t4M1pMbm5hbDktRXdYVFZXWC16cXZXaFpLOU16WVhhQk9FMGNRemM1bGh6RDBraHFwQ0dSNGxhUGNuc0hxX3FWdUd4bTJhY0xoNXMtS0ZkOGM?oc=5"
-    },
-    {
-     "source": "원/달러 환율",
-     "title": "원·달러 환율 9.6원 내린 1337.5원 - 파이낸셜뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5aaFZXdjJDTkROYlZGZ3dEaXo4S0xWTG9mWUxONEtFb0Z0XzF0NGRzdzJzb3RJci1WQUUzWHVXRjZlTHh4N1lvQVRNcVliZUtQUXVWWmN6S3Vqdw?oc=5"
-    },
-    {
-     "source": "원/달러 환율",
-     "title": "원·달러 환율, 1340.0원…달러, 중동 지역 긴장 완화에 약세 - 조세일보",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xMXhPTEhwVU5mUlN5dTZ1TlZCa19DWjJ0dTlqSTE5Ukxtdl82YVpxcV9HeEpGNjRwaVhtdkE5LXhWMzUyNmlJWUFoSkxWdzN1aDAteTY0UjZycWtJTHl3?oc=5"
-    },
-    {
-     "source": "원/달러 환율",
-     "title": "원·달러 환율, 9.6원 내린 1337.5원 마감 - 뉴시스",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kWEJPb1lzXzRHTTRWTU1rX01BSEt4NHpLZE93b1daU2ptV2UydGNLWVVQaTBiajJQalczYmFKRnNrUm4wSGRxc01jLTB6ZTdVeG5aS1pxbjgzNUEyNWZEdNIBeEFVX3lxTE1BaHM2dlVGSDF5cUNOT18ybVF0b1lGZHBoa3Bqc29CNWNrb3A0bVZEU3VkRG8ycnQ2MFVKVV9LZW0waThCU1IzSDJRNktmakRTWnlST1NqWVlnN1NSNVk3aXZ3Mzl2ZVVqSVV3REFDa3RJV3FWVk9TNA?oc=5"
-    },
-    {
-     "source": "원/달러 환율",
-     "title": "원·달러 환율 급등락에 은행권 '자본비율 부담' 주목 - 세이프머니",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzanNZYU1Ja0pjeG5UcUlwYmZIdkdPN1phTzZJRER0YVJXeUxFcEFlT0ZLaG1QcF9wdTBrcmpSV0ppeXJBbTBIUWdGOGRZRlB5QnAxM0pLdEhsVVEzYTdxdFFKSlF3MjFDN1ExSkdB?oc=5"
-    },
-    {
-     "source": "원/달러 환율",
-     "title": "[환율마감] 위험선호 회복⋯원·달러 이틀째 하락 이달 첫 1330원대 안착 - 이투데이",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB0dWlKeUt6d2dDZGRmbXoweEVfSG1Pak03QXlLWXgzZ1BwbWluZDU1WmEwbFlRSlhVZy1IbGVQNmtkaU5XMHZSMTk5bVllU0IzZ0dnMg?oc=5"
-    },
-    {
-     "source": "원/달러 환율",
-     "title": "[외환] 원·달러 환율 1337.5원 마감···9.6원↓ - 서울파이낸스",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81c2tpOXpQd19Hck41VHhvdzNhTG4zbjhwV3pzRVBYV1dPTTg5Q0N2SlFDbUx1YnlUVEZsRU80TFNfbVFTR1liOF84V2JOTUhoNnN2dFZuN2pvcWN2ejBUMkxnNG9maE10Qmc?oc=5"
-    },
-    {
-     "source": "원/달러 환율",
-     "title": "원·달러 환율 이틀째 하락…9.6원 내린 1337.5원 마감 [김혜란의 FX] - 서울경제",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA4aG1WcWxxRUhKOHR5WmZBRTVWWXN4b09NSG03Z2x1aGFWZDZVQXRZOGVhVGdsWS1PVGFYMWdTTGpuVzVJVnBiZm5kYzBqNVQtT3fSAVNBVV95cUxPVWppMXNWeE44VDFMM0NIRXJ2OFI4dDFWRXBKQXptY2VmeHJxMThQRnlpS20zeV9iSHFMejFSTXFXU25BMjliYWN0Rk1Pd3pZWkY1SQ?oc=5"
+     "source": "Yonhap News (한국 영문)",
+     "title": "S. Korean won strengthens against U.S. dollar after BOK holds key rate - Yonhap News Agency",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wWUZaSHJtcVVnUkJJQ3MxSnJNS3YxTmJYRXJPaENCdEhzUEtsNlc3TDZNVk1ySkhha2hMZnF2RUlwMUktYmtBQ3RqdlFUX1pvX3BQNm9ieVpUdw?oc=5"
     }
    ],
    "fc_lines": [
-    "1주: -12.0원 → 1330.28 (krw_strong, conf 62%)",
-    "1개월: -26.0원 → 1316.28 (krw_strong, conf 56%)",
-    "3개월: -70.0원 → 1272.28 (krw_strong, conf 26%)",
-    "1년: -12.0원 → 1330.28 (krw_strong, conf 48%)"
+    "1주: -10.0원 → 1308.38 (krw_strong, conf 62%)",
+    "1개월: -25.0원 → 1293.38 (krw_strong, conf 73%)",
+    "3개월: -69.0원 → 1249.38 (krw_strong, conf 32%)",
+    "1년: -12.0원 → 1306.38 (krw_strong, conf 48%)"
    ]
   }
  },
@@ -300,24 +300,24 @@
    "academic": {
     "horizons": {
      "1w": {
-      "delta_krw": -9.5,
+      "delta_krw": -8.0,
       "confidence": 0.62
      },
      "1m": {
-      "delta_krw": -19.0,
-      "confidence": 0.63
+      "delta_krw": -14.0,
+      "confidence": 0.65
      },
      "3m": {
-      "delta_krw": -33.0,
+      "delta_krw": -21.0,
       "confidence": 0.6
      },
      "12m": {
-      "delta_krw": -50.0,
-      "confidence": 0.55
+      "delta_krw": -28.0,
+      "confidence": 0.52
      }
     },
-    "synthesis": "세 에이전트 모두 원화 강세 방향에 일치하며, 핵심 근거는 ①IMF REER/BEER 대비 USD/KRW 1340의 고평가(공정가치 1270~1290 추정), ②Dornbusch 오버슈트 복귀 모멘텀, ③US-KR 10Y 금리차 +0.46pp로의 급격한 압축에 따른 달러 캐리 인센티브 약화이다. 단기(1w~1m)는 Dornbusch 복귀와 리스크온(VIX~20.8)이 지배하며, 중기(3m)는 BoP 흑자·PPP 복귀가 가세하고, 장기(12m)는 IMF·BIS 공정가치 수렴이 주도하되 구조적 불확실성으로 신뢰도를 하향 조정한다.",
-    "key_debate": "최대 이견은 12m 경로로, Monetary_BoP(-72)와 Intl_Bodies(-65)는 PPP·BoP 구조적 복귀를 강조해 대폭 강세를 주장한 반면 Academic_FX(-12)는 UIP 잔차·리스크 프리미엄 지속을 이유로 장기 복귀폭이 제한적이라 보았으며, 위원회 앵커(-53)를 참조하여 중간값(-50)으로 절충하되 Academic_FX의 장기 불확실성 경고를 반영해 신뢰도를 낮게 유지했다.",
+    "synthesis": "학계 그룹 3개 에이전트 모두 KRW 강세(krw_strong) 방향에 합의하며, 단기(1w~1m)는 블룸버그 뉴스플로우 모멘텀·센티먼트 및 미-한 금리스프레드 축소(carry 압축)가 원화 절상을 견인한다는 견해가 지배적이다. 중기(3m)는 IMF REER 갭·OECD PPP 저평가 신호와 BOP 개선이 추가 절상 여력을 지지하나, 장기(12m)에서는 Academic_FX의 모멘텀 소멸 우려(-10)와 Intl_Bodies·Monetary_BoP의 구조적 절상 지속(-38~-40) 간 견해 차가 커 신뢰도가 하락한다. 전체 위원회 앵커(-7/-17/-28/-39)를 참조해 장기 추정치를 보수적으로 조정하되, 이론적 기반이 견고한 Monetary_BoP(conf 68%)와 Academic_FX(conf 62%)에 상대적으로 높은 가중을 부여했다.",
+    "key_debate": "12m 호라이즌에서 Academic_FX(-10, 모멘텀 소멸·평균회귀 가정)와 Monetary_BoP/Intl_Bodies(-38~-40, 구조적 BOP·REER 저평가 지속)의 격차(최대 30원)가 가장 컸으며, 장기 모형 불확실성을 반영해 중간값(-28)에 가깝게 절충하고 신뢰도를 0.52로 하향 조정하여 정리했다.",
     "group": "학계(Academic)",
     "agents": [
      "Intl_Bodies",
@@ -328,24 +328,24 @@
    "public": {
     "horizons": {
      "1w": {
-      "delta_krw": -6.0,
-      "confidence": 0.52
+      "delta_krw": -7.5,
+      "confidence": 0.62
      },
      "1m": {
-      "delta_krw": -15.0,
-      "confidence": 0.57
+      "delta_krw": -17.0,
+      "confidence": 0.63
      },
      "3m": {
       "delta_krw": -27.0,
-      "confidence": 0.58
+      "confidence": 0.6
      },
      "12m": {
-      "delta_krw": -50.0,
-      "confidence": 0.56
+      "delta_krw": -38.0,
+      "confidence": 0.57
      }
     },
-    "synthesis": "공공·정책 경로 전반에서 KRW 완만한 강세 신호가 수렴한다: 미-한 10Y 금리차 축소(+0.46pp), EUR/USD 1.11대 유지로 DXY 추가 상승 압력 제한, BOK 총재의 원화 저평가 발언과 MoF 구두개입(1,340선), 그리고 BOJ 조기 정상화 지연으로 엔 캐리 청산 꼬리리스크가 단기 완화된 점이 복합적으로 원화를 지지한다. 단기(1w)는 DXY 100 상향 돌파 압력과 Fed 정책 불확실성이 일부 상쇄하여 강세 폭이 제한되나, 중·장기로 갈수록 달러 연화 기조와 한국 경상수지 흑자 구조가 누적 원화 강세 경로를 뒷받침한다.",
-    "key_debate": "Fed_Policy 에이전트만 DXY 100 돌파·Fed 불확실성을 근거로 1w 거의 중립(+5)을 주장했으나, 나머지 5개 에이전트가 동일 구간에서 -8을 제시하고 금리차 축소·BOK 스탠스·EUR/USD 안정 등 다층적 근거를 공유하므로 다수 견해에 가중하여 1w를 -6으로 절충 조정했다.",
+    "synthesis": "퍼블릭 그룹의 압도적 다수(BOK·US_Fiscal·Korea_External·ECB·BOJ 5개 에이전트)는 반도체/HBM 수출 주도의 실질 달러 공급 증가와 경상수지 개선을 근거로 원화 강세를 일관되게 지지하며, 이는 위원회 전체 앵커와도 정합한다. Fed_Policy만이 FOMC 경계감과 미 단기금리(2Y 4.79%) 상승을 이유로 단기 달러 강세 가능성을 제기했으나, 신뢰도(30%)가 낮고 여타 에이전트의 구조적 근거에 비해 취약하여 소수 의견으로 처리했다. 결과적으로 반도체 수출 사이클, BOK의 점진적 완화 기조, 엔 캐리 안정 등 복합 요인이 단기~중기 원화 강세 흐름을 뒷받침한다.",
+    "key_debate": "Fed_Policy의 단기 달러 강세론(FOMC 매파 우려, 미 2Y 고금리)과 나머지 5개 에이전트의 원화 강세론 간 이견이 가장 컸으나, Fed_Policy의 낮은 신뢰도(30%)와 반도체 수출의 실증적 달러 공급 근거의 우위를 감안해 원화 강세 방향으로 수렴했다.",
     "group": "퍼블릭(Public)",
     "agents": [
      "Fed_Policy",
@@ -364,19 +364,19 @@
      },
      "1m": {
       "delta_krw": -18.0,
-      "confidence": 0.62
+      "confidence": 0.65
      },
      "3m": {
-      "delta_krw": -35.0,
-      "confidence": 0.58
+      "delta_krw": -30.0,
+      "confidence": 0.6
      },
      "12m": {
-      "delta_krw": -52.0,
+      "delta_krw": -45.0,
       "confidence": 0.55
      }
     },
-    "synthesis": "그룹 전원이 KRW 강세 방향에 동의하며, 근거는 세 축으로 수렴한다: (1) US10Y-KR10Y 스프레드 +0.46pp로 급격히 압축되어 달러 캐리 메리트가 사실상 소멸, (2) 기재부·BOK Rhee 총재의 명시적 구두개입으로 추가 원화 약세에 대한 당국 용인 한도가 1,340-1,350 수준임이 확인, (3) VIX ~20.8·S&P 사상 최고권·USD/CNY 6.65 yuan 강세 등 글로벌 리스크온 환경이 EM 통화 전반을 지지. 단기(1w/1m)는 에이전트 간 추정치가 -8/-18원으로 완전히 수렴하여 신뢰도가 가장 높고, 3m 이후에는 Consensus·CNY_Asia_EM(-45~-48) 대비 Technical_Flow·Samsung_Sec(-20~-30)의 보수적 견해를 절충해 -35원으로 조정하며, 12m는 글로벌 리스크·MS달러스마일·BEER 공정가치 등을 감안해 -52원으로 위원회 앵커에 근접하게 설정했다.",
-    "key_debate": "최대 이견은 3m·12m 경로 속도로, CNY_Asia_EM·Consensus가 -45~-70원의 가파른 강세를 주장한 반면 Technical_Flow·Samsung_Sec·Rate_Carry는 -10~-20원의 완만한 복귀를 선호했으나, BEER 공정가치(1,290-1,310) 도달까지의 거리와 당국 개입 비선형성을 감안해 중간값(-35/-52원)으로 수렴시켰다.",
+    "synthesis": "본 그룹의 압도적 통합 견해는 KRW 강세(USD/KRW 하락)로, 핵심 근거는 세 가지다: (1) HBM·AI 반도체 수출 붐에 따른 실질 달러 공급(기업 환전 수요)이 스팟 시장에 직접 유입되며 1,314원대 2년2개월 최저를 이미 갱신했고, (2) USD/CNY 6.66대 위안 안정이 아시아 EM 전반의 KRW 강세 앵커 역할을 하며, (3) GSDEER 기준 스팟(1,318)이 공정가치(~1,240–1,260) 대비 명백히 저평가된 상태로 중기 복귀 압력이 존재한다. 셀사이드 데스크(GS·JPM·MS·Nomura·Citi·Samsung·Mirae) 전원이 방향성을 공유하며 위원회 앵커(-7/-17/-28/-39)보다 소폭 공격적인 강세 경로를 지지하고, 12개월 목표는 -45원으로 수렴했다.",
+    "key_debate": "Rate_Carry 에이전트만 금리 캐리 불리(KRW 금리 메리트 약화)를 이유로 중립(Δ0, conf 30%)을 고수했으나, 나머지 13개 에이전트 전원이 반도체 수출 플로우·CNY 앵커·달러 스마일 약세 국면을 근거로 KRW 강세를 지지해 캐리 신호는 소수 의견으로 가중치를 최소화하고 플로우·모멘텀·펀더멘털 연합 견해를 채택했다.",
     "group": "프라이빗(Private)",
     "agents": [
      "Rate_Carry",
@@ -396,51 +396,34 @@
     ]
    },
    "chief": {
-    "reconciliation": "단기(1w·1m)는 수급·모멘텀·캐리에 강점을 가진 프라이빗(-8/-18)과 퍼블릭(-6/-15)에 60% 가중하고 학계(-10/-19)를 보조로 활용해 각각 -8.0/-17.5원으로 확정했다. VIX~20.8 리스크온, 금리차 급압축(+0.46pp), 당국 구두개입(1,340선) 등 단기 가격 신호가 세 섹터에서 공통으로 출현해 신뢰도를 상대적으로 높게 유지했다. 중기(3m)는 BoP 구조·PPP 복귀가 가세하므로 학계(-33)와 프라이빗(-35)에 50%, 퍼블릭(-27)에 30%, 데스크 구조 전제(해외 재투자에 따른 환류 갭 → 원화 강세 과장 억제)에 20%를 반영해 -32.0원으로 보수 절충했다. 장기(12m)는 IMF·BIS 공정가치 수렴 명제를 가진 학계(-50)와 퍼블릭(-50)·프라이빗(-52)이 사실상 수렴하나, 데스크 구조 전제(해외투자 급증→구조적 원약세 비대칭, 흑자의 환류 불확실성)와 UIP 잔차·리스크 프리미엄 지속 경고를 감안해 -50.0원으로 하방 절제하고 신뢰도를 가장 낮게 설정했다.",
-    "horizons": {
-     "1w": {
-      "delta_krw": -8.0,
-      "confidence": 0.62
-     },
-     "1m": {
-      "delta_krw": -17.5,
-      "confidence": 0.61
-     },
-     "3m": {
-      "delta_krw": -32.0,
-      "confidence": 0.58
-     },
-     "12m": {
-      "delta_krw": -50.0,
-      "confidence": 0.54
-     }
-    }
+    "reconciliation": "(수석 종합 실패 — 정량 앵커 사용)",
+    "horizons": {}
    },
    "members": {
     "academic": [
      {
       "name": "Intl_Bodies",
       "signal": "krw_strong",
-      "delta_1m": -18.0,
-      "conf": 0.52,
+      "delta_1m": -10.0,
+      "conf": 0.48,
       "round": 1,
       "revised": false
      },
      {
       "name": "Academic_FX",
       "signal": "krw_strong",
-      "delta_1m": -16.0,
-      "conf": 0.66,
+      "delta_1m": -15.0,
+      "conf": 0.62,
       "round": 2,
       "revised": true
      },
      {
       "name": "Monetary_BoP",
       "signal": "krw_strong",
-      "delta_1m": -22.0,
-      "conf": 0.65,
-      "round": 1,
-      "revised": false
+      "delta_1m": -15.0,
+      "conf": 0.68,
+      "round": 2,
+      "revised": true
      }
     ],
     "public": [
@@ -456,31 +439,31 @@
       "name": "BOK_Policy",
       "signal": "krw_strong",
       "delta_1m": -18.0,
-      "conf": 0.6,
+      "conf": 0.65,
       "round": 1,
       "revised": false
      },
      {
       "name": "US_Fiscal_Dollar",
       "signal": "krw_strong",
-      "delta_1m": -15.0,
-      "conf": 0.58,
-      "round": 2,
-      "revised": true
+      "delta_1m": -18.0,
+      "conf": 0.6,
+      "round": 1,
+      "revised": false
      },
      {
       "name": "Korea_External",
-      "signal": "neutral",
-      "delta_1m": -12.0,
-      "conf": 0.52,
+      "signal": "krw_strong",
+      "delta_1m": -18.0,
+      "conf": 0.65,
       "round": 1,
       "revised": false
      },
      {
       "name": "ECB_Global_CB",
       "signal": "krw_strong",
-      "delta_1m": -18.0,
-      "conf": 0.58,
+      "delta_1m": -15.0,
+      "conf": 0.55,
       "round": 1,
       "revised": false
      },
@@ -496,9 +479,9 @@
     "private": [
      {
       "name": "Rate_Carry",
-      "signal": "krw_strong",
-      "delta_1m": -16.0,
-      "conf": 0.58,
+      "signal": "krw_weak",
+      "delta_1m": 0.0,
+      "conf": 0.3,
       "round": 2,
       "revised": true
      },
@@ -514,23 +497,23 @@
       "name": "Technical_Flow",
       "signal": "krw_strong",
       "delta_1m": -18.0,
-      "conf": 0.5,
+      "conf": 0.45,
       "round": 1,
       "revised": false
      },
      {
       "name": "CNY_Asia_EM",
       "signal": "krw_strong",
-      "delta_1m": -22.0,
-      "conf": 0.6,
+      "delta_1m": -18.0,
+      "conf": 0.58,
       "round": 1,
       "revised": false
      },
      {
       "name": "Consensus",
       "signal": "krw_strong",
-      "delta_1m": -20.0,
-      "conf": 0.57,
+      "delta_1m": -18.0,
+      "conf": 0.63,
       "round": 1,
       "revised": false
      },
@@ -538,15 +521,15 @@
       "name": "Market_Linkage",
       "signal": "krw_strong",
       "delta_1m": -18.0,
-      "conf": 0.65,
+      "conf": 0.68,
       "round": 1,
       "revised": false
      },
      {
       "name": "News_Sentiment",
       "signal": "krw_strong",
-      "delta_1m": -18.0,
-      "conf": 0.6,
+      "delta_1m": -15.0,
+      "conf": 0.65,
       "round": 1,
       "revised": false
      },
@@ -554,7 +537,7 @@
       "name": "Desk_GS",
       "signal": "krw_strong",
       "delta_1m": -18.0,
-      "conf": 0.58,
+      "conf": 0.6,
       "round": 1,
       "revised": false
      },
@@ -570,7 +553,7 @@
       "name": "Desk_MS",
       "signal": "krw_strong",
       "delta_1m": -18.0,
-      "conf": 0.58,
+      "conf": 0.65,
       "round": 1,
       "revised": false
      },
@@ -578,7 +561,7 @@
       "name": "Desk_Nomura",
       "signal": "krw_strong",
       "delta_1m": -18.0,
-      "conf": 0.58,
+      "conf": 0.65,
       "round": 1,
       "revised": false
      },
@@ -586,7 +569,7 @@
       "name": "Desk_Citi",
       "signal": "krw_strong",
       "delta_1m": -18.0,
-      "conf": 0.58,
+      "conf": 0.65,
       "round": 1,
       "revised": false
      },
@@ -594,7 +577,7 @@
       "name": "Desk_Samsung_Sec",
       "signal": "krw_strong",
       "delta_1m": -18.0,
-      "conf": 0.58,
+      "conf": 0.65,
       "round": 1,
       "revised": false
      },
@@ -602,30 +585,30 @@
       "name": "Desk_Mirae",
       "signal": "krw_strong",
       "delta_1m": -18.0,
-      "conf": 0.58,
+      "conf": 0.65,
       "round": 1,
       "revised": false
      }
     ]
    },
    "collaboration": {
-    "consensus_1m": -16.1,
+    "consensus_1m": -12.9,
     "outlier_count": 5,
     "revised_count": 4,
     "reviews": [
      {
-      "agent": "Academic_FX",
-      "group": "academic",
-      "before_delta": 15.0,
-      "after_delta": -16.0,
-      "before_signal": "neutral",
-      "after_signal": "krw_strong",
+      "agent": "Rate_Carry",
+      "group": "private",
+      "before_delta": 18.0,
+      "after_delta": 0.0,
+      "before_signal": "krw_weak",
+      "after_signal": "krw_weak",
       "revised": true
      },
      {
-      "agent": "US_Fiscal_Dollar",
-      "group": "public",
-      "before_delta": 5.0,
+      "agent": "Academic_FX",
+      "group": "academic",
+      "before_delta": 16.0,
       "after_delta": -15.0,
       "before_signal": "neutral",
       "after_signal": "krw_strong",
@@ -641,22 +624,22 @@
       "revised": true
      },
      {
+      "agent": "Monetary_BoP",
+      "group": "academic",
+      "before_delta": 3.0,
+      "after_delta": -15.0,
+      "before_signal": "krw_strong",
+      "after_signal": "krw_strong",
+      "revised": true
+     },
+     {
       "agent": "Fed_Policy",
       "group": "public",
       "before_delta": 0.0,
       "after_delta": 0.0,
-      "before_signal": "neutral",
-      "after_signal": "krw_strong",
-      "revised": false
-     },
-     {
-      "agent": "Rate_Carry",
-      "group": "private",
-      "before_delta": 0.0,
-      "after_delta": -16.0,
       "before_signal": "krw_weak",
       "after_signal": "krw_strong",
-      "revised": true
+      "revised": false
      }
     ]
    },
@@ -666,8 +649,8 @@
     "3m": "aligned",
     "12m": "aligned"
    },
-   "spot": 1340.3800048828125
+   "spot": 1318.3800048828125
   },
-  "updated_at": "2026-11-10T14:50:59.081368"
+  "updated_at": "2026-12-08T14:07:23.107096"
  }
 }
