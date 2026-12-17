@@ -3540,7 +3540,7 @@
   "regime": "KOREA_DECOUPLING",
   "secondary": "KRW_STRENGTH",
   "confidence": 0.5206,
-  "risk_on": -0.0997,
+  "risk_on": -0.0995,
   "coverage": 0.75,
   "weights": {
    "KOREA_EQUITY": 0.2186,
