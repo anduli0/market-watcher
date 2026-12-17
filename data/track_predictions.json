@@ -3514,13 +3514,13 @@
   "regime": "KOREA_DECOUPLING",
   "secondary": "KRW_STRENGTH",
   "confidence": 0.5206,
-  "risk_on": -0.0998,
+  "risk_on": -0.0996,
   "coverage": 0.75,
   "weights": {
-   "KOREA_EQUITY": 0.2185,
+   "KOREA_EQUITY": 0.2186,
    "CASH": 0.216,
-   "US_EQUITY": 0.1997,
-   "US_TREASURY": 0.1278,
+   "US_EQUITY": 0.1998,
+   "US_TREASURY": 0.1277,
    "GOLD": 0.1072,
    "BITCOIN": 0.071,
    "USD": 0.0597
