@@ -1,6 +1,6 @@
 {
- "as_of_utc": "2026-12-20T18:42:00.339502+00:00",
- "as_of_kst": "2026-12-21T03:42:00.339502+09:00",
+ "as_of_utc": "2026-12-20T22:05:53.386835+00:00",
+ "as_of_kst": "2026-12-21T07:05:53.386835+09:00",
  "warming": false,
  "mode": "READ_ONLY",
  "live_armed": false,
@@ -86,8 +86,8 @@
    "regime": "RISK_ON_FRAGILE",
    "expected_move": null,
    "unit": null,
-   "data_quality": 0.91,
-   "age_seconds": 10069,
+   "data_quality": 0.79,
+   "age_seconds": 22302,
    "stale": false
   },
   {
@@ -100,7 +100,7 @@
    "expected_move": "-18.0",
    "unit": "SCORE",
    "data_quality": 0.54,
-   "age_seconds": 3081,
+   "age_seconds": 15314,
    "stale": false
   }
  ],
@@ -113,11 +113,11 @@
   "coverage": 0.75,
   "transition_risk": 1.0,
   "probabilities": {
-   "KRW_STRENGTH": 0.3177,
-   "KOREA_DECOUPLING": 0.3177,
-   "REGIME_UNCERTAIN": 0.1931,
-   "RECESSION_RISK": 0.0953,
-   "DEFENSIVE_ROTATION": 0.0762
+   "KRW_STRENGTH": 0.3171,
+   "KOREA_DECOUPLING": 0.3171,
+   "REGIME_UNCERTAIN": 0.1945,
+   "RECESSION_RISK": 0.0951,
+   "DEFENSIVE_ROTATION": 0.0761
   },
   "supporting": [],
   "contradictory": [],
@@ -136,7 +136,7 @@
  },
  "cio": {
   "strategy_brief": "오늘의 전략 — 시장은 '한국 따로 가기(디커플링)' 국면(확신 50%)으로, 중립 기조가 적절합니다. 현금은 약 31% 확보한 채, 늘릴 곳은 [CASH, US_LARGE_CAP], 줄일 곳은 [KOREA_LARGE_CAP]입니다. 방향이 엇갈리는 구간이라 한쪽 베팅보다 분산과 현금 여력 확보가 우선입니다. (매일 갱신되는 참고 전략이며 투자 권유가 아닙니다.)",
-  "risk_on_score": -0.0562,
+  "risk_on_score": -0.0561,
   "target_cash_ratio": 0.3112,
   "asset_class_allocation": {
    "EQUITY": 0.3653,
@@ -157,19 +157,19 @@
   "watcher_weights": [
    {
     "watcher": "KOSPI_WATCHER",
-    "weight": 0.2918,
+    "weight": 0.2752,
     "components": {
      "accuracy": 0.5429,
      "regime_suitability": 1.0,
      "horizon_suitability": 1.0,
-     "freshness": 0.9068,
+     "freshness": 0.7935,
      "independence": 0.9,
      "calibration": 0.7
     }
    },
    {
     "watcher": "KRW_WATCHER",
-    "weight": 0.4011,
+    "weight": 0.4324,
     "components": {
      "accuracy": 0.752,
      "regime_suitability": 0.9,
@@ -181,12 +181,12 @@
    },
    {
     "watcher": "US_WATCHER",
-    "weight": 0.3071,
+    "weight": 0.2924,
     "components": {
      "accuracy": 0.48,
      "regime_suitability": 1.0,
      "horizon_suitability": 1.0,
-     "freshness": 0.9715,
+     "freshness": 0.8582,
      "independence": 1.0,
      "calibration": 0.7
     }
@@ -518,7 +518,7 @@
   ]
  },
  "realestate": {
-  "as_of": "2026-12-20T18:42:00.339502Z",
+  "as_of": "2026-12-20T22:05:53.386835Z",
   "stance": {
    "kr_rate_env": "긴축·금리 인상 (2026년 약 2회 인상 전망)",
    "us_rate_env": "중립",
@@ -1206,7 +1206,7 @@
   ]
  },
  "geopolitics": {
-  "as_of": "2026-12-20T18:42:00.339502Z",
+  "as_of": "2026-12-20T22:05:53.386835Z",
   "risk_level": "보통~높음",
   "risk_rationale": "달러 강세·국면 전환 위험이 있어 지정학 이벤트의 파급이 평소보다 큽니다.",
   "synthesis": "종합하면, 현재 세계 정세의 자산시장 함의는 '한국 따로 가기(디커플링)' 국면과 결합해 지정학 위험도 '보통~높음'로 평가됩니다. 가장 구조적인 축은 미·중 기술 패권과 중앙은행 정책 차별화이며, 단기 변동성의 방아쇠는 중동·유가와 엔 캐리입니다. 달러 약세 흐름이라 신흥국·원화 자산엔 숨통이 트이나, 유가·중동 변수는 여전히 경계 대상입니다. 리스크가 커지는 국면에서는 금·달러·미국채 같은 안전판과 방산·에너지 같은 사건 대응 자산이 방어력을 제공하고, 긴장이 완화되면 그간 눌렸던 한국·신흥국 위험자산의 반등 탄력이 큽니다.",
@@ -1518,7 +1518,7 @@
   ]
  },
  "news_brief": {
-  "as_of": "2026-12-20T18:42:00.339502Z",
+  "as_of": "2026-12-20T22:05:53.386835Z",
   "title": "MARKET WATCHER — 데일리 분석 브리프",
   "market_read": "오늘 수집한 뉴스 7건을 종합하면, 흐름의 무게중심은 '통화정책·금리'에 있습니다. 이를 시장 국면('한국 따로 가기(디커플링)', 종합 위험회피)과 겹쳐 보면 세계 경제 조망 — 위험회피 우위 · 미수렴(4R). 개별 헤드라인을 나열하기보다, 아래처럼 주제별로 묶어 '그래서 자산에 어떤 의미인지'로 재해석했습니다.",
   "themes": [
