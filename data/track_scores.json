@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-22T06:29:51.365790+00:00",
+ "updated_at": "2026-12-22T14:30:27.099119+00:00",
  "summary": {
   "horizon_days": 5,
   "n_predictions": 141,
-  "n_scored": 112,
-  "n_directional": 111,
-  "hit_rate": 0.6667,
-  "avg_stated_confidence": 0.5674,
-  "avg_excess_pct": 0.04,
-  "cum_excess_pct": 4.519,
+  "n_scored": 113,
+  "n_directional": 112,
+  "hit_rate": 0.6607,
+  "avg_stated_confidence": 0.5668,
+  "avg_excess_pct": 0.03,
+  "cum_excess_pct": 3.336,
   "updated_at": null
  },
  "scores": [
@@ -1242,6 +1242,17 @@
    "neutral_return_pct": 3.343,
    "excess_pct": -1.167,
    "risk_spread_pct": 4.346,
+   "hit": false
+  },
+  {
+   "date": "2026-12-14",
+   "regime": "KRW_STRENGTH",
+   "risk_on": -0.1594,
+   "confidence": 0.4995,
+   "portfolio_return_pct": 2.267,
+   "neutral_return_pct": 3.399,
+   "excess_pct": -1.132,
+   "risk_spread_pct": 5.802,
    "hit": false
   }
  ]
