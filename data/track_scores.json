@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T00:37:44.953559+00:00",
+ "updated_at": "2026-12-24T06:59:51.204960+00:00",
  "summary": {
   "horizon_days": 5,
   "n_predictions": 143,
@@ -8,7 +8,7 @@
   "hit_rate": 0.6549,
   "avg_stated_confidence": 0.5659,
   "avg_excess_pct": -0.007,
-  "cum_excess_pct": -0.944,
+  "cum_excess_pct": -0.9,
   "updated_at": null
  },
  "scores": [
@@ -1260,10 +1260,10 @@
    "regime": "KRW_STRENGTH",
    "risk_on": -0.2327,
    "confidence": 0.4652,
-   "portfolio_return_pct": 1.229,
-   "neutral_return_pct": 2.363,
-   "excess_pct": -1.134,
-   "risk_spread_pct": 4.743,
+   "portfolio_return_pct": 1.157,
+   "neutral_return_pct": 2.247,
+   "excess_pct": -1.09,
+   "risk_spread_pct": 4.485,
    "hit": false
   }
  ]
