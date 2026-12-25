@@ -3720,26 +3720,26 @@
  "2026-12-25": {
   "date": "2026-12-25",
   "regime": "KRW_STRENGTH",
-  "secondary": "GOLDILOCKS",
-  "confidence": 0.4694,
-  "risk_on": 0.2606,
+  "secondary": "KOREA_DECOUPLING",
+  "confidence": 0.5099,
+  "risk_on": 0.0981,
   "coverage": 0.75,
   "weights": {
-   "US_EQUITY": 0.4566,
-   "KOREA_EQUITY": 0.1889,
-   "CASH": 0.109,
-   "US_TREASURY": 0.077,
-   "BITCOIN": 0.0704,
-   "GOLD": 0.0641,
-   "USD": 0.034
+   "US_EQUITY": 0.3279,
+   "KOREA_EQUITY": 0.2194,
+   "CASH": 0.1427,
+   "US_TREASURY": 0.1018,
+   "GOLD": 0.0848,
+   "BITCOIN": 0.0765,
+   "USD": 0.0469
   },
   "neutral": {
    "US_EQUITY": 0.35,
    "KOREA_EQUITY": 0.15,
    "CASH": 0.1,
    "US_TREASURY": 0.12,
-   "BITCOIN": 0.08,
    "GOLD": 0.1,
+   "BITCOIN": 0.08,
    "USD": 0.1
   }
  }
