@@ -3747,8 +3747,8 @@
   "date": "2026-12-26",
   "regime": "KRW_STRENGTH",
   "secondary": "KOREA_DECOUPLING",
-  "confidence": 0.5088,
-  "risk_on": 0.0976,
+  "confidence": 0.5093,
+  "risk_on": 0.0978,
   "coverage": 0.75,
   "weights": {
    "US_EQUITY": 0.3279,
