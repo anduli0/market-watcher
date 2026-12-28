@@ -15,8 +15,8 @@ from autopilot.adapters.krw import KrwWatcherAdapter
 from autopilot.domain.enums import Horizon, SignalDirection
 
 FIXTURES = Path(__file__).parent / "fixtures"
-TTL = 14400
-MAX_AGE = 43200
+TTL = 36000
+MAX_AGE = 86400
 # /health.data_last_collected of the captured snapshot (naive UTC in the payload)
 DATA_LAST_COLLECTED = datetime(2026, 12, 28, 2, 21, 28, 368219, tzinfo=UTC)
 FETCHED_AT = datetime(2026, 12, 28, 4, 30, tzinfo=UTC)
@@ -114,3 +114,14 @@ def test_fetch_latest_drops_replayed_mirror_cache(monkeypatch):
     assert res.signals == []
     assert res.dropped_stale == 4
     assert res.errors == ["all signals older than max_age_seconds"]
+
+
+def test_watcher_config_krw_ttl_covers_observed_cron_cadence():
+    """config/watchers.yml must cover krw-watcher's real sweep gaps (median 3.9h, max 8.4h)."""
+    import yaml
+
+    root = Path(__file__).resolve().parents[1]
+    cfg = yaml.safe_load((root / "config" / "watchers.yml").read_text(encoding="utf-8"))["krw_watcher"]
+    assert cfg["ttl_seconds"] >= 8.4 * 3600  # longest observed gap over the last week
+    assert cfg["max_age_seconds"] > cfg["ttl_seconds"]
+    assert (cfg["ttl_seconds"], cfg["max_age_seconds"]) == (TTL, MAX_AGE)
