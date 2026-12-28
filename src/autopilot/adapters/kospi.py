@@ -37,20 +37,27 @@ class KospiWatcherAdapter(WatcherAdapter):
         return "/health"
 
     @classmethod
-    def parse(cls, body: Any, fetched_at: datetime, ttl_seconds: int) -> list[NormalizedSignal]:
+    def parse(
+        cls,
+        body: Any,
+        fetched_at: datetime,
+        ttl_seconds: int,
+        *,
+        source_at: datetime | None = None,
+    ) -> list[NormalizedSignal]:
         if not isinstance(body, dict) or "direction" not in body or "as_of" not in body:
             raise ValueError("expected a MarketPrediction object")
-        source_at = parse_iso_utc(body["as_of"])
+        data_at = parse_iso_utc(body["as_of"])
         horizon = _HORIZON.get(body.get("horizon", "D5"), Horizon.D5)
         completeness = _COMPLETENESS.get(body.get("data_quality", "OK"), 0.7)
         generated_by = body.get("generated_by", "?")
         schema_v = body.get("schema_version", "?")
         return [
             NormalizedSignal(
-                signal_id=make_signal_id(cls.watcher, _TARGET, horizon.value, source_at),
+                signal_id=make_signal_id(cls.watcher, _TARGET, horizon.value, data_at),
                 watcher=cls.watcher,
                 generated_at=fetched_at,
-                source_data_at=source_at,
+                source_data_at=data_at,
                 model_version=f"kospi-{schema_v}-{generated_by}",
                 target=_TARGET,
                 regime=body.get("regime"),
@@ -58,7 +65,7 @@ class KospiWatcherAdapter(WatcherAdapter):
                 direction=_DIRECTION.get(body["direction"], SignalDirection.NEUTRAL),
                 confidence=_clamp01(body.get("confidence", 0.0)),
                 ttl_seconds=ttl_seconds,
-                data_quality=quality(source_at, fetched_at, ttl_seconds, completeness=completeness),
+                data_quality=quality(data_at, fetched_at, ttl_seconds, completeness=completeness),
             )
         ]
 
