@@ -3797,28 +3797,28 @@
  },
  "2026-12-28": {
   "date": "2026-12-28",
-  "regime": "KRW_STRENGTH",
-  "secondary": "KOREA_DECOUPLING",
-  "confidence": 0.5087,
-  "risk_on": 0.0976,
-  "coverage": 0.75,
+  "regime": "KOREA_DECOUPLING",
+  "secondary": "HAWKISH_GROWTH",
+  "confidence": 0.5641,
+  "risk_on": 0.0679,
+  "coverage": 1.0,
   "weights": {
-   "US_EQUITY": 0.3279,
-   "KOREA_EQUITY": 0.2193,
-   "CASH": 0.1428,
-   "US_TREASURY": 0.1018,
-   "GOLD": 0.0849,
-   "BITCOIN": 0.0764,
-   "USD": 0.0469
+   "US_EQUITY": 0.2816,
+   "KOREA_EQUITY": 0.2137,
+   "CASH": 0.1377,
+   "US_TREASURY": 0.1237,
+   "USD": 0.1234,
+   "GOLD": 0.0641,
+   "BITCOIN": 0.0557
   },
   "neutral": {
    "US_EQUITY": 0.35,
    "KOREA_EQUITY": 0.15,
    "CASH": 0.1,
    "US_TREASURY": 0.12,
+   "USD": 0.1,
    "GOLD": 0.1,
-   "BITCOIN": 0.08,
-   "USD": 0.1
+   "BITCOIN": 0.08
   }
  }
 }
