@@ -48,44 +48,45 @@ STATIC_NOTICE = (
 
 # ── KRW watcher mirror-cache ─────────────────────────────────────────────────
 # fed/kospi/us watchers publish cloud-fresh static API mirrors (their own Actions
-# pipelines), so this build consumes them directly. The KRW watcher has no cloud
-# mirror (private repo, PC-hosted) — so: while its live URL answers, cache every
-# consumed endpoint to data/krw_mirror.json (committed back); when it is
-# unreachable, replay the cache from a localhost server. Payload timestamps are
-# untouched, so the adapters' own TTL/staleness handling stays honest.
+# pipelines) that keep the live API paths, so this build consumes them directly.
+# The KRW watcher's cloud snapshot is its GitHub Pages site (krw-watcher
+# scripts/ci_daily.py) — flat files under /data named after the path with '/' -> '_'
+# (data/api_forecast.json, data/health.json, ...), so the paths are translated here.
+# Sources, in order of preference:
+#   1. the configured live API (KRW_WATCHER_BASE_URL + /api/...)
+#   2. the GitHub Pages snapshot (KRW_WATCHER_PAGES_BASE_URL, or the default below)
+#   3. the last cached snapshot in data/krw_mirror.json (committed back), replayed
+# Every source is cached to data/krw_mirror.json. Payload timestamps are untouched,
+# so the adapters' own TTL/staleness handling stays honest (the KRW adapter anchors
+# source_data_at to /health.data_last_collected).
 KRW_PATHS = ("/health", "/api/forecast", "/api/accuracy", "/api/briefing/latest", "/api/hierarchy")
+KRW_PAGES_BASE_DEFAULT = "https://anduli0.github.io/krw-watcher"
+# live API path -> snapshot file name in krw-watcher GitHub Pages (ci_daily.py)
+_KRW_PAGES_FILES = {
+    "/health": "health.json",
+    "/api/forecast": "api_forecast.json",
+    "/api/accuracy": "api_accuracy.json",
+    "/api/briefing/latest": "api_briefing_latest.json",
+    "/api/hierarchy": "api_hierarchy.json",
+}
 _KRW_MIRROR_PORT = 18299
 
 
-def _resolve_krw_base(data_dir: Path) -> str | None:
+def _krw_pages_url(pages_base: str, path: str) -> str | None:
+    """Map a live KRW API path onto its flat file URL on the GitHub Pages snapshot."""
+    name = _KRW_PAGES_FILES.get(path)
+    if not name:
+        return None
+    root = pages_base.rstrip("/")
+    if root.endswith("/data"):
+        root = root[: -len("/data")]
+    return f"{root}/data/{name}"
+
+
+def _serve_krw_mirror(mirror: dict[str, Any]) -> str:
+    """Serve payloads under the live API paths on localhost for the adapters."""
     import http.server
     import threading
-    import urllib.request
-
-    base = os.environ.get("KRW_WATCHER_BASE_URL", "http://127.0.0.1:8010").rstrip("/")
-    mirror_path = data_dir / "krw_mirror.json"
-
-    def fetch(path: str) -> Any | None:
-        try:
-            with urllib.request.urlopen(base + path, timeout=45) as r:
-                return json.loads(r.read().decode("utf-8")) if r.status == 200 else None
-        except Exception:  # noqa: BLE001 — reachability probe
-            return None
-
-    if fetch("/api/forecast") is not None:  # live source is up -> refresh the cache
-        mirror = {p: body for p in KRW_PATHS if (body := fetch(p)) is not None}
-        if mirror.get("/api/forecast") is not None:
-            _write_json(mirror_path, mirror)
-        print(f"krw: live ({base}) — mirror cached ({len(mirror)} endpoints)")
-        return base
-
-    try:
-        mirror = json.loads(mirror_path.read_text(encoding="utf-8"))
-    except (OSError, ValueError):
-        mirror = None
-    if not isinstance(mirror, dict) or "/api/forecast" not in mirror:
-        print("krw: unreachable and no mirror cache — KRW coverage will be 0")
-        return None
 
     class Handler(http.server.BaseHTTPRequestHandler):
         def do_GET(self) -> None:  # noqa: N802 — stdlib naming
@@ -101,9 +102,61 @@ def _resolve_krw_base(data_dir: Path) -> str | None:
 
     server = http.server.ThreadingHTTPServer(("127.0.0.1", _KRW_MIRROR_PORT), Handler)
     threading.Thread(target=server.serve_forever, daemon=True).start()
+    return f"http://127.0.0.1:{_KRW_MIRROR_PORT}"
+
+
+def _resolve_krw_base(data_dir: Path) -> str | None:
+    import urllib.request
+
+    base = os.environ.get("KRW_WATCHER_BASE_URL", "http://127.0.0.1:8010").rstrip("/")
+    mirror_path = data_dir / "krw_mirror.json"
+
+    def fetch(url: str) -> Any | None:
+        try:
+            with urllib.request.urlopen(url, timeout=45) as r:
+                return json.loads(r.read().decode("utf-8")) if r.status == 200 else None
+        except Exception:  # noqa: BLE001 — reachability probe
+            return None
+
+    # Pages base: an explicit override, else the configured base when it already points
+    # at GitHub Pages, else krw-watcher's known Pages site.
+    pages_base = (
+        os.environ.get("KRW_WATCHER_PAGES_BASE_URL", "").strip().rstrip("/")
+        or (base if "github.io" in base else KRW_PAGES_BASE_DEFAULT)
+    )
+
+    def fetch_live(path: str) -> Any | None:
+        return fetch(base + path)
+
+    def fetch_pages(path: str) -> Any | None:
+        url = _krw_pages_url(pages_base, path)
+        return fetch(url) if url else None
+
+    for source, label, fetch_endpoint in (
+        ("live", base, fetch_live),
+        ("pages", pages_base, fetch_pages),
+    ):
+        if fetch_endpoint("/api/forecast") is None:  # source is down -> try the next one
+            continue
+        mirror = {p: body for p in KRW_PATHS if (body := fetch_endpoint(p)) is not None}
+        if mirror.get("/api/forecast") is not None:
+            _write_json(mirror_path, mirror)
+        print(f"krw: {source} ({label}) — mirror cached ({len(mirror)} endpoints)")
+        if source == "live":
+            return base  # live API already serves the paths the adapters call
+        # Pages uses flat file names rather than live API paths -> translate on localhost.
+        return _serve_krw_mirror(mirror)
+
+    try:
+        mirror = json.loads(mirror_path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        mirror = None
+    if not isinstance(mirror, dict) or "/api/forecast" not in mirror:
+        print("krw: unreachable and no mirror cache — KRW coverage will be 0")
+        return None
     print(f"krw: unreachable — replaying mirror cache on :{_KRW_MIRROR_PORT} "
           "(source timestamps preserved; staleness handled by adapters)")
-    return f"http://127.0.0.1:{_KRW_MIRROR_PORT}"
+    return _serve_krw_mirror(mirror)
 
 
 def _write_json(path: Path, data: Any) -> None:

@@ -33,11 +33,18 @@ class UsStockWatcherAdapter(WatcherAdapter):
         return "/health"
 
     @classmethod
-    def parse(cls, body: Any, fetched_at: datetime, ttl_seconds: int) -> list[NormalizedSignal]:
+    def parse(
+        cls,
+        body: Any,
+        fetched_at: datetime,
+        ttl_seconds: int,
+        *,
+        source_at: datetime | None = None,
+    ) -> list[NormalizedSignal]:
         if not isinstance(body, dict) or "pulse" not in body or "as_of" not in body:
             raise ValueError("expected an OverviewResponse with a 'pulse'")
         pulse = body["pulse"]
-        source_at = parse_iso_utc(body["as_of"])
+        data_at = parse_iso_utc(body["as_of"])
         score = float(pulse["score"])
         if score > US_SCORE_NEUTRAL_BAND:
             direction = SignalDirection.UP
@@ -48,10 +55,10 @@ class UsStockWatcherAdapter(WatcherAdapter):
         coverage = float(pulse.get("coverage", 1.0))
         return [
             NormalizedSignal(
-                signal_id=make_signal_id(cls.watcher, _TARGET, Horizon.NOWCAST.value, source_at),
+                signal_id=make_signal_id(cls.watcher, _TARGET, Horizon.NOWCAST.value, data_at),
                 watcher=cls.watcher,
                 generated_at=fetched_at,
-                source_data_at=source_at,
+                source_data_at=data_at,
                 model_version="us-v0",
                 target=_TARGET,
                 regime=pulse.get("regime"),
@@ -62,7 +69,7 @@ class UsStockWatcherAdapter(WatcherAdapter):
                 expected_move_unit=MoveUnit.SCORE,
                 ttl_seconds=ttl_seconds,
                 data_quality=quality(
-                    source_at, fetched_at, ttl_seconds, completeness=max(0.0, min(1.0, coverage))
+                    data_at, fetched_at, ttl_seconds, completeness=max(0.0, min(1.0, coverage))
                 ),
             )
         ]

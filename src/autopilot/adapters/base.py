@@ -120,12 +120,26 @@ class WatcherAdapter(ABC):
 
     @classmethod
     @abstractmethod
-    def parse(cls, body: Any, fetched_at: datetime, ttl_seconds: int) -> list[NormalizedSignal]:
+    def parse(
+        cls,
+        body: Any,
+        fetched_at: datetime,
+        ttl_seconds: int,
+        *,
+        source_at: datetime | None = None,
+    ) -> list[NormalizedSignal]:
         """Pure: map a watcher's raw JSON body into NormalizedSignals.
 
         Raises ValueError on a malformed body. Must never partially-parse into a
-        half-valid signal.
+        half-valid signal. ``source_at`` is an optional data-time override resolved by
+        ``_resolve_source_data_at`` for payloads that carry no timestamp of their own;
+        self-timestamped adapters ignore it.
         """
+
+    async def _resolve_source_data_at(self, raw: RawResponse) -> datetime | None:
+        """Optional hook: a watcher whose latest payload has no timestamp of its own
+        resolves the real data time from a sibling endpoint here (default: none)."""
+        return None
 
     async def _get(self, path: str) -> RawResponse:
         url = f"{self.base_url}{path}"
@@ -160,7 +174,11 @@ class WatcherAdapter(ABC):
                 errors=[raw.error or f"HTTP {raw.status_code}"],
             )
         try:
-            signals = self.parse(raw.body, raw.fetched_at, self.ttl_seconds)
+            source_at = await self._resolve_source_data_at(raw)
+        except Exception:  # noqa: BLE001 — timestamp lookup is best-effort metadata
+            source_at = None
+        try:
+            signals = self.parse(raw.body, raw.fetched_at, self.ttl_seconds, source_at=source_at)
         except Exception as exc:  # noqa: BLE001 — malformed/unexpected body
             return AdapterResult(
                 self.watcher, raw.fetched_at, [], raw, errors=[f"parse error: {exc}"]

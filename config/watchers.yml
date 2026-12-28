@@ -6,7 +6,9 @@
 # fabricated or stale-beyond-TTL data.
 #
 # TTLs are tuned to each producer's REGENERATION CADENCE so still-valid output is not
-# dropped: Fed ~5 cycles/day; KRW every ~2h; KOSPI & US regenerate ~once daily.
+# dropped: Fed ~5 cycles/day; KRW market refresh every 2h on paper, but GitHub's free
+# cron delivers ~6.6 sweeps/day (observed gaps over a week: median 3.9h, max 8.4h);
+# KOSPI & US regenerate ~once daily.
 
 fed_watcher:
   enabled: true
@@ -27,8 +29,8 @@ krw_watcher:
   extra_endpoints:
     signal: /api/signal                         # FX trade signal (research only)
   poll_seconds: 900
-  ttl_seconds: 14400                           # 4h — FX regime moves faster
-  max_age_seconds: 43200
+  ttl_seconds: 36000                           # 10h — covers real sweep gaps (median 3.9h, max 8.4h)
+  max_age_seconds: 86400                       # reject if >24h old
 
 kospi_watcher:
   enabled: true
