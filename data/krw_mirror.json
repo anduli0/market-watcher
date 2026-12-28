@@ -4,9 +4,9 @@
   "model": "claude-sonnet-4-6",
   "broker": "paper",
   "live_trading": false,
-  "spot": 1335.6800537109375,
+  "spot": 1335.4000244140625,
   "realized_vol_krw": 7.979,
-  "data_last_collected": "2026-12-28T02:21:28.368219",
+  "data_last_collected": "2026-12-28T06:56:08.578887",
   "agent_count": 23
  },
  "/api/forecast": {
@@ -65,8 +65,8 @@
     },
     "1m": {
      "samples": 300,
-     "directional_hit_rate": 0.84,
-     "mae_krw": 33.33
+     "directional_hit_rate": 0.837,
+     "mae_krw": 33.3
     },
     "3m": {
      "samples": 300,
@@ -304,260 +304,40 @@
     "agents": []
    },
    "public": {
-    "horizons": {
-     "1w": {
-      "delta_krw": 2,
-      "confidence": 0.35
-     },
-     "1m": {
-      "delta_krw": 0,
-      "confidence": 0.33
-     },
-     "3m": {
-      "delta_krw": -13,
-      "confidence": 0.36
-     },
-     "12m": {
-      "delta_krw": -40,
-      "confidence": 0.38
-     }
-    },
-    "synthesis": "단기에는 미국 2년물 4.85%(연방기금금리 4.14% 상회)와 브렌트유 $93가 원화 강세를 제약해 1w~1m은 대체로 보합으로 봅니다. 3m~12m은 US_Fiscal_Dollar의 재정·달러 경로 판단을 따라 완만한 원화 강세를 예상합니다. 그룹 의견이 에이전트 1명에 기반하고 BOK·ECB·BOJ 경로의 독립 검토가 없어 확신도는 낮게 둡니다.",
-    "key_debate": "그룹 내 에이전트가 하나라 내부 이견은 없으며, 1m에서 에이전트(-3원)와 위원회 앵커(+9원)의 차이는 금리·유가에 따른 강세 제약을 반영해 -3원에서 0원으로 소폭만 조정했습니다.",
     "group": "퍼블릭(Public)",
-    "agents": [
-     "US_Fiscal_Dollar"
-    ]
+    "horizons": {},
+    "synthesis": "(에이전트 없음)",
+    "agents": []
    },
    "private": {
-    "horizons": {
-     "1w": {
-      "delta_krw": 2.0,
-      "confidence": 0.44
-     },
-     "1m": {
-      "delta_krw": 8.0,
-      "confidence": 0.5
-     },
-     "3m": {
-      "delta_krw": -7.0,
-      "confidence": 0.42
-     },
-     "12m": {
-      "delta_krw": -41.0,
-      "confidence": 0.49
-     }
-    },
-    "synthesis": "프라이빗 그룹은 1개월까지는 원화의 소폭 되돌림(약세)을 봅니다. 1,530원대에서 1,336원 부근까지 급락한 뒤라 1,300원대 초반에서 수입업체·헤지·리테일 달러 수요가 늘 수 있고, 미국 금리 우위(10년 +1.12%p, 한국 금리는 11월 자료)와 배당 관련 달러 수요도 부담입니다. 3개월부터는 AI·반도체 수출, BOK 인상 기조, 위안화 강세(USD/CNY 6.703), 밸류에이션 평균회귀로 원화 강세가 우세하다고 보지만, 경상흑자가 모두 외환공급으로 이어지지는 않아 확신은 중간 이하입니다.",
-    "key_debate": "가장 큰 이견은 1~3개월 경로로, 캐리·Citi·삼성증권의 달러 숏 스퀴즈·캐리 우위론(1m +15~18원, 3m +14~22원)과 CNY·수급 진영의 원화 강세론(1m -8~-7원)이 맞섰는데, 1m은 약세 쪽에 다소 무게를 두되 3m은 위안화와 수출 펀더멘털을 반영해 소폭 강세로 정리했고 12m의 유일한 뚜렷한 반대 견해(Technical_Flow +20원, conf 35%)는 낮게 가중했습니다.",
     "group": "프라이빗(Private)",
-    "agents": [
-     "Rate_Carry",
-     "Global_Risk",
-     "Technical_Flow",
-     "CNY_Asia_EM",
-     "Consensus",
-     "Market_Linkage",
-     "News_Sentiment",
-     "Desk_GS",
-     "Desk_MS",
-     "Desk_Citi",
-     "Desk_Samsung_Sec",
-     "Desk_Mirae"
-    ]
+    "horizons": {},
+    "synthesis": "(에이전트 없음)",
+    "agents": []
    },
    "chief": {
-    "reconciliation": "학계는 참여 에이전트가 없고 신뢰도가 0이므로 0원을 중립 견해로 보지 않고 전 구간에서 제외했으며, 그만큼 장기 적정가치 검증이 비어 있어 12m 신뢰도를 낮게 두었습니다. 1w는 퍼블릭과 프라이빗이 +2원으로 일치해 그대로 채택했고, 1m은 퍼블릭 0원과 프라이빗 +8원 중 수급·캐리에 강한 프라이빗에 더 무게를 두어 +5원으로 정했습니다. 3m은 퍼블릭 -13원(에이전트 1명, 독립 검토 부족)보다 프라이빗 -7원에 가깝게 -8원으로 두었습니다. 12m은 두 섹터의 -40~-41원과 앵커 -45원에서, 해외투자 확대와 수출기업의 해외 재투자에 따른 환류 갭을 반영해 -35원으로 강세 폭을 줄였습니다.",
-    "horizons": {
-     "1w": {
-      "delta_krw": 2.0,
-      "confidence": 0.42
-     },
-     "1m": {
-      "delta_krw": 5.0,
-      "confidence": 0.39
-     },
-     "3m": {
-      "delta_krw": -8.0,
-      "confidence": 0.36
-     },
-     "12m": {
-      "delta_krw": -35.0,
-      "confidence": 0.4
-     }
-    }
+    "reconciliation": "(수석 종합 실패 — 정량 앵커 사용)",
+    "horizons": {}
    },
    "members": {
     "academic": [],
-    "public": [
-     {
-      "name": "US_Fiscal_Dollar",
-      "signal": "neutral",
-      "delta_1m": -3.0,
-      "conf": 0.38,
-      "round": 2,
-      "revised": true
-     }
-    ],
-    "private": [
-     {
-      "name": "Rate_Carry",
-      "signal": "krw_weak",
-      "delta_1m": 15.0,
-      "conf": 0.54,
-      "round": 1,
-      "revised": false
-     },
-     {
-      "name": "Global_Risk",
-      "signal": "krw_weak",
-      "delta_1m": 14.0,
-      "conf": 0.52,
-      "round": 1,
-      "revised": false
-     },
-     {
-      "name": "Technical_Flow",
-      "signal": "krw_strong",
-      "delta_1m": -7.0,
-      "conf": 0.35,
-      "round": 2,
-      "revised": true
-     },
-     {
-      "name": "CNY_Asia_EM",
-      "signal": "krw_strong",
-      "delta_1m": -8.0,
-      "conf": 0.48,
-      "round": 2,
-      "revised": true
-     },
-     {
-      "name": "Consensus",
-      "signal": "krw_strong",
-      "delta_1m": 4.0,
-      "conf": 0.41,
-      "round": 1,
-      "revised": false
-     },
-     {
-      "name": "Market_Linkage",
-      "signal": "neutral",
-      "delta_1m": -4.0,
-      "conf": 0.4,
-      "round": 2,
-      "revised": true
-     },
-     {
-      "name": "News_Sentiment",
-      "signal": "neutral",
-      "delta_1m": -4.0,
-      "conf": 0.4,
-      "round": 2,
-      "revised": true
-     },
-     {
-      "name": "Desk_GS",
-      "signal": "krw_strong",
-      "delta_1m": 14.0,
-      "conf": 0.56,
-      "round": 1,
-      "revised": false
-     },
-     {
-      "name": "Desk_MS",
-      "signal": "krw_strong",
-      "delta_1m": 13.0,
-      "conf": 0.52,
-      "round": 1,
-      "revised": false
-     },
-     {
-      "name": "Desk_Citi",
-      "signal": "krw_weak",
-      "delta_1m": 18.0,
-      "conf": 0.57,
-      "round": 1,
-      "revised": false
-     },
-     {
-      "name": "Desk_Samsung_Sec",
-      "signal": "krw_weak",
-      "delta_1m": 16.0,
-      "conf": 0.58,
-      "round": 1,
-      "revised": false
-     },
-     {
-      "name": "Desk_Mirae",
-      "signal": "krw_strong",
-      "delta_1m": 14.0,
-      "conf": 0.52,
-      "round": 1,
-      "revised": false
-     }
-    ]
+    "public": [],
+    "private": []
    },
    "collaboration": {
-    "consensus_1m": 5.4,
-    "outlier_count": 5,
-    "revised_count": 5,
-    "reviews": [
-     {
-      "agent": "CNY_Asia_EM",
-      "group": "private",
-      "before_delta": -15.0,
-      "after_delta": -8.0,
-      "before_signal": "krw_strong",
-      "after_signal": "krw_strong",
-      "revised": true
-     },
-     {
-      "agent": "Technical_Flow",
-      "group": "private",
-      "before_delta": -12.0,
-      "after_delta": -7.0,
-      "before_signal": "krw_strong",
-      "after_signal": "krw_strong",
-      "revised": true
-     },
-     {
-      "agent": "Market_Linkage",
-      "group": "private",
-      "before_delta": -12.0,
-      "after_delta": -4.0,
-      "before_signal": "krw_strong",
-      "after_signal": "neutral",
-      "revised": true
-     },
-     {
-      "agent": "News_Sentiment",
-      "group": "private",
-      "before_delta": -10.0,
-      "after_delta": -4.0,
-      "before_signal": "krw_strong",
-      "after_signal": "neutral",
-      "revised": true
-     },
-     {
-      "agent": "US_Fiscal_Dollar",
-      "group": "public",
-      "before_delta": -8.0,
-      "after_delta": -3.0,
-      "before_signal": "krw_strong",
-      "after_signal": "neutral",
-      "revised": true
-     }
-    ]
+    "consensus_1m": 0.0,
+    "outlier_count": 0,
+    "revised_count": 0,
+    "reviews": []
    },
    "sector_agreement": {
-    "1w": "aligned",
-    "1m": "aligned",
-    "3m": "aligned",
-    "12m": "aligned"
+    "1w": "mixed",
+    "1m": "mixed",
+    "3m": "mixed",
+    "12m": "mixed"
    },
-   "spot": 1335.6800537109375
+   "spot": 1529.47998046875
   },
-  "updated_at": "2026-12-28T02:23:54.125027"
+  "updated_at": "2026-07-07T00:30:12.367147"
  }
 }
