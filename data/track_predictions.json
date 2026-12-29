@@ -3825,14 +3825,14 @@
   "date": "2026-12-29",
   "regime": "KOREA_DECOUPLING",
   "secondary": "HAWKISH_GROWTH",
-  "confidence": 0.5666,
+  "confidence": 0.5663,
   "risk_on": 0.0693,
   "coverage": 1.0,
   "weights": {
-   "US_EQUITY": 0.2816,
+   "US_EQUITY": 0.2817,
    "KOREA_EQUITY": 0.2139,
-   "CASH": 0.136,
-   "USD": 0.1252,
+   "CASH": 0.137,
+   "USD": 0.124,
    "US_TREASURY": 0.1236,
    "GOLD": 0.064,
    "BITCOIN": 0.0557
