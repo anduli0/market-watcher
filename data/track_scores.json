@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-29T09:50:50.465616+00:00",
+ "updated_at": "2026-12-29T17:41:32.208861+00:00",
  "summary": {
   "horizon_days": 5,
-  "n_predictions": 148,
+  "n_predictions": 149,
   "n_scored": 116,
   "n_directional": 115,
   "hit_rate": 0.6435,
