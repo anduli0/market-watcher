@@ -4,74 +4,74 @@
   "model": "claude-sonnet-4-6",
   "broker": "paper",
   "live_trading": false,
-  "spot": 1330.9599609375,
+  "spot": 1331.510009765625,
   "realized_vol_krw": 7.941,
-  "data_last_collected": "2026-12-29T12:47:28.574516",
+  "data_last_collected": "2026-12-29T21:19:42.068063",
   "agent_count": 23
  },
  "/api/forecast": {
   "horizons": {
    "1w": {
     "published_delta_krw": 4.0,
-    "implied_rate": 1335.42,
-    "confidence": 0.32,
+    "implied_rate": 1336.25,
+    "confidence": 0.248,
     "signal": "neutral",
-    "unchanged_streak_days": 3,
-    "spot_at_run": 1331.4200439453125,
+    "unchanged_streak_days": 4,
+    "spot_at_run": 1332.25,
     "target_date": "2026-12-29",
     "change_justification": null
    },
    "1m": {
     "published_delta_krw": 1.0,
-    "implied_rate": 1332.42,
-    "confidence": 0.462,
+    "implied_rate": 1333.25,
+    "confidence": 0.381,
     "signal": "neutral",
-    "unchanged_streak_days": 0,
-    "spot_at_run": 1331.4200439453125,
+    "unchanged_streak_days": 1,
+    "spot_at_run": 1332.25,
     "target_date": "2026-12-29",
-    "change_justification": "엔화 등 별도 이벤트 없이 Desk_Samsung_Sec(+16원, 1,331원 부근 쏠림 되돌림·결제 수요·당국 속도조절 경계), Rate_Carry·Academic_FX(각 +16원, 미·한 10년 금리차 +1.14pp), Fed_Policy(+14원, 미 2년물 4.85%)는 모두 원/달러 반등을 가리키고 있어, 이들 상위 에이전트의 논리만으로는 1개월 예측이 +3.0원에서 +1.0원으로 낮아진 이유(원화 강세 방향)를 설명할 수 없습니다. 제공된 정보에는 이전 대비 각 에이전트의 전망·가중치 변화나 하락 쪽 의견이 없어, 이번 2.0원 하향의 핵심 드라이버는 특정할 수 없습니다."
+    "change_justification": null
    },
    "3m": {
-    "published_delta_krw": -51.0,
-    "implied_rate": 1280.42,
-    "confidence": 0.17,
+    "published_delta_krw": -52.0,
+    "implied_rate": 1280.25,
+    "confidence": 0.192,
     "signal": "krw_strong",
     "unchanged_streak_days": 0,
-    "spot_at_run": 1331.4200439453125,
+    "spot_at_run": 1332.25,
     "target_date": "2026-12-29",
-    "change_justification": "US_Fiscal_Dollar(-22원), Desk_Nomura(-22원), Desk_MS(-20원)가 완만한 달러 약세, 위안화 강세(USD/CNY 6.68), 안정적인 위험선호(VIX 14.82), AI·반도체 수출에 따른 원화 디커플링을 근거로 원화 강세를 주도해 3m 예측이 -49.0원에서 -51.0원으로 낮아졌습니다. 한미 10년물 금리차(+1.14%p)를 근거로 한 Rate_Carry의 원화 약세 의견(+22원)은 이를 일부 상쇄하는 데 그쳤습니다."
+    "change_justification": "달러-원 3개월 전망 하향(-51.0원 → -52.0원)은 USD/CNY 6.6785(0.025 하락)로 위안화가 약 3년 만의 강세권에 있고 PBoC 고시환율 지원까지 더해진 가운데, AI·반도체 수출 사이클 등 원화 강세 요인을 CNY_Asia_EM·JPM·Nomura 에이전트가 크게 반영한 데 따른 것으로 보입니다. 미·한 10년물 금리차(+1.14%p)에 따른 달러 캐리(Rate_Carry +20원)가 상쇄 요인이며, 오늘 별도 이벤트는 없고 1원 변화에 대한 에이전트별 기여 변화는 제공된 자료로 특정할 수 없습니다."
    },
    "12m": {
     "published_delta_krw": -4.0,
-    "implied_rate": 1327.42,
-    "confidence": 0.55,
+    "implied_rate": 1328.25,
+    "confidence": 0.44,
     "signal": "neutral",
-    "unchanged_streak_days": 0,
-    "spot_at_run": 1331.4200439453125,
+    "unchanged_streak_days": 1,
+    "spot_at_run": 1332.25,
     "target_date": "2026-12-29",
-    "change_justification": "12개월 USD/KRW 예측이 -3.0원에서 -4.0원으로 소폭 낮아진 것은, AI·반도체 수출 호조와 위안화 강세(USD/CNY 6.68), 완만한 달러 약세, BOK 금리 인상이 원화의 점진적 강세를 지지한다는 주요 에이전트(Desk_GS -61원, Consensus -52원 등)의 견해를 반영한 것입니다. 다만 매파적 Fed와 +1.14%p의 한미 10년물 금리차가 단기 반등 요인으로 남아 있고 오늘 별도 이벤트도 없어, 이번 1원 변화의 직접적인 원인은 제공된 정보만으로는 특정하기 어렵습니다."
+    "change_justification": null
    }
   },
-  "report_ko": "## USD/KRW 위원회 최종 견해 (스팟 1,331.4원)\n\n**전망 요약**\n1주는 -1원(신뢰도 36%), 1개월은 +2원(40%)으로 사실상 보합입니다. 3개월은 -7원(41%), 12개월은 -34원(50%)으로 약 1,324원과 1,297원을 봅니다. 단기 박스권을 거쳐 원화가 점진적으로 강해지되 속도는 완만한 경로입니다.\n\n**핵심 동인**\n달러 지지 요인은 금리입니다. 미 2년물 4.85%가 정책금리 4.14%를 웃돌고 미·한 10년 금리차도 +1.14%p여서 단기 하단을 받칩니다. 다만 금리차에 쓰인 한국 금리는 11월 자료입니다. 반대로 위안 강세(6.6785), AI·반도체 수출, 낮은 VIX(14.82)는 원화를 지지합니다. 구조적으로는 경상흑자가 커도 해외 재투자와 증권투자 확대로 환전 물량이 제한되어 중장기 강세 폭을 줄입니다.\n\n**섹터 이견과 가중**\n학계는 과도한 하락 뒤 반등(1개월 +9원)을 봤고, 퍼블릭(+3원)과 프라이빗(+1원)은 보합에 가까웠습니다. 단기는 퍼블릭·프라이빗에 무게를 두었습니다. 3개월은 두 섹터의 완만한 강세를 따르되 폭을 줄였습니다. 12개월은 세 섹터의 방향이 같지만 환류 갭을 반영해 섹터 평균보다 덜 강한 원화를 제시합니다.\n\n**트레이딩 함의**\n1개월 이내는 관망 또는 소규모 레인지 매매가 적절합니다. 3개월 이상은 1,340~1,345원 반등 시 달러 숏을 분할 진입하되 사이즈는 작게 시작합니다. 1,300원 부근은 결제·환전 수요가 예상되므로 일부 이익을 실현합니다. 1,360원을 상향 돌파해 안착하면 강세 시나리오를 폐기합니다.\n\n**리스크·관전 포인트**\n첫째, 연준의 매파 기조와 미 장기금리 추가 상승은 원화 강세를 늦춥니다. 둘째, 위안 반전이나 반도체 모멘텀 둔화, 변동성 급등은 쏠림 되돌림을 부를 수 있습니다. 셋째, 수출대금의 실제 환전과 거주자 해외투자 흐름을 확인해야 합니다.",
-  "report_en": "## USD/KRW Final View (spot 1,331.4)\n\n**Outlook summary**\n1w -1 (36%), 1m +2 (40%), 3m -7 (41%), 12m -34 KRW (50%): flat near term, then gradual won strength.\n\n**Key drivers**\nUS yields support the dollar (2Y 4.85%, 10Y gap +1.14pp; Korea rate data dated November). CNY strength, chip exports and VIX 14.82 help the won. Offshore reinvestment limits FX supply from the surplus.\n\n**Sector divergence & weighting**\nAcademic saw a rebound (1m +9); Public and Private were near flat and get more weight short term. All agree on 12m direction, but we trim the size for the repatriation gap.\n\n**Trading implication**\nStay neutral to 1m. For 3m+, scale into small USD shorts at 1,340-1,345, take partial profit near 1,300, and exit on a sustained break above 1,360.\n\n**Risks**\nHawkish Fed, CNY reversal or chip slowdown, volatility spike, continued resident outflows."
+  "report_ko": "**전망 요약**\n스팟 1,332.25원 기준으로 1w -1원(1,331원, 신뢰도 28%), 1m +3원(1,335원, 33%), 3m -8원(1,324원, 38%), 12m -31원(1,301원, 40%)을 제시합니다. 단기는 달러 지지력에 묶인 보합권이고, 3m 이후에는 원화 고유 수급이 점차 우세해지는 완만한 강세 경로입니다. 모든 구간의 확신은 낮습니다.\n\n**핵심 동인**\n첫째, 미 10년물 5.04%, 2년물-연방기금 갭 +71bp, 광의 달러 125.37은 단기 원화 약세 요인입니다. 둘째, 반도체·AI 수출과 수출업체 달러 매도, BOK 금리인상, 위안 강세는 원화를 지지합니다. 셋째, 12m에는 높은 달러의 되돌림이 강세 요인입니다. 넷째, 해외증권투자 급증과 해외 재투자로 흑자가 모두 환전되지는 않아 강세 폭은 제한됩니다. 이 요인은 일부 선반영됐을 수 있습니다.\n\n**섹터 이견과 가중**\n학계는 입력이 없어 제외했습니다. 퍼블릭은 1m 약세(+9원), 프라이빗은 보합(-1원)으로 갈려 앵커 부근을 택했습니다. 3m은 금리 지지와 수급의 충돌 구간이라 절충했고, 12m은 방향에 동의하되 환류 갭만큼 폭을 줄였습니다. 섹터들이 재료를 공유하므로 방향 일치를 독립적 확증으로 보지 않습니다.\n\n**트레이딩 함의**\n1w·1m은 관망이 기본입니다. 3m 이상은 1,340~1,345원 반등 시 소규모 분할 숏을 권하며, 1차 목표는 1,324원, 장기 목표는 1,300원 부근입니다. 1,360원을 종가로 상향 돌파해 안착하거나 수출 둔화와 해외투자 가속이 겹치면 숏 논리는 무효입니다.\n\n**리스크·관전 포인트**\n연준 경로의 매파적 재평가와 미 장기금리 추가 상승이 상방 위험입니다. 국민연금·기관의 달러 수요와 수출업체의 실제 환전 강도를 확인해야 합니다. 연말 얇은 유동성에 따른 일시적 급등락은 추세 신호로 보지 않는 것이 좋습니다.",
+  "report_en": "**Outlook summary**\nFrom 1,332.25: 1w -1 (conf. 28%), 1m +3 (33%), 3m -8 (38%), 12m -31 (40%). Flat near term, then modest KRW gains.\n\n**Key drivers**\nHigh US yields and a strong broad USD support USD/KRW short term. Chip exports, exporter selling, BOK hikes and a firmer CNY favor KRW. Outbound investment and unrepatriated earnings cap gains.\n\n**Sector divergence & weighting**\nAcademic input is missing, not neutral. At 1m, Public (+9) and Private (-1) are blended near the anchor. At 3m/12m both lean KRW-positive; we trim the move for the repatriation gap.\n\n**Trading implication**\nStand aside for 1w-1m. For 3m+, scale small shorts at 1,340-1,345, targeting 1,324 then 1,300. Invalidated by a sustained close above 1,360.\n\n**Risks**\nHawkish Fed repricing, heavier NPS/institutional dollar demand, weaker exports and thin year-end liquidity."
  },
  "/api/accuracy": {
   "forecast": {
    "horizons": {
     "1w": {
      "samples": 300,
-     "directional_hit_rate": 0.537,
-     "mae_krw": 14.37
+     "directional_hit_rate": 0.535,
+     "mae_krw": 14.36
     },
     "1m": {
      "samples": 300,
      "directional_hit_rate": 0.83,
-     "mae_krw": 33.17
+     "mae_krw": 33.0
     },
     "3m": {
      "samples": 300,
      "directional_hit_rate": 0.01,
-     "mae_krw": 134.69
+     "mae_krw": 134.16
     },
     "12m": {
      "samples": 0
