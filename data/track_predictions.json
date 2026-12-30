@@ -3851,17 +3851,17 @@
   "date": "2026-12-30",
   "regime": "HAWKISH_SLOWDOWN",
   "secondary": "KOREA_DECOUPLING",
-  "confidence": 0.4625,
-  "risk_on": -0.1881,
+  "confidence": 0.4318,
+  "risk_on": -0.1772,
   "coverage": 1.0,
   "weights": {
-   "CASH": 0.2103,
-   "US_EQUITY": 0.1783,
-   "US_TREASURY": 0.1738,
-   "USD": 0.1559,
-   "KOREA_EQUITY": 0.1349,
-   "GOLD": 0.0941,
-   "BITCOIN": 0.0528
+   "CASH": 0.2078,
+   "US_EQUITY": 0.1823,
+   "US_TREASURY": 0.172,
+   "USD": 0.1541,
+   "KOREA_EQUITY": 0.1362,
+   "GOLD": 0.0939,
+   "BITCOIN": 0.0537
   },
   "neutral": {
    "CASH": 0.1,
