@@ -3898,5 +3898,31 @@
    "GOLD": 0.1,
    "BITCOIN": 0.08
   }
+ },
+ "2027-01-01": {
+  "date": "2027-01-01",
+  "regime": "HAWKISH_SLOWDOWN",
+  "secondary": "KOREA_DECOUPLING",
+  "confidence": 0.4223,
+  "risk_on": -0.2022,
+  "coverage": 1.0,
+  "weights": {
+   "CASH": 0.1963,
+   "US_EQUITY": 0.1778,
+   "US_TREASURY": 0.1738,
+   "USD": 0.1719,
+   "KOREA_EQUITY": 0.1328,
+   "GOLD": 0.0953,
+   "BITCOIN": 0.052
+  },
+  "neutral": {
+   "CASH": 0.1,
+   "US_EQUITY": 0.35,
+   "US_TREASURY": 0.12,
+   "USD": 0.1,
+   "KOREA_EQUITY": 0.15,
+   "GOLD": 0.1,
+   "BITCOIN": 0.08
+  }
  }
 }

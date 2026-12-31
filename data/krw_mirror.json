@@ -4,74 +4,74 @@
   "model": "claude-sonnet-4-6",
   "broker": "paper",
   "live_trading": false,
-  "spot": 1330.4200439453125,
+  "spot": 1330.1400146484375,
   "realized_vol_krw": 7.941,
-  "data_last_collected": "2026-12-31T03:01:42.924381",
+  "data_last_collected": "2026-12-31T11:59:50.849491",
   "agent_count": 23
  },
  "/api/forecast": {
   "horizons": {
    "1w": {
     "published_delta_krw": 5.0,
-    "implied_rate": 1335.42,
-    "confidence": 0.495,
+    "implied_rate": 1335.14,
+    "confidence": 0.494,
     "signal": "neutral",
-    "unchanged_streak_days": 1,
-    "spot_at_run": 1330.4200439453125,
+    "unchanged_streak_days": 2,
+    "spot_at_run": 1330.1400146484375,
     "target_date": "2026-12-31",
     "change_justification": null
    },
    "1m": {
     "published_delta_krw": 4.0,
-    "implied_rate": 1334.42,
+    "implied_rate": 1334.14,
     "confidence": 0.566,
     "signal": "neutral",
-    "unchanged_streak_days": 0,
-    "spot_at_run": 1330.4200439453125,
+    "unchanged_streak_days": 1,
+    "spot_at_run": 1330.1400146484375,
     "target_date": "2026-12-31",
-    "change_justification": "USD/KRW 1m 예측이 +3.0원에서 +4.0원으로 오른 것은 당일 이벤트 없이, 미·한 10년물 금리차(5.07% vs 3.902%, +1.17pp)에 따른 달러 캐리(Rate_Carry·Academic_FX 각 +18원)와 DXY 21개월 고점·KOSPI 2.05% 하락(Market_Linkage +16원) 등 원화 약세 요인이 주로 반영된 결과로 보입니다. 다만 제공된 자료에는 직전 예측 시점의 에이전트별 값이 없어, +1.0원 변화분이 어느 드라이버에서 나왔는지는 특정할 수 없습니다."
+    "change_justification": null
    },
    "3m": {
     "published_delta_krw": -51.0,
-    "implied_rate": 1279.42,
-    "confidence": 0.161,
+    "implied_rate": 1279.14,
+    "confidence": 0.153,
     "signal": "krw_strong",
-    "unchanged_streak_days": 1,
-    "spot_at_run": 1330.4200439453125,
+    "unchanged_streak_days": 2,
+    "spot_at_run": 1330.1400146484375,
     "target_date": "2026-12-31",
     "change_justification": null
    },
    "12m": {
     "published_delta_krw": -5.0,
-    "implied_rate": 1325.42,
-    "confidence": 0.495,
+    "implied_rate": 1325.14,
+    "confidence": 0.484,
     "signal": "neutral",
-    "unchanged_streak_days": 0,
-    "spot_at_run": 1330.4200439453125,
+    "unchanged_streak_days": 1,
+    "spot_at_run": 1330.1400146484375,
     "target_date": "2026-12-31",
-    "change_justification": "원화가 7월 이후 보인 강세 흐름이 12개월 시계에서 더 반영되며 USD/KRW 12m 예측이 -4.0원에서 -5.0원으로 소폭 낮아졌고, 오늘 별도 이벤트는 없었습니다. 단기적으로는 미국 금리·성장 우위(US 2Y 4.85%, US10Y−KR10Y +1.17%p, 달러지수 22개월래 고점 부근)가 반등 요인이지만, 주요 에이전트들(Desk_GS -55원, Consensus -55원, Desk_JPM -52원, Desk_MS -50원)은 하락 전망을 제시하고 있습니다."
+    "change_justification": null
    }
   },
-  "report_ko": "## USD/KRW 위원회 최종 견해 (2026-12-31, 스팟 1,330.4원)\n\n**전망 요약**\n단기 반등 후 완만한 하락 경로를 기본으로 봅니다. 1주 +6원(약 1,336원, 신뢰도 0.46), 1개월 +12원(1,342원, 0.49)까지는 원화 약세입니다. 3개월은 -3원(1,327원, 0.39)으로 반등분을 되돌리는 중립 구간이며, 12개월은 -36원(1,294원, 0.45)의 원화 강세를 예상합니다. 모든 구간의 신뢰도가 0.5 미만이므로 방향성 확신은 제한적입니다.\n\n**핵심 동인**\n금리차는 단기 상방 요인입니다. 미-한 10년물 격차 +1.17%p와 연준의 매파적 재평가가 달러를 지지합니다. 연초 해외투자 환전 수요와 KOSPI 조정 위험, 원화 급등분의 되돌림도 같은 방향입니다. 중기에는 금리 프리미엄 축소, AI·반도체 수출, 균형환율 회귀가 하락 요인입니다. 반면 경상흑자는 환류되는 만큼만 외환공급이 됩니다. 해외 재투자와 증권투자 확대는 원화 강세 폭을 제한합니다.\n\n**섹터 이견과 가중**\n최대 쟁점은 3개월입니다. 학계는 캐리에 따른 약세(+8원)를, 퍼블릭(-6원)과 프라이빗(-11원)은 반전을 봤습니다. 수석은 후자의 방향을 택하되 폭을 줄였습니다. 12개월은 방향이 일치하지만 환류 갭을 감안해 섹터들보다 작게 잡았습니다.\n\n**트레이딩 함의**\n1개월 이내는 1,325~1,330원에서 소규모 롱, 목표 1,342원, 1,318원 이탈 시 손절합니다. 1,342~1,350원에서는 롱을 정리하고 중기 숏을 분할 구축합니다. 3개월은 관망합니다. 12개월 숏은 캐리 비용이 있습니다. 10년물 격차로 어림한 선도환율은 약 1,315원이어서 선도 대비 기대이익은 현물 낙폭보다 작으며, 실제 스왑포인트 확인이 필요합니다. 1,360원 위에 안착하면 중기 강세 시나리오를 무효로 봅니다.\n\n**리스크·관전 포인트**\n첫째, 미 물가·고용과 연준 경로입니다. 매파 기조가 길어지면 3개월도 상승할 수 있습니다. 둘째, 수출대금의 실제 환전과 거주자 해외투자 흐름입니다. 셋째, 연말연시 얇은 유동성과 광의 달러지수의 엇갈린 신호입니다.",
-  "report_en": "## USD/KRW Final View (spot 1,330.4)\n\n**Outlook summary**\n1w +6 (conf 0.46), 1m +12 (0.49), 3m -3 (0.39), 12m -36 (0.45). A near-term bounce, then gradual KRW gains.\n\n**Key drivers**\nUS yield premium and hawkish Fed repricing lift USD near term. Narrowing rate support, AI/chip exports and valuation reversion favor KRW later. Offshore reinvestment and outbound flows limit actual FX supply.\n\n**Sector divergence & weighting**\nAcademic sees +8 at 3m; Public -6, Private -11. We side with the latter but shrink the move. All see KRW strength at 12m; we trim it for the repatriation gap.\n\n**Trading implication**\nSmall long at 1,325-1,330, target 1,342, stop 1,318. Scale into medium-term shorts at 1,342-1,350; void above 1,360. Carry reduces the short's edge versus forwards.\n\n**Risks**\nSticky US inflation, weak exporter conversion, outbound investment, thin year-end liquidity."
+  "report_ko": "## 전망 요약\n스팟 1,330원 기준으로 1주 +6원(신뢰도 0.46), 1개월 +12원(0.49)의 원화 약세 반등을 예상합니다. 3개월은 -3원(0.37)으로 반등분을 되돌리는 사실상 중립이며, 12개월은 -35원(0.44)의 완만한 원화 강세입니다. 경로는 약 1,342원까지 오른 뒤 1,295원 부근으로 내려가는 그림입니다.\n\n## 핵심 동인\n단기에는 미국 2년물 4.85%와 강달러가 원화 약세 요인입니다. 10년물 금리차 1.17%p도 같은 방향이나 한국 금리는 11월 수치입니다. 중기에는 반도체 수출의 달러 공급, 위안 강세, 한은 인상이 원화를 지지합니다. 반면 해외투자 확대와 수출기업의 미국 재투자는 흑자의 국내 환류를 줄여 강세 폭을 제한합니다. 장기에는 PPP류 평균회귀가 더해집니다.\n\n## 섹터 이견과 가중\n1주·1개월은 방향이 일치해 퍼블릭·프라이빗의 흐름 판단에 무게를 뒀습니다. 3개월은 학계가 약세(+14원), 나머지가 강세를 봤고 강세 쪽에 더 가중하되 폭을 줄였습니다. 12개월은 셋 다 강세이나 환류 갭을 반영해 앵커 -43원보다 보수적으로 잡았습니다. 데스크 간 근거가 겹쳐 합의를 독립적 확인으로 보지는 않습니다.\n\n## 트레이딩 함의\n단기는 1,325~1,330원에서 소규모 롱, 목표 1,342원, 1,318원 이탈 시 철회합니다. 3개월은 관망합니다. 12개월 시계로는 1,342~1,350원 반등 시 분할 숏, 목표 1,295원이 유리합니다. 1,365원 상향 돌파가 안착하면 무효로 봅니다. 숏은 금리차에 따른 캐리 비용을 반드시 차감해 판단해야 합니다.\n\n## 리스크·관전 포인트\n첫째, 미국 금리 인상 기대가 더 커지면 반등이 길어질 수 있습니다. 둘째, 수출 네고와 해외투자 환전 수요의 우위를 확인해야 합니다. 셋째, 위안 반전이나 반도체 사이클 둔화는 강세 전망을 훼손합니다. 연말연초의 얇은 유동성에 따른 급변동도 유의해야 합니다.",
+  "report_en": "## Outlook summary\nFrom 1,330: 1w +6 (c0.46), 1m +12 (0.49), 3m -3 (0.37), 12m -35 (0.44). Plus means weaker KRW: a near-term bounce, then gradual appreciation.\n\n## Key drivers\nHigh US yields and a strong dollar dominate near term. Chip exports, CNY strength and BOK hikes support KRW later. Outbound investment and offshore reinvestment limit repatriation.\n\n## Sector divergence & weighting\nAll agree through 1m. At 3m, Academic (+14) opposes Public/Private (-10/-8); we lean to the latter, trimmed. All see 12m gains; we stay below the -43 anchor.\n\n## Trading implication\nSmall long at 1,325-1,330, target 1,342, stop 1,318. Stand aside on 3m. For 12m, scale into shorts at 1,342-1,350, target 1,295, invalid above 1,365; count carry cost.\n\n## Risks\nHawkish Fed repricing, CNY reversal, a chip downturn and thin year-end liquidity."
  },
  "/api/accuracy": {
   "forecast": {
    "horizons": {
     "1w": {
      "samples": 300,
-     "directional_hit_rate": 0.528,
-     "mae_krw": 14.39
+     "directional_hit_rate": 0.527,
+     "mae_krw": 14.4
     },
     "1m": {
      "samples": 300,
-     "directional_hit_rate": 0.82,
-     "mae_krw": 32.76
+     "directional_hit_rate": 0.817,
+     "mae_krw": 32.69
     },
     "3m": {
      "samples": 300,
      "directional_hit_rate": 0.01,
-     "mae_krw": 132.04
+     "mae_krw": 131.44
     },
     "12m": {
      "samples": 0
@@ -300,24 +300,24 @@
    "academic": {
     "horizons": {
      "1w": {
-      "delta_krw": 6,
-      "confidence": 0.5
+      "delta_krw": 5,
+      "confidence": 0.45
      },
      "1m": {
-      "delta_krw": 15,
+      "delta_krw": 14,
       "confidence": 0.5
      },
      "3m": {
-      "delta_krw": 8,
+      "delta_krw": 14,
       "confidence": 0.42
      },
      "12m": {
-      "delta_krw": -40,
+      "delta_krw": -28,
       "confidence": 0.48
      }
     },
-    "synthesis": "단기에는 미-한 10년물 금리차(+1.17%p)에 따른 캐리 유인과 원화 급등분의 되돌림으로 완만한 원화 약세를 예상하지만, 12개월 시계에서는 PPP 등 균형환율로의 회귀를 반영해 원화 강세를 봅니다. UIP는 고금리 통화인 달러의 절하를 함의하므로 캐리에 따른 원화 약세는 단기 선도프리미엄 퍼즐에 기댄 판단으로 보고, 3개월 약세 폭은 Academic_FX(+15원)보다 낮춰 +8원으로 조정했습니다.",
-    "key_debate": "그룹 에이전트가 1명이라 에이전트 간 이견은 없었으며, 핵심 긴장인 단기 캐리·되돌림(원화 약세)과 중장기 균형 회귀(원화 강세)는 호라이즌별로 가중을 달리해 전자는 1w·1m에, 후자는 12m에 더 크게 반영해 정리했습니다.",
+    "synthesis": "학계 그룹은 단기에는 과도했던 원화 강세의 부분 되돌림과 +1.17%p의 10년물 금리차, 4.85%의 미 2년물 금리를 근거로 원화 약세를, 12개월에는 PPP류의 평균회귀를 감안한 원화 강세를 봅니다. 다만 단기 환율은 랜덤워크를 이기기 어렵다는 Meese-Rogoff 계열 연구를 고려해 3개월 약세 폭은 Academic_FX의 +24원보다 줄였습니다. 12개월은 같은 방향에서 전체 위원회 앵커(-43원) 쪽으로 일부만 조정했으며, 이는 정량 추정이 아닌 판단에 따른 조정입니다.",
+    "key_debate": "그룹 에이전트가 하나뿐이라 에이전트 간 이견은 없었고, 핵심 긴장인 단기 금리차 요인(원화 약세)과 12개월 평균회귀(원화 강세)는 호라이즌별로 나눠 반영하되 3개월은 불확실성을 감안해 약세 폭과 신뢰도를 낮춰 정리했습니다.",
     "group": "학계(Academic)",
     "agents": [
      "Academic_FX"
@@ -326,57 +326,57 @@
    "public": {
     "horizons": {
      "1w": {
-      "delta_krw": 6,
-      "confidence": 0.42
+      "delta_krw": 7.0,
+      "confidence": 0.5
      },
      "1m": {
-      "delta_krw": 12,
-      "confidence": 0.51
+      "delta_krw": 12.0,
+      "confidence": 0.5
      },
      "3m": {
-      "delta_krw": -6,
-      "confidence": 0.41
+      "delta_krw": -10.0,
+      "confidence": 0.43
      },
      "12m": {
-      "delta_krw": -47,
-      "confidence": 0.48
+      "delta_krw": -46.0,
+      "confidence": 0.46
      }
     },
-    "synthesis": "단기(1주~1개월)에는 연준의 매파적 재평가, 연준-ECB 정책 차별화, 높은 미 금리(10Y 5.07%, 2Y 4.85%)가 달러를 지지해 원화 약세가 우세합니다. 3개월부터는 이 금리 프리미엄이 점차 되돌려지며 소폭 하락으로 전환하고, 12개월에는 달러 약세와 함께 원화가 뚜렷이 강세를 보일 것으로 판단합니다. 다만 광의 달러지수의 최근 반락 등 엇갈린 신호가 있어 단기와 3개월 전망의 확신도는 낮게 둡니다.",
-    "key_debate": "가장 큰 이견은 3개월 방향으로, Fed_Policy는 매파적 금리 여건의 지속(+9원)을, US_Fiscal_Dollar(-15원)와 ECB_Global_CB(-10원)는 달러 강세의 반전을 주장했으며, 확신도를 고려해 후자에 무게를 두되 Fed 견해를 반영해 하락폭을 -6원으로 줄였습니다.",
+    "synthesis": "단기(1주~1개월)에는 높은 미국 금리(10년물 5.07%, 2년물 4.85% 대 정책금리 4.14%)와 강달러 국면이 원화 약세 압력으로 작용한다는 데 두 에이전트가 동의합니다. 3개월부터는 이 압력이 되돌려지며 12개월에는 원화 강세로 전환한다고 보되, 되돌림의 시점과 폭은 불확실해 신뢰도를 중간 이하로 둡니다.",
+    "key_debate": "방향에는 이견이 없고 원화 강세 전환의 속도와 폭(3개월 -5원 대 -18원, 12개월 -40원 대 -55원)이 갈렸으며, 단기 금리·달러 모멘텀이 아직 꺾였다고 단정하기 어려워 3개월은 -10원, 12개월은 -46원의 절충값으로 정리했습니다.",
     "group": "퍼블릭(Public)",
     "agents": [
      "Fed_Policy",
-     "US_Fiscal_Dollar",
-     "ECB_Global_CB"
+     "US_Fiscal_Dollar"
     ]
    },
    "private": {
     "horizons": {
      "1w": {
       "delta_krw": 5.0,
-      "confidence": 0.46
+      "confidence": 0.43
      },
      "1m": {
-      "delta_krw": 10.0,
-      "confidence": 0.46
+      "delta_krw": 11.0,
+      "confidence": 0.48
      },
      "3m": {
-      "delta_krw": -11.0,
-      "confidence": 0.42
+      "delta_krw": -8.0,
+      "confidence": 0.39
      },
      "12m": {
-      "delta_krw": -43.0,
+      "delta_krw": -38.0,
       "confidence": 0.45
      }
     },
-    "synthesis": "1주~1개월은 달러 강세(broad USD 125.4), 미국 금리 우위(US10Y−KR10Y +1.17%p, 한국 금리는 11월 기준), 연초 해외투자 환전 수요, KOSPI 조정 위험을 근거로 완만한 반등(원화 약세)을 봅니다. 3~12개월은 달러 강세에도 원화가 독자 강세를 보인 점, AI·반도체 수출 사이클, BOK 인상을 근거로 점진적 원화 강세를 기본 시나리오로 둡니다. 다만 단기 반등 폭은 제한적이고, 캐리 부담과 기술적 반전 가능성 때문에 확신도는 중간 이하입니다.",
-    "key_debate": "가장 큰 이견은 Rate_Carry(3m +22, 금리차 캐리 지속)와 Technical_Flow(1m −8 하락추세 지속, 12m +15 평균회귀)가 다수 견해와 엇갈린 점인데, 캐리 논리는 1개월 이내에 주로 반영하고 3개월 이후에는 수출·수급에 더 가중하되 두 반대 견해를 감안해 3m·12m 원화 강세 폭과 확신도를 다소 낮췄습니다.",
+    "synthesis": "1주~1개월은 강달러(Broad USD 125.4, US 2Y 4.85%, 금리 인상 기대), +1.17pp 10년 금리차(KR 금리는 11월 수치), 결제·해외투자 달러 매수로 원화 단독 랠리가 일부 되돌려질 것으로 봅니다. 3~12개월은 반도체 수출에 따른 달러 공급, 위안 강세, BOK 인상이 우위를 점해 원화 강세로 전환하되, 흑자의 국내 환류가 불확실하고 캐리 부담이 있어 하락 폭은 위원회 앵커보다 다소 보수적으로 잡았습니다.",
+    "key_debate": "가장 큰 이견은 3개월 방향(Rate_Carry +20, Mirae·JPM +8~9 대 Nomura·Consensus·GS 등 -15 안팎)으로, 캐리·해외투자 유출론은 1개월 반등에 주로 반영하고 3개월은 수출 네고·CNY 연동 쪽에 더 무게를 두되 데스크들이 같은 근거를 공유해 독립적 확인이 아니라는 점을 감안해 -8원과 낮은 확신도로 정리했습니다.",
     "group": "프라이빗(Private)",
     "agents": [
      "Rate_Carry",
      "Global_Risk",
      "Technical_Flow",
+     "CNY_Asia_EM",
      "Consensus",
      "Market_Linkage",
      "News_Sentiment",
@@ -390,7 +390,7 @@
     ]
    },
    "chief": {
-    "reconciliation": "1w·1m은 세 섹터가 모두 원화 약세에 합의해, 금리·정책 경로에 강한 퍼블릭과 수급에 강한 프라이빗을 중심으로 +6원·+12원을 채택하고 학계의 +15원은 상단 위험으로만 반영했습니다. 3m은 학계(+8원)와 퍼블릭·프라이빗(-6·-11원)의 방향이 갈려, 정책 되돌림과 수출 수급에 무게를 두되 캐리 지속과 환류 갭을 반영해 -3원의 사실상 중립으로 낮췄습니다. 12m은 균형환율 회귀에 강한 학계와 다른 두 섹터가 모두 원화 강세여서 방향은 유지했습니다. 다만 해외 재투자·현지 유보와 해외증권투자 확대에 따른 순외환공급 제약을 반영해, 섹터 평균 약 -43원과 정량 앵커 -48원보다 작은 -36원으로 절제했습니다.",
+    "reconciliation": "1w·1m은 세 섹터의 방향이 같아 금리·달러·수급 흐름을 직접 반영한 퍼블릭과 프라이빗에 더 무게를 두고 +6원·+12원으로 정했습니다. 3m은 학계(+14원)와 퍼블릭·프라이빗(-10원·-8원)의 방향이 갈려 후자에 약 4분의 3을 두되, 학계의 단기 금리차 논리와 환류 갭을 반영해 -3원의 사실상 중립과 낮은 신뢰도로 조정했습니다. 12m은 평균회귀(학계), 정책 경로(퍼블릭), 수급(프라이빗)이 모두 원화 강세를 가리키지만, 해외 재투자·증권투자로 흑자가 외환공급으로 다 이어지지 않는 점을 감안해 정량 앵커(-43원)보다 작은 -35원으로 절제했습니다.",
     "horizons": {
      "1w": {
       "delta_krw": 6.0,
@@ -402,11 +402,11 @@
      },
      "3m": {
       "delta_krw": -3.0,
-      "confidence": 0.39
+      "confidence": 0.37
      },
      "12m": {
-      "delta_krw": -36.0,
-      "confidence": 0.45
+      "delta_krw": -35.0,
+      "confidence": 0.44
      }
     }
    },
@@ -425,24 +425,16 @@
      {
       "name": "Fed_Policy",
       "signal": "krw_weak",
-      "delta_1m": 14.0,
-      "conf": 0.55,
+      "delta_1m": 13.0,
+      "conf": 0.5,
       "round": 1,
       "revised": false
      },
      {
       "name": "US_Fiscal_Dollar",
       "signal": "krw_strong",
-      "delta_1m": 9.0,
-      "conf": 0.42,
-      "round": 1,
-      "revised": false
-     },
-     {
-      "name": "ECB_Global_CB",
-      "signal": "krw_weak",
-      "delta_1m": 14.0,
-      "conf": 0.58,
+      "delta_1m": 12.0,
+      "conf": 0.48,
       "round": 1,
       "revised": false
      }
@@ -451,16 +443,16 @@
      {
       "name": "Rate_Carry",
       "signal": "krw_weak",
-      "delta_1m": 18.0,
-      "conf": 0.55,
+      "delta_1m": 16.0,
+      "conf": 0.53,
       "round": 1,
       "revised": false
      },
      {
       "name": "Global_Risk",
-      "signal": "krw_weak",
-      "delta_1m": 14.0,
-      "conf": 0.52,
+      "signal": "neutral",
+      "delta_1m": 12.0,
+      "conf": 0.47,
       "round": 1,
       "revised": false
      },
@@ -473,47 +465,7 @@
       "revised": true
      },
      {
-      "name": "Consensus",
-      "signal": "neutral",
-      "delta_1m": 3.0,
-      "conf": 0.39,
-      "round": 2,
-      "revised": true
-     },
-     {
-      "name": "Market_Linkage",
-      "signal": "krw_weak",
-      "delta_1m": 16.0,
-      "conf": 0.52,
-      "round": 1,
-      "revised": false
-     },
-     {
-      "name": "News_Sentiment",
-      "signal": "neutral",
-      "delta_1m": 4.0,
-      "conf": 0.33,
-      "round": 1,
-      "revised": false
-     },
-     {
-      "name": "Desk_GS",
-      "signal": "krw_strong",
-      "delta_1m": 12.0,
-      "conf": 0.46,
-      "round": 1,
-      "revised": false
-     },
-     {
-      "name": "Desk_JPM",
-      "signal": "krw_strong",
-      "delta_1m": 14.0,
-      "conf": 0.52,
-      "round": 1,
-      "revised": false
-     },
-     {
-      "name": "Desk_MS",
+      "name": "CNY_Asia_EM",
       "signal": "krw_strong",
       "delta_1m": 8.0,
       "conf": 0.4,
@@ -521,33 +473,81 @@
       "revised": false
      },
      {
-      "name": "Desk_Nomura",
+      "name": "Consensus",
       "signal": "krw_strong",
-      "delta_1m": -7.0,
-      "conf": 0.42,
+      "delta_1m": 9.0,
+      "conf": 0.41,
+      "round": 1,
+      "revised": false
+     },
+     {
+      "name": "Market_Linkage",
+      "signal": "neutral",
+      "delta_1m": 4.0,
+      "conf": 0.4,
       "round": 2,
       "revised": true
      },
      {
-      "name": "Desk_Citi",
+      "name": "News_Sentiment",
       "signal": "neutral",
-      "delta_1m": 5.0,
-      "conf": 0.4,
+      "delta_1m": -4.0,
+      "conf": 0.33,
+      "round": 2,
+      "revised": true
+     },
+     {
+      "name": "Desk_GS",
+      "signal": "krw_strong",
+      "delta_1m": 14.0,
+      "conf": 0.45,
+      "round": 1,
+      "revised": false
+     },
+     {
+      "name": "Desk_JPM",
+      "signal": "krw_weak",
+      "delta_1m": 18.0,
+      "conf": 0.56,
+      "round": 1,
+      "revised": false
+     },
+     {
+      "name": "Desk_MS",
+      "signal": "krw_strong",
+      "delta_1m": 13.0,
+      "conf": 0.5,
+      "round": 1,
+      "revised": false
+     },
+     {
+      "name": "Desk_Nomura",
+      "signal": "krw_strong",
+      "delta_1m": 14.0,
+      "conf": 0.5,
+      "round": 1,
+      "revised": false
+     },
+     {
+      "name": "Desk_Citi",
+      "signal": "krw_weak",
+      "delta_1m": 9.0,
+      "conf": 0.45,
       "round": 2,
       "revised": true
      },
      {
       "name": "Desk_Samsung_Sec",
       "signal": "krw_weak",
-      "delta_1m": 14.0,
-      "conf": 0.55,
+      "delta_1m": 15.0,
+      "conf": 0.52,
       "round": 1,
       "revised": false
      },
      {
       "name": "Desk_Mirae",
-      "signal": "krw_strong",
-      "delta_1m": 14.0,
+      "signal": "krw_weak",
+      "delta_1m": 17.0,
       "conf": 0.55,
       "round": 1,
       "revised": false
@@ -555,42 +555,42 @@
     ]
    },
    "collaboration": {
-    "consensus_1m": 9.1,
+    "consensus_1m": 10.0,
     "outlier_count": 4,
     "revised_count": 4,
     "reviews": [
      {
+      "agent": "Desk_Citi",
+      "group": "private",
+      "before_delta": -14.0,
+      "after_delta": 9.0,
+      "before_signal": "krw_strong",
+      "after_signal": "krw_weak",
+      "revised": true
+     },
+     {
       "agent": "Technical_Flow",
       "group": "private",
-      "before_delta": -15.0,
+      "before_delta": -13.0,
       "after_delta": -8.0,
       "before_signal": "krw_strong",
       "after_signal": "krw_strong",
       "revised": true
      },
      {
-      "agent": "Desk_Nomura",
+      "agent": "Market_Linkage",
       "group": "private",
-      "before_delta": -11.0,
-      "after_delta": -7.0,
-      "before_signal": "krw_strong",
-      "after_signal": "krw_strong",
-      "revised": true
-     },
-     {
-      "agent": "Consensus",
-      "group": "private",
-      "before_delta": -10.0,
-      "after_delta": 3.0,
+      "before_delta": -12.0,
+      "after_delta": 4.0,
       "before_signal": "krw_strong",
       "after_signal": "neutral",
       "revised": true
      },
      {
-      "agent": "Desk_Citi",
+      "agent": "News_Sentiment",
       "group": "private",
-      "before_delta": -10.0,
-      "after_delta": 5.0,
+      "before_delta": -8.0,
+      "after_delta": -4.0,
       "before_signal": "krw_strong",
       "after_signal": "neutral",
       "revised": true
@@ -603,8 +603,8 @@
     "3m": "split",
     "12m": "aligned"
    },
-   "spot": 1330.4200439453125
+   "spot": 1330.1400146484375
   },
-  "updated_at": "2026-12-31T03:04:12.082511"
+  "updated_at": "2026-12-31T12:01:51.946127"
  }
 }
