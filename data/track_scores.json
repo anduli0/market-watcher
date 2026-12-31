@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-31T00:23:58.059908+00:00",
+ "updated_at": "2026-12-31T07:01:12.403848+00:00",
  "summary": {
   "horizon_days": 5,
   "n_predictions": 150,
-  "n_scored": 119,
-  "n_directional": 118,
-  "hit_rate": 0.6271,
-  "avg_stated_confidence": 0.5635,
-  "avg_excess_pct": 0.035,
-  "cum_excess_pct": 4.058,
+  "n_scored": 120,
+  "n_directional": 119,
+  "hit_rate": 0.6218,
+  "avg_stated_confidence": 0.5629,
+  "avg_excess_pct": 0.034,
+  "cum_excess_pct": 4.028,
   "updated_at": null
  },
  "scores": [
@@ -1319,6 +1319,17 @@
    "neutral_return_pct": 0.293,
    "excess_pct": -0.148,
    "risk_spread_pct": 3.677,
+   "hit": false
+  },
+  {
+   "date": "2026-12-21",
+   "regime": "KOREA_DECOUPLING",
+   "risk_on": -0.0555,
+   "confidence": 0.4809,
+   "portfolio_return_pct": -0.053,
+   "neutral_return_pct": -0.023,
+   "excess_pct": -0.029,
+   "risk_spread_pct": 1.59,
    "hit": false
   }
  ]
