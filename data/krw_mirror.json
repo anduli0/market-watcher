@@ -6,72 +6,72 @@
   "live_trading": false,
   "spot": 1326.800048828125,
   "realized_vol_krw": 7.941,
-  "data_last_collected": "2027-01-01T07:14:29.322600",
+  "data_last_collected": "2027-01-01T16:48:14.729851",
   "agent_count": 23
  },
  "/api/forecast": {
   "horizons": {
    "1w": {
     "published_delta_krw": 5.0,
-    "implied_rate": 1338.06,
-    "confidence": 0.396,
+    "implied_rate": 1331.8,
+    "confidence": 0.406,
     "signal": "neutral",
-    "unchanged_streak_days": 4,
-    "spot_at_run": 1333.06,
+    "unchanged_streak_days": 5,
+    "spot_at_run": 1326.800048828125,
     "target_date": "2027-01-01",
     "change_justification": null
    },
    "1m": {
     "published_delta_krw": 4.0,
-    "implied_rate": 1337.06,
-    "confidence": 0.439,
+    "implied_rate": 1330.8,
+    "confidence": 0.359,
     "signal": "neutral",
-    "unchanged_streak_days": 3,
-    "spot_at_run": 1333.06,
+    "unchanged_streak_days": 4,
+    "spot_at_run": 1326.800048828125,
     "target_date": "2027-01-01",
     "change_justification": null
    },
    "3m": {
-    "published_delta_krw": -53.0,
-    "implied_rate": 1280.06,
-    "confidence": 0.223,
+    "published_delta_krw": -54.0,
+    "implied_rate": 1272.8,
+    "confidence": 0.17,
     "signal": "krw_strong",
     "unchanged_streak_days": 0,
-    "spot_at_run": 1333.06,
+    "spot_at_run": 1326.800048828125,
     "target_date": "2027-01-01",
-    "change_justification": "반도체 수출 사이클에 따른 달러 공급이 강달러 속에서도 원화의 단독 랠리를 이끌고 있으며, 3년래 고점 부근의 위안화 강세(6.6785)와 BOK의 금리 인상 기조가 이를 뒷받침합니다. 이 요인들이 미국 캐리(US10Y−KR10Y 금리차)를 압도한다는 판단에 따라 3개월 예측이 -51.0원에서 -53.0원으로 소폭 하향(원화 강세 방향)됐습니다."
+    "change_justification": "달러 인덱스(125.37, 12/24 -0.33)가 높은 미국 금리(10년 5.06%, 2년 4.83%)를 따라 오르지 않는 가운데, USD/CNY 하락(6.6785, -0.025)에 따른 위안화 강세와 반도체 수출 사이클, 한은의 긴축 기조가 원화 강세 전망을 뒷받침합니다. 오늘 별도 이벤트는 없어 3개월 예측의 변화는 -53.0원에서 -54.0원으로 소폭에 그쳤습니다."
    },
    "12m": {
     "published_delta_krw": -6.0,
-    "implied_rate": 1327.06,
-    "confidence": 0.462,
+    "implied_rate": 1320.8,
+    "confidence": 0.473,
     "signal": "krw_strong",
-    "unchanged_streak_days": 0,
-    "spot_at_run": 1333.06,
+    "unchanged_streak_days": 1,
+    "spot_at_run": 1326.800048828125,
     "target_date": "2027-01-01",
-    "change_justification": "12m 예측이 -5.0원에서 -6.0원으로 원화 강세 쪽으로 1원 더 내려간 것은, 반도체 수출발 달러 공급, 3년래 고점 부근의 위안화, 한은 금리 인상이 미국 캐리(US10Y−KR10Y 스프레드)를 압도한다는 중기 원화 강세론(Consensus -55원, Desk_GS -60원, Desk_MS -48원)에 따른 판단입니다. 다만 미국 금리(2Y 4.83%, 10Y 5.06%)에 기댄 단기 달러 강세 압력이 남아 있고 오늘 별도 이벤트는 없어, 제시된 자료만으로는 이번 1원 변화를 촉발한 특정 신규 드라이버를 확인할 수 없습니다."
+    "change_justification": null
    }
   },
-  "report_ko": "## 전망 요약\n현재 1,333.06원 기준으로 1주는 -1.5원(약 1,332원, 신뢰도 0.37), 1개월은 -3.5원(약 1,330원, 0.38)으로 사실상 보합에 가까운 완만한 하락을 봅니다. 3개월은 -14원(약 1,319원, 0.44), 12개월은 -39원(약 1,294원, 0.42)입니다. 단기의 팽팽한 힘겨루기를 지나 점진적으로 원화가 강해지는 경로이며, 모든 구간의 확신은 낮습니다.\n\n## 핵심 동인\n첫째, 반도체 수출발 달러 공급과 한은 긴축은 원화 강세 요인입니다. 둘째, USD/CNY 6.6785의 견조한 위안화도 원화를 지지합니다. 셋째, 미 10년물 5.06%, 광의 달러지수 125.37, 금리차 1.16%p는 하락 속도를 제한합니다(한국 10년물은 11월 월간치). 넷째, 해외증권투자와 수출기업의 미국 재투자는 흑자의 환류를 줄여 중장기 강세 폭을 깎습니다.\n\n## 섹터 이견과 가중\n학계는 단기 +1원, 퍼블릭과 프라이빗은 소폭 하락입니다. 1주·1개월은 프라이빗·퍼블릭에 무게를 두되 보합 쪽으로 눌렀습니다. 3개월은 학계의 신중론을 섞었고, 12개월은 세 섹터의 합의보다 구조적 달러 수요를 더 반영했습니다.\n\n## 트레이딩 함의\n1주·1개월은 관망이 기본입니다. 3개월 관점에서는 1,340~1,348원 반등 시 소규모 분할 숏, 1차 목표 1,320원을 제안합니다. 사이즈는 평소의 절반 이하가 적절합니다. 1,360원 상향 안착이나 위안화 약세 전환이 겹치면 숏 논리는 무효로 보고 청산합니다. 1,315원 아래에서의 추격 매도는 피합니다.\n\n## 리스크·관전 포인트\n연준의 매파적 재평가와 미 장기금리 추가 상승이 가장 큰 상방 위험입니다. 수출대금의 실제 환전 규모와 해외투자 흐름, 반도체 사이클 둔화 여부를 확인해야 합니다. 섹터들이 같은 재료를 공유해 합의가 한꺼번에 틀릴 수 있습니다.",
-  "report_en": "## Outlook summary\nSpot 1,333.06. 1w -1.5 (conf. 0.37), 1m -3.5 (0.38), 3m -14 (0.44), 12m -39 (0.42): near flat, then gradual KRW gains.\n\n## Key drivers\nChip exports, BOK tightening and a firm CNY support KRW. High US yields and a strong dollar slow it. Unrepatriated earnings and outbound investment cap medium-term gains.\n\n## Sector divergence & weighting\nAcademic sees +1 near term; Public and Private see mild declines. We lean to the latter for 1w/1m, temper 3m with Academic caution, and trim 12m below all three for structural USD demand.\n\n## Trading implication\nStand aside short term. For 3m, scale into small shorts at 1,340-1,348, targeting 1,320. Exit on a sustained break above 1,360 with CNY weakening.\n\n## Risks\nHawkish Fed repricing, weaker chip cycle, low export-dollar conversion. Sector views share inputs, so consensus is not independent proof."
+  "report_ko": "**전망 요약**\n스팟 1,326.8원 기준으로 1주 +2원(신뢰도 0.38), 1개월 +1원(0.38)은 사실상 보합입니다. 3개월은 -8원(0.41), 12개월은 -35원(0.43)으로 완만한 원화 강세를 봅니다. 단기에는 달러 수요가 하단을 받치고, 시간이 갈수록 수급과 밸류에이션이 우위를 점하는 경로입니다. 네 구간 모두 신뢰도가 낮아 방향성 확신은 제한적입니다.\n\n**핵심 동인**\n첫째, 미 2년물(4.83%)이 실효 연방기금금리(4.14%)를 크게 웃돌고 미-한 10년 금리차가 1.16%p여서 단기 원화에 부담입니다. 다만 한국 금리는 11월 월간치입니다. 둘째, 반도체 수출발 달러 공급과 위안 강세(USD/CNY 6.68)는 상단을 누릅니다. 셋째, BOK 긴축과 평균회귀는 중장기 절상 요인입니다. 넷째, 해외투자 확대와 수출기업의 미국 재투자는 흑자의 국내 환류를 막아 절상 폭을 제한합니다.\n\n**섹터 이견과 가중**\n학계는 1~3개월 되돌림 약세 후 절상, 퍼블릭은 1개월 보합 후 절상, 프라이빗은 소폭 하락 후 절상을 제시했습니다. 단기는 프라이빗·퍼블릭에, 3개월은 두 섹터의 절상론에 가중하되 폭을 줄였습니다. 12개월은 세 섹터의 방향이 같지만 환류 갭을 반영해 폭을 절제했습니다.\n\n**트레이딩 함의**\n1주~1개월은 관망하며 추격 매매를 피합니다. 3개월 이상은 1,335~1,345원 반등 시 달러 매도를 소규모로 분할 진입하는 전략이 유효합니다. 1차 목표는 1,319원, 장기 목표는 1,292원입니다. 1,362원 상향 돌파 시 손절합니다. 숏 포지션은 선물환 디스카운트(캐리 비용)를 차감해 손익을 평가해야 합니다.\n\n**리스크·관전 포인트**\n연준의 추가 긴축 기대가 강해지면 절상 시나리오가 지연될 수 있습니다. 위안 강세 반전이나 해외증권투자 가속은 원화 약세 위험입니다. 반대로 수출대금 환전 확대와 당국 대응은 하락 폭을 키울 수 있어, 흑자 규모보다 실제 환전 흐름을 확인해야 합니다.",
+  "report_en": "**Outlook summary**\nSpot 1,326.8. 1w +2 (conf. 0.38), 1m +1 (0.38), 3m -8 (0.41), 12m -35 (0.43): flat near term, then modest KRW gains.\n\n**Key drivers**\nFed path and rate gap support USD. Chip export supply and a firm CNY cap it. BOK tightening and mean reversion favor KRW later. Outbound investment and US reinvestment limit repatriation.\n\n**Sector divergence & weighting**\nAcademics see a 1-3m KRW pullback; Public and Private see 3m gains. Near term leans Private/Public. All agree on 12m direction, but size is trimmed for the repatriation gap.\n\n**Trading implication**\nStand aside to 1m. For 3m+, scale small USD shorts at 1,335-1,345; targets 1,319 and 1,292; stop above 1,362. Net out negative carry.\n\n**Risks**\nHawkish Fed repricing, CNY reversal or faster outflows would hurt. Heavier exporter conversion would deepen the fall."
  },
  "/api/accuracy": {
   "forecast": {
    "horizons": {
     "1w": {
      "samples": 300,
-     "directional_hit_rate": 0.523,
-     "mae_krw": 14.41
+     "directional_hit_rate": 0.521,
+     "mae_krw": 14.43
     },
     "1m": {
      "samples": 300,
      "directional_hit_rate": 0.813,
-     "mae_krw": 32.64
+     "mae_krw": 32.57
     },
     "3m": {
      "samples": 300,
      "directional_hit_rate": 0.01,
-     "mae_krw": 130.24
+     "mae_krw": 129.09
     },
     "12m": {
      "samples": 0

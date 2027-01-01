@@ -1,8 +1,8 @@
 {
- "updated_at": "2027-01-01T09:59:56.217961+00:00",
+ "updated_at": "2027-01-01T18:04:37.971961+00:00",
  "summary": {
   "horizon_days": 5,
-  "n_predictions": 151,
+  "n_predictions": 152,
   "n_scored": 120,
   "n_directional": 119,
   "hit_rate": 0.2437,
