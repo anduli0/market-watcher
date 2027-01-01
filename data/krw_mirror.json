@@ -4,9 +4,9 @@
   "model": "claude-sonnet-4-6",
   "broker": "paper",
   "live_trading": false,
-  "spot": 1330.5699462890625,
+  "spot": 1330.31005859375,
   "realized_vol_krw": 7.941,
-  "data_last_collected": "2026-12-31T18:30:20.448562",
+  "data_last_collected": "2026-12-31T23:43:53.314417",
   "agent_count": 23
  },
  "/api/forecast": {
@@ -65,8 +65,8 @@
     },
     "1m": {
      "samples": 300,
-     "directional_hit_rate": 0.817,
-     "mae_krw": 32.69
+     "directional_hit_rate": 0.813,
+     "mae_krw": 32.64
     },
     "3m": {
      "samples": 300,
@@ -205,397 +205,139 @@
  "/api/briefing/latest": {
   "brief": {
    "date": "2026-12-31",
-   "title": "원/달러 1,330원대 공방: 단기는 강달러에 완만한 반등, 중기 강세 신호는 확신 낮음",
-   "headline": "연준 추가 인상 경계와 연말 달러 실수요가 원/달러 하단을 받치고 있지만, 1주·1개월 상승 여력은 한 자릿수에 그칠 것으로 봅니다.",
-   "forecast_summary": "위원회 정량 전망은 1주 +5원, 1개월 +3원의 중립권 등락 뒤 3개월 -51원의 원화 강세를 거쳐 1년 시계에서는 -4원으로 대부분 되돌아오는 경로입니다. 현 스팟 1,330.4원에 적용하면 각각 약 1,335원, 1,333원, 1,279원, 1,326원이며, 위원회 표의 레벨(1,340·1,338·1,284·1,331원)은 1,335.3원 기준이어서 약 5원 높습니다. 특히 3개월 전망은 신뢰도가 15%에 불과하고 수석 리포트의 +4원과도 방향이 엇갈려, 확정적인 강세 신호로 받아들이기 어렵습니다.",
+   "title": "원화 급강세 뒤 숨 고르기, 단기는 1,330원대 중반·중기 강세는 확신 낮아",
+   "headline": "단기에는 미국 금리 우위와 결제·해외투자 환전 수요가 원/달러를 소폭 되돌릴 수 있으나, 위안화 강세와 반도체발 달러 공급이 상단을 제한할 전망입니다.",
+   "forecast_summary": "현재 1,330.3원인 원/달러는 1주 뒤 약 1,335.6원(+5원), 1개월 뒤 약 1,334.6원(+4원)으로 완만한 되돌림이 예상되나 판단은 중립입니다. 3개월 정량 전망은 약 1,279.6원(-51원)의 원화 강세를 가리키지만 신뢰도가 14%에 불과해 방향성 참고치로만 보셔야 합니다. 1년 뒤는 약 1,325.6원(-5원)으로 현 수준에 가까워, 추세적 강세보다는 등락 후 제자리에 가까운 그림입니다.",
    "horizon_breakdown": {
-    "1w": "연준 연속 인상 경계에 따른 강달러와 연말 달러 실수요가 얇은 유동성 속에서 소폭의 원화 약세(+5원, 신뢰도 52%)를 만들 수 있습니다.",
-    "1m": "미·한 10년 금리차 약 1.14%p(한국은 11월 월간치)와 연초 결제·해외투자 수요가 달러를 지지하나, 반도체 네고와 위안 강세가 상단을 눌러 +3원의 중립(신뢰도 61%)에 그칩니다.",
-    "3m": "정량 앵커는 달러 고점 통과를 전제로 한 -51원의 원화 강세를 가리키지만, 신뢰도가 15%로 매우 낮고 흑자의 국내 환류가 확인되지 않으면 실현 폭은 크게 줄 수 있습니다.",
-    "12m": "달러 약세와 반도체 흑자가 원화를 지지해도 해외증권투자 확대, 재투자수익 유보, 대형 수출기업의 미국 재투자가 달러 공급을 제약해 -4원의 사실상 보합(신뢰도 48%)으로 판단합니다."
+    "1w": "원화 급강세 이후의 수급 되돌림에 결제·해외투자 환전 수요와 당국의 속도조절 경계가 더해지며 소폭 반등 압력이 우세합니다(신뢰도 46%).",
+    "1m": "미국 2년물 4.85%, 10년물 5.07%의 금리 우위와 연초 기관의 해외투자 환전이 달러를 받치지만, 위안화 강세와 수출 달러 공급이 상승 폭을 제한합니다(신뢰도 52%).",
+    "3m": "반도체 수출 달러, 위안화 강세, 한국은행 긴축 기대가 원화 강세 요인이지만, 미국과의 금리차와 엇갈리는 내부 견해를 감안하면 -51원이라는 폭은 확신하기 어렵습니다(신뢰도 14%).",
+    "12m": "경상흑자와 광의 달러 약세는 원화에 우호적이나, 해외증권투자 확대와 수출 대기업의 미국 재투자로 흑자의 국내 환류가 제한돼 강세 폭은 작게 봅니다(신뢰도 48%)."
    },
-   "analysis": "당장의 방향키는 달러와 금리가 쥐고 있어, 미 2년물 4.85%가 실효 연방기금금리 4.14%를 크게 웃돌고 10년물이 5.04%에 이른 것은 시장이 추가 긴축을 반영하고 있다는 신호입니다. 여기에 약 1.14%p의 미·한 10년 금리차, 코스피 2.05% 하락이 보여준 위험회피, 연말·연초 실수요와 배당금 역송금 변수가 더해지면 원/달러의 하단은 쉽게 열리기 어렵습니다. 반면 위안 강세와 반도체 수출대금 네고는 상단을 제한하는 요인이어서, 위원회의 단기 전망도 추세적 상승보다는 완만한 되돌림에 무게를 둡니다. 다만 이번에는 학계·퍼블릭·프라이빗 그룹의 개별 견해가 수집되지 않았고 수석 종합도 실패해 공식 수치는 정량 앵커를 사용했으며, 별도의 수석 리포트는 1개월 +13원, 12개월 -32원으로 차이가 있다는 점을 감안해야 합니다. 중기 이후에는 경상흑자의 크기보다 그 돈이 실제로 국내에 송금·환전되는지가 핵심입니다. 한국의 해외증권투자는 2025년 1,403억 달러로 늘었고 해외직접투자 소득의 재투자 비중도 높아, 장부상 흑자가 곧바로 원화 매수로 이어지지는 않습니다. 삼성전자와 SK하이닉스의 미국 재투자 계획까지 고려하면 달러 고점이 지나더라도 원화 강세의 지속력은 제한될 수 있습니다. 통화량과 엔캐리는 이번 자료에 판단할 만한 지표가 없어 전망 근거에서 제외했습니다.",
-   "key_levels": "단기 지지는 1,320~1,326원, 저항은 1,340원과 1,348원 부근으로 봅니다. 1,320원을 밑돌면 단기 달러 반등 논리가 약해지며 원화 강세 쪽이 열리고, 1,348원을 넘어서면 결제 수요와 강달러가 가세한 추가 상승을 경계해야 합니다.",
+   "analysis": "단기 원/달러의 무게중심은 금리차에 있습니다. 미국 10년물이 5.07%로 한국(3.902%, 11월 월간치)을 1.17%p 웃돌아 달러 보유의 캐리 매력이 여전하며, 시차가 있는 지표라는 점은 감안해야 합니다. 여기에 결제와 서학개미의 달러 매수, 3분기 기록적 달러 매수 보도가 시사하는 당국의 속도조절 의지가 하단을 받치는 요인입니다. 반면 USD/CNY 6.68의 위안화 강세와 광의 달러지수 소폭 하락, 반도체 수출에서 나오는 달러 공급은 원화의 추세적 약세 전환을 가로막고 있습니다. 중기로 갈수록 관건은 흑자의 크기보다 그 돈이 실제 국내에서 환전되느냐인데, 해외증권투자가 2024년 670억 달러에서 2025년 1,403억 달러로 급증했고 반도체 대기업도 미국 재투자를 계획하고 있어 장부상 흑자가 그대로 원화 매수로 이어지기는 어렵습니다. 따라서 위안화와 수출 달러가 이끄는 강세 여지는 열어두되, 1년 시계에서는 환류 갭이 그 폭을 상당 부분 상쇄할 것으로 봅니다. 이번에는 위원회의 수석 종합이 완료되지 않아 수치는 정량 앵커를 따랐으며, 개별 분석에서도 단기 되돌림과 중기 강세 사이의 견해차가 남아 있어 방향보다 레벨에 맞춘 대응이 바람직합니다. 엔캐리와 일본·유럽 통화정책 경로는 충분히 검토되지 않은 변수입니다.",
+   "key_levels": "하단은 1,325원이 1차 지지선으로, 이를 밑돌면 1,300원 부근까지 열릴 수 있으나 추격 매도보다는 관망이 유리합니다. 상단은 1,342~1,348원이 1차 저항이며, 1,365원 위에 안착하면 원화 강세 논리를 접고 약세 전환을 경계해야 합니다.",
    "scenario": {
-    "base": "강달러와 실수요가 하단을 받치고 네고 물량이 상단을 누르면서, 원/달러는 당분간 1,330원대를 중심으로 등락할 가능성이 가장 높습니다.",
-    "bull_usd": "미국 물가 우려로 연속 금리 인상 기대가 강해지고 지정학적 긴장이나 국내 증시 하락에 따른 위험회피가 겹치면 1,348원 위를 시험할 수 있습니다.",
-    "bear_usd": "연준 기대가 완화 쪽으로 급반전해 달러 고점 통과가 확인되고 위안 강세와 수출대금의 실제 환전이 뒤따르면 1,320원을 하향 이탈해 1,300원 아래까지 시야가 열릴 수 있습니다."
+    "base": "미국 금리 우위와 실수요 매수로 1,330원대에서 완만하게 반등한 뒤, 위안화 강세와 수출 달러 공급에 막혀 상단이 제한되는 경로를 가장 유력하게 봅니다.",
+    "bull_usd": "미국 금리의 추가 상승이나 달러 반등에 위안화 반락, 수출기업의 환전 지연, 해외투자 환전 확대가 겹치면 1,365원 상향 돌파를 시도할 수 있습니다.",
+    "bear_usd": "미국 금리가 내려가고 위안화 강세가 이어지는 가운데 수출기업 네고가 몰리고 한국은행의 추가 인상 기대가 커지면 1,300원을 하향 시험할 수 있습니다."
    },
    "news_digest": [
-    "달러지수가 21~22개월 최고 수준이라는 보도와 연속 금리 인상 경계는 단기 원/달러의 하방을 제한하는 가장 직접적인 재료입니다.",
-    "연준 의사록에서 추가 인상 필요성이 거론됐고 달러가 상승분을 지킨 만큼, 연초 미국 물가·고용 지표에 대한 환율의 민감도가 커질 수 있습니다.",
-    "국내 보도는 연말 위험회피와 달러 실수요, 배당금 역송금을 변수로 꼽으며 1,330원대 공방을 예상해 단기 중립 전망과 대체로 맞닿아 있습니다.",
-    "국내 증시가 연말 휴장에 들어가 거래가 얇아진 만큼, 작은 주문에도 환율이 과도하게 움직일 수 있어 연말 종가의 방향성을 확대 해석하지 않는 것이 바람직합니다.",
-    "미국의 쿠바 공격 확전 여부가 시장 재료로 보도됐는데, 아시아 증시는 진정 기대에 올랐으나 긴장이 커지면 안전통화 수요가 원화에 부담이 될 수 있습니다."
+    "원/달러가 7.1원 내린 1,325.9원에 마감한 뒤 야간거래에서 1,327.4원을 기록했고 현재 1,330원대에 있어, 급강세 이후 하단을 확인하며 속도를 조절하는 국면으로 읽힙니다.",
+    "한국이 원화 급등 속에 3분기 기록적 규모의 달러를 사들였다는 블룸버그 보도는 당국이 가파른 강세를 완충할 수 있다는 신호여서, 하락 속도에 대한 기대는 낮출 필요가 있습니다.",
+    "5대 금융회장 전망 기사에서 거론된 1~2차례 추가 금리 인상과 1,300원대 환율 관측은, 긴축 기대가 원화를 지지하더라도 1,300원 아래를 기본값으로 삼기는 이르다는 시각을 보여줍니다.",
+    "S&P 500이 올라도 원화 환산으로는 손실이 날 수 있다는 분석은 환차손에 대한 해외투자자의 관심을 보여주며, 환헤지가 늘면 원화 강세 요인이 되고 저가 달러 매수가 늘면 하단 지지 요인이 됩니다.",
+    "달러지수가 107.00을 넘었다는 전망 기사는 게재 시점이 확인되지 않고 광의 달러지수의 최근 소폭 하락(125.37, -0.33)과도 결이 달라, 달러 강세 전환의 근거로 삼기에는 신중해야 합니다."
    ],
-   "trading_view": "1개월 시계에서는 1,326~1,332원 분할 매수의 소규모 달러 롱을 고려하되, 1,338~1,348원에서는 차익을 실현하는 전술적 접근이 적절합니다. 1,320원을 하회하거나 연준 기대가 완화로 급반전하면 포지션을 정리합니다. 3개월 원화 강세 신호는 신뢰도가 낮아 선제적으로 따라가기보다 달러 고점을 확인한 뒤 대응하기를 권합니다.",
+   "trading_view": "1,325~1,335원에서의 추격 매도는 피하고, 1,342~1,348원 반등 시 소규모 달러 숏을 분할 구축하는 전략을 권합니다. 1차 목표는 1,328원, 확장 목표는 1,300원 부근이며 1,365원 상향 안착 시에는 손절하고, 3개월 수치 1,279.6원은 신뢰도가 낮아 목표가로 쓰지 않는 편이 좋습니다. 달러 숏은 금리차만큼의 캐리 부담이 있으므로 선물환 포인트를 확인한 뒤 만기를 정하시기 바랍니다.",
    "risks": [
-    "연말·연초의 얇은 유동성과 당국 대응에 따른 급변동",
-    "연준 금리 경로의 재가격과 달러지수 방향 전환(기사별 지수 수준이 서로 달라 보도 시점 확인 필요)",
-    "반도체 업황, 수출대금의 실제 환전, 해외투자·미국 재투자에 따른 달러 순공급 변화",
-    "수석 종합 실패와 전망 간 괴리(특히 3개월 -51원 대 +4원)에 따른 모형 불확실성"
+    "미국 금리의 추가 상승이나 달러의 전반적 반등은 중기 원화 강세 전망을 뒤집을 수 있습니다.",
+    "위안화가 반락하거나 수출기업의 환전이 지연되고 흑자의 해외 유보가 늘면 원화 강세 시나리오가 약해집니다.",
+    "연말·연초의 얇은 유동성에서는 결제 수요나 당국 관련 소식만으로도 변동 폭이 커질 수 있습니다.",
+    "수석 종합 미완료와 3개월 전망의 낮은 신뢰도(14%), 시차가 있는 한국 금리 지표, 일본·유럽 통화정책 검토 부족을 감안해 포지션 크기를 평소보다 줄일 필요가 있습니다."
    ],
    "sources": [
     {
-     "source": "US dollar index / DXY",
-     "title": "DXY: US Dollar Hits 21-Month High as Traders Brace for Back-to-Back Fed Rate Hikes - TradingView",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObkhwTWF1S1NVOTVuQktfaTFVUmI0M2JsWFRPMGtxckZfWHlzQ3FjVHYwVkRvaE1JUXpuY2NBMVFmaTMtVFRuUG1VZFFWOXNzRkFzLUxyZ1JlTmlnTmoyWWN3c19aSTRsY09VTkY2V1IybTIxX2JJVVo3YVZCNDNRcnhWLUtpTkF3LVVySnpETXVJa3R6VFJXeS1HRWo2cjdxb1RCdE4tOFV4eW8yUzRHV2cwcFBhTXRNWU9RaTRJMDE3ODNzMXlDOHBrbHV3N203WTVCVEROSkhpUlE?oc=5"
+     "source": "Federal Reserve Press",
+     "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+     "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm"
+    },
+    {
+     "source": "한국은행 기준금리",
+     "title": "[5대 금융회장 전망] ② \"금리 1∼2차례 더 오를듯…환율 1,300원대\" - 연합뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXT0NKdWNVb1NoOVpjQTV0cWJEU0o3RGxBYy14Z1dkbnJKaDYzbHdDUUMtTTRxNi04dFJHZnJuNmtrTVFEOHpQNlU3a0lXNmV1eVVLckZTQUtpb00?oc=5"
     },
     {
      "source": "원/달러 환율",
-     "title": "원·달러 환율, 1333.0원대 초반 등락 - 뉴시스",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JVVZveHU1cUE2Q1h2SWFscWNFNm9mRW16RUs1bExuMU54M2ljVnFpMkVpemxKbDFtcUhfRE5fRVVfazNBeFVJaktSajl5WVNLSXJrWlo3a3VZRUdzYUZsVtIBeEFVX3lxTE9FakdSMkxNTEpRQ1FMYl9VQTdvWmw1bHUyR1V4aW83NzFSWmlPRnJtbFRtbnpkS3BncDZNQTcyVEEwNHpzc3BOSTFjMGJrd3RBNEtqWmNOalp2VjV3YTQyY3p1RkZZb2d6NFlNMF9Rem50N25rVnBaZg?oc=5"
+     "title": "S&P 500이 올랐는데 원화로는 왜 손실일까? - 네이버 프리미엄콘텐츠",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMjBBV05yREJxNXB4OTEyVXdnWDR2MTQwWktRVy15T0IyLXIyUW1ObEdybzl2cHN4c09YMGtPZGQtSi11czYteXZYQ1VvWFd0bVRVR0FOYXNWMzgxN1BYODJnWExraktaN0hCbGIzVDBfWGJRNUQybU1tWDYyNHp5QkE5ZjM5ZUhJRUVoOVRzR04?oc=5"
     },
     {
      "source": "원/달러 환율",
-     "title": "[2026년 한국 경제 뒤흔든 7대 사건] 금융위기 이후 최고 찍은 원·달러 환율...하반기 1300원대로 - 신아일보",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBaVE5zWFBHOVpOMU45RG5HVUlkZGNIZ1V4NzdGakdHQ0dTQ1Zjck5QZ3lQSTE0WTN4Y3ZWVTRINDBhai1fRkU5clFNVXAtOVIydDhtZkZYSl96ZWstUjJDLWo3NnVtZ0wwTFAteGNvTW0?oc=5"
+     "title": "원·달러 환율, 7.1원 내린 1325.9원 마감(종합) - 뉴시스",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1lSWRDVldYUmYzRDh0azFENEMxZENGQkt2Snk4WWsycVJwOVJqYV9UUDR6ZUZuMzdpQl81eEk0aHlwbDN1RURrUDBOUHlvcFdyWXEyTk9tMUFkcXJQcmtoMNIBeEFVX3lxTE9SR0Y4UTFKc3lIRGxfLUJSSExDV19DeDlsS0FBeWRSU2l2d2pGbUQ5VGdXaWxoOWZILVc5bEYyckUzNUhPUE42YjhCVjNWLW03T3NVM1UwRmRDeEpiQ0UzblQwMnhXY0NGTUNqT0JKSFFWY1Jjdlk1dQ?oc=5"
     },
     {
      "source": "원/달러 환율",
-     "title": "연말 위험회피 심리에 달러 실수요 유입⋯\"1330원 후반서 등락\" [환율전망] - 이투데이",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Jbmd6M1QxU2ZIcDhDd21MWlUxQ1R5aHdMTmhZb0xmeGw4UGJoaEJkOFdYc2RURTdoTTNrR2VUdXYxNDZxZlNsY0dGcjA3b3F5VFQxMg?oc=5"
+     "title": "달러-원 환율, 1,327.40원으로 야간거래 마감 - 연합인포맥스",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oc1gxZDd1XzNJMFlrdWxXOVVXSXBnVzlNVnNoYlFtTWZudG00cjdkWXAwenlYMWg2X19LMmQ0dVVLMWhEMDFxUTFwbU5IZ2ZVcmNEQVcxV0xQRkd5UnJMWGpfNlhMSGlwOUVEd0V3WkI?oc=5"
     },
     {
-     "source": "원/달러 환율",
-     "title": "[위클리오늘] 국내 증시 연말 휴장···원·달러 환율 1330원대 - 위클리오늘",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1QeEVMdE5pQnJJdzgxemJQQnRrYm5laTYzbm1lNDJ3TGJWS0ZCeXdrdFZReFdVZXpuWW1WR2lhX0U5RTBhRjJONkU0ZVNFWEpEVDBST3RqNi1ORGNKYWd5S2Q1LXpuamFQbU5MWjRn?oc=5"
+     "source": "Federal Reserve Press",
+     "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+     "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm"
     },
     {
-     "source": "원/달러 환율",
-     "title": "변수는 달러-원 환율…백화점 명품 소비 꺾였다 - 연합인포맥스",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5VlRRTkktRXNfdWg0UGg4VFJFaWFjSEREQUVXdTdGcGplYmFmcnlwRVlmTnlzSkVFVFZiYXRnY09VbDRtNEd6SDF3WXNyNlBjaUNhQ0N3dFMyLXdBamRxZGhVVE9qb01tUGdURFR1SHo?oc=5"
+     "source": "Federal Reserve Press",
+     "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+     "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm"
     },
     {
-     "source": "원/달러 환율",
-     "title": "원·달러 환율, 1330원대 공방 예상…美 추가 긴축·배당금 역송금 변수 - 조세일보",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9SWUttc013WDUzSWt2R095enJIQU9DZjcybUNEdDZpbTEtRmI5anRwZU9ybDVDaWI1T1pjQUN0cm9zNnZpNTlzaGlHSzhqd1I2QW9xNThUTmZ3X1NnNng0?oc=5"
+     "source": "Bloomberg — KRW / Asia FX",
+     "title": "South Korea Buys Record Dollars in Third Quarter as Won Surges - Bloomberg",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS2hIdGppd1pDeEFwaXpBaFl0UDFONU5PdFlFN0VvbW4wNTRLWFFxUnFjZ3BmcG9IUG5NLUtRV2VLZTRXQmVMaVRYcWwzTVpMVTlsRmdRYmZYTWN2V3lCc3pKQVk3UFd4eWI3ODNPdTR5SU5PM0FPYmpvU25pWDduZjBwMm4xWUlPcEJ3TmdfeHFsY1FqYUJSUnliSFlyTW9nU1Z3c3BybG8wcWdRV0ltQzVJZw?oc=5"
     },
     {
-     "source": "원/달러 환율",
-     "title": "원·달러 환율, 0.9원 오른 1333.9원 - Chosunbiz",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONVU4UzVraXVhRWNfY1RWLWlnUUk0cHJ5QUM2dEFOTEhqamZjT201dXFLX2NSRkxvZHc5aVY2eUppVWRxQ2pYNjhDYTRXenh5QjJTSFFvMzdEcW1sQ3Z3UjNrR2d2TkhNNjB1S25JaGx4WWJuaEc5THF2aGJUQkNRbTdOMk9MUQ?oc=5"
+     "source": "Bloomberg — KRW / Asia FX",
+     "title": "South Korea Buys Record Dollars in Third Quarter as Won Surges - Bloomberg.com",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS2hIdGppd1pDeEFwaXpBaFl0UDFONU5PdFlFN0VvbW4wNTRLWFFxUnFjZ3BmcG9IUG5NLUtRV2VLZTRXQmVMaVRYcWwzTVpMVTlsRmdRYmZYTWN2V3lCc3pKQVk3UFd4eWI3ODNPdTR5SU5PM0FPYmpvU25pWDduZjBwMm4xWUlPcEJ3TmdfeHFsY1FqYUJSUnliSFlyTW9nU1Z3c3BybG8wcWdRV0ltQzVJZw?oc=5"
     },
     {
-     "source": "연합인포맥스 외환",
-     "title": "[외환] 위험회피 속 DXY 한때 107 돌파…1,330원 중반대 거래 - 연합인포맥스",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjSDRpdVFqLUZmTC1Pc1FfdndxTWRmdUFyOC11T0hWcnEyZVlMcTZFN1dJaXlFemRUdnI1UTl1T0RrZFBpTkhjcnA1RXBYTVJaNERHTHV4RDhDQkgyVTBlZGJEUUptVmxSbnpCbGNnN1fSAXRBVV95cUxObS1hWEtGOGJZY3E4Z3dmTzBmdU1ndEhmZGI5OUtCb3NtMGRDWjFHLVozRWc5QXBPZEx3XzhWT0NBQlNpUHVoZkQzMU8wb0ZKeWtWTm5iM096T1piZ0RnRGk5SFJDNEk3RnY2UTU4ZFY3Ymh4Xw?oc=5"
-    },
-    {
-     "source": "Wall Street Journal — Dollar/FX",
-     "title": "Fed Hike Expectations Hold U.S. Dollar Near 22-Month High - WSJ",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNFFYVVVQOThEelVFSjIzUXJyczk0N2ZxdlJzblRtMHFTR2pwV1FHUjhjQXgzY1JQbi1WS25GTEZiMDYzMFhfSGx4UUtqaFg4cm10NkJtR1hxZ1drNkxSbUVFaFU4RTAyYU1mYy1FTFFORFc0b3BWak54SXRJdzZKSFZ1Nk9RYnlNOVpWMg?oc=5"
+     "source": "Yonhap News (한국 영문)",
+     "title": "N. Korea faces rising inflation, weakening currency amid tighter state control: BOK report - Yonhap News Agency",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hM2RIWE5Tc0ZOSnR2bWFWYVRvdHBfeVh0WjlIZ2RvSjBOSlh3RW1FZkIzcDFIVEYteDdzT2V5WXJPNFVwV2lLUXJCb205R25XMlE4SFl1WlQzZw?oc=5"
     }
    ],
    "fc_lines": [
-    "1주: +5.0원 → 1340.3 (neutral, conf 52%)",
-    "1개월: +3.0원 → 1338.3 (neutral, conf 61%)",
-    "3개월: -51.0원 → 1284.3 (krw_strong, conf 15%)",
-    "1년: -4.0원 → 1331.3 (neutral, conf 48%)"
+    "1주: +5.0원 → 1335.57 (neutral, conf 46%)",
+    "1개월: +4.0원 → 1334.57 (neutral, conf 52%)",
+    "3개월: -51.0원 → 1279.57 (krw_strong, conf 14%)",
+    "1년: -5.0원 → 1325.57 (neutral, conf 48%)"
    ]
   }
  },
  "/api/hierarchy": {
   "hierarchy": {
    "academic": {
-    "horizons": {
-     "1w": {
-      "delta_krw": 6.0,
-      "confidence": 0.4
-     },
-     "1m": {
-      "delta_krw": 14.0,
-      "confidence": 0.45
-     },
-     "3m": {
-      "delta_krw": 5.0,
-      "confidence": 0.4
-     },
-     "12m": {
-      "delta_krw": -30.0,
-      "confidence": 0.5
-     }
-    },
-    "synthesis": "단기(1w~1m)에는 미·한 금리차에 따른 캐리 유인과 원화 급반등 이후의 되돌림 가능성 때문에 완만한 원화 약세를 봅니다. 3m는 캐리와 평균회귀 요인이 상쇄되어 약세 폭이 줄고, 12m는 PPP류의 중장기 균형 회귀를 반영해 원화 강세를 예상합니다. 다만 UIP·랜덤워크 관련 연구상 단기 환율 예측력은 낮으므로, 확신도를 낮추고 3m·12m 폭을 Academic_FX보다 보수적으로 조정했습니다.",
-    "key_debate": "그룹 에이전트가 Academic_FX 하나라 에이전트 간 이견은 없으며, 핵심 긴장인 단기 캐리·되돌림(약세)과 12개월 관점(강세)의 충돌은 호라이즌별로 나누어 반영하되 위원회 앵커(3m -6, 12m -45)보다 덜 강세 쪽으로 정리했습니다.",
     "group": "학계(Academic)",
-    "agents": [
-     "Academic_FX"
-    ]
+    "horizons": {},
+    "synthesis": "(에이전트 없음)",
+    "agents": []
    },
    "public": {
-    "horizons": {
-     "1w": {
-      "delta_krw": 7,
-      "confidence": 0.45
-     },
-     "1m": {
-      "delta_krw": 11,
-      "confidence": 0.45
-     },
-     "3m": {
-      "delta_krw": -1,
-      "confidence": 0.33
-     },
-     "12m": {
-      "delta_krw": -42,
-      "confidence": 0.44
-     }
-    },
-    "synthesis": "단기(1주~1개월)는 실효 연방기금금리(4.14%)를 크게 웃도는 2Y(4.85%)와 10Y 5.07%가 달러를 지지해 원화의 소폭 약세를 예상합니다. 다만 광의 달러지수 하락(125.37)과 최근 원화의 상대적 강세 흐름이 상단을 제한하며, 3개월은 방향성이 거의 없고 12개월은 두 에이전트가 모두 제시한 원화 강세로 봅니다. 그룹 의견은 연준과 미국 재정·달러 경로에 치우쳐 있고 BOK·BOJ·ECB 경로를 따로 검토한 에이전트가 없어 확신도를 낮게 두었습니다.",
-    "key_debate": "가장 큰 이견은 3개월 전망(Fed_Policy +10원 대 US_Fiscal_Dollar -12원)으로, 금리에 따른 달러 지지와 달러 약세 전환 시점이 맞선다고 보고 확신도를 반영해 -1원의 중립으로 정리하고 신뢰도를 낮췄습니다.",
     "group": "퍼블릭(Public)",
-    "agents": [
-     "Fed_Policy",
-     "US_Fiscal_Dollar"
-    ]
+    "horizons": {},
+    "synthesis": "(에이전트 없음)",
+    "agents": []
    },
    "private": {
-    "horizons": {
-     "1w": {
-      "delta_krw": 5.0,
-      "confidence": 0.42
-     },
-     "1m": {
-      "delta_krw": 9.0,
-      "confidence": 0.45
-     },
-     "3m": {
-      "delta_krw": -8.0,
-      "confidence": 0.4
-     },
-     "12m": {
-      "delta_krw": -43.0,
-      "confidence": 0.47
-     }
-    },
-    "synthesis": "그룹은 원화 급강세 이후의 단기 되돌림을 예상합니다. 미 금리 우위(10Y 5.07%, 한미 10Y 금리차 +1.17pp, 한국은 11월 월간치), 결제·해외투자 환전 수요, 당국의 속도조절 신호가 1주~1개월 반등을 지지합니다. 3개월 이후에는 반도체발 달러 공급, 위안화 강세(USD/CNY 6.68), BOK 긴축 기대로 원화 강세 추세가 재개된다고 보되, 1,330원대까지 이미 상당폭 내려온 점과 캐리 부담을 감안해 12개월 하락폭은 전체 위원회 앵커보다 소폭 작게 잡았습니다.",
-    "key_debate": "가장 큰 이견은 미-한 캐리가 3개월까지 달러를 끌어올릴지(Rate_Carry +22원, JPM·삼성 소폭 상승)와 위안화·반도체 수급이 먼저 작동할지(CNY_Asia_EM·Nomura -22원)였으며, 캐리는 1개월 이내 반등에 주로 반영하고 3개월은 다수 견해에 따라 완만한 하락으로 정리하되 한국 금리 데이터의 시차와 상반된 견해를 고려해 확신도를 낮췄습니다.",
     "group": "프라이빗(Private)",
-    "agents": [
-     "Rate_Carry",
-     "Global_Risk",
-     "Technical_Flow",
-     "CNY_Asia_EM",
-     "Consensus",
-     "News_Sentiment",
-     "Desk_GS",
-     "Desk_JPM",
-     "Desk_MS",
-     "Desk_Nomura",
-     "Desk_Citi",
-     "Desk_Samsung_Sec",
-     "Desk_Mirae"
-    ]
+    "horizons": {},
+    "synthesis": "(에이전트 없음)",
+    "agents": []
    },
    "chief": {
-    "reconciliation": "1w·1m은 세 섹터가 모두 원화 약세로 일치해 수급·캐리에 강한 프라이빗과 정책금리를 본 퍼블릭을 중심에 두었고, 학계의 1m +14원은 단기 예측력 한계를 감안해 +11원으로 낮췄습니다. 3m은 학계 +5원, 퍼블릭 -1원, 프라이빗 -8원으로 부호가 갈려 프라이빗의 위안·반도체 수급 논리에 약간 무게를 두되, 캐리와 환류 갭을 반영해 정량 앵커(-6원)보다 작은 -3원으로 정했습니다. 12m은 세 섹터 모두 원화 강세지만, 해외투자 확대와 수출기업의 미국 재투자로 흑자가 환전되지 않을 위험을 반영해 퍼블릭·프라이빗(-42~-43원)과 학계(-30원) 사이의 -35원으로 정하고 앵커(-45원)보다 줄였습니다.",
-    "horizons": {
-     "1w": {
-      "delta_krw": 6.0,
-      "confidence": 0.43
-     },
-     "1m": {
-      "delta_krw": 11.0,
-      "confidence": 0.45
-     },
-     "3m": {
-      "delta_krw": -3.0,
-      "confidence": 0.35
-     },
-     "12m": {
-      "delta_krw": -35.0,
-      "confidence": 0.44
-     }
-    }
+    "reconciliation": "(수석 종합 실패 — 정량 앵커 사용)",
+    "horizons": {}
    },
    "members": {
-    "academic": [
-     {
-      "name": "Academic_FX",
-      "signal": "krw_weak",
-      "delta_1m": 18.0,
-      "conf": 0.55,
-      "round": 1,
-      "revised": false
-     }
-    ],
-    "public": [
-     {
-      "name": "Fed_Policy",
-      "signal": "krw_weak",
-      "delta_1m": 14.0,
-      "conf": 0.5,
-      "round": 1,
-      "revised": false
-     },
-     {
-      "name": "US_Fiscal_Dollar",
-      "signal": "krw_strong",
-      "delta_1m": 9.0,
-      "conf": 0.42,
-      "round": 1,
-      "revised": false
-     }
-    ],
-    "private": [
-     {
-      "name": "Rate_Carry",
-      "signal": "krw_weak",
-      "delta_1m": 15.0,
-      "conf": 0.54,
-      "round": 1,
-      "revised": false
-     },
-     {
-      "name": "Global_Risk",
-      "signal": "neutral",
-      "delta_1m": 3.0,
-      "conf": 0.4,
-      "round": 2,
-      "revised": true
-     },
-     {
-      "name": "Technical_Flow",
-      "signal": "krw_strong",
-      "delta_1m": -8.0,
-      "conf": 0.35,
-      "round": 2,
-      "revised": true
-     },
-     {
-      "name": "CNY_Asia_EM",
-      "signal": "krw_strong",
-      "delta_1m": -9.0,
-      "conf": 0.5,
-      "round": 2,
-      "revised": true
-     },
-     {
-      "name": "Consensus",
-      "signal": "krw_strong",
-      "delta_1m": 11.0,
-      "conf": 0.45,
-      "round": 1,
-      "revised": false
-     },
-     {
-      "name": "News_Sentiment",
-      "signal": "krw_weak",
-      "delta_1m": 4.0,
-      "conf": 0.35,
-      "round": 1,
-      "revised": false
-     },
-     {
-      "name": "Desk_GS",
-      "signal": "krw_strong",
-      "delta_1m": 14.0,
-      "conf": 0.52,
-      "round": 1,
-      "revised": false
-     },
-     {
-      "name": "Desk_JPM",
-      "signal": "krw_weak",
-      "delta_1m": 17.0,
-      "conf": 0.56,
-      "round": 1,
-      "revised": false
-     },
-     {
-      "name": "Desk_MS",
-      "signal": "krw_strong",
-      "delta_1m": 13.0,
-      "conf": 0.45,
-      "round": 1,
-      "revised": false
-     },
-     {
-      "name": "Desk_Nomura",
-      "signal": "krw_strong",
-      "delta_1m": -7.0,
-      "conf": 0.4,
-      "round": 2,
-      "revised": true
-     },
-     {
-      "name": "Desk_Citi",
-      "signal": "krw_strong",
-      "delta_1m": 12.0,
-      "conf": 0.45,
-      "round": 1,
-      "revised": false
-     },
-     {
-      "name": "Desk_Samsung_Sec",
-      "signal": "krw_weak",
-      "delta_1m": 18.0,
-      "conf": 0.62,
-      "round": 1,
-      "revised": false
-     },
-     {
-      "name": "Desk_Mirae",
-      "signal": "krw_strong",
-      "delta_1m": 11.0,
-      "conf": 0.55,
-      "round": 1,
-      "revised": false
-     }
-    ]
+    "academic": [],
+    "public": [],
+    "private": []
    },
    "collaboration": {
-    "consensus_1m": 7.5,
-    "outlier_count": 4,
-    "revised_count": 4,
-    "reviews": [
-     {
-      "agent": "CNY_Asia_EM",
-      "group": "private",
-      "before_delta": -16.0,
-      "after_delta": -9.0,
-      "before_signal": "krw_strong",
-      "after_signal": "krw_strong",
-      "revised": true
-     },
-     {
-      "agent": "Technical_Flow",
-      "group": "private",
-      "before_delta": -15.0,
-      "after_delta": -8.0,
-      "before_signal": "krw_strong",
-      "after_signal": "krw_strong",
-      "revised": true
-     },
-     {
-      "agent": "Desk_Nomura",
-      "group": "private",
-      "before_delta": -14.0,
-      "after_delta": -7.0,
-      "before_signal": "krw_strong",
-      "after_signal": "krw_strong",
-      "revised": true
-     },
-     {
-      "agent": "Global_Risk",
-      "group": "private",
-      "before_delta": -9.0,
-      "after_delta": 3.0,
-      "before_signal": "krw_strong",
-      "after_signal": "neutral",
-      "revised": true
-     }
-    ]
+    "consensus_1m": 0.0,
+    "outlier_count": 0,
+    "revised_count": 0,
+    "reviews": []
    },
    "sector_agreement": {
-    "1w": "aligned",
-    "1m": "aligned",
-    "3m": "split",
-    "12m": "aligned"
+    "1w": "mixed",
+    "1m": "mixed",
+    "3m": "mixed",
+    "12m": "mixed"
    },
-   "spot": 1330.5699462890625
+   "spot": 1529.47998046875
   },
-  "updated_at": "2026-12-31T18:32:07.700741"
+  "updated_at": "2026-07-07T00:30:12.367147"
  }
 }

@@ -3904,13 +3904,13 @@
   "regime": "HAWKISH_SLOWDOWN",
   "secondary": "RECESSION_RISK",
   "confidence": 0.4223,
-  "risk_on": -0.3378,
+  "risk_on": -0.3373,
   "coverage": 1.0,
   "weights": {
-   "CASH": 0.2092,
-   "US_TREASURY": 0.1985,
+   "CASH": 0.2091,
+   "US_TREASURY": 0.1984,
    "USD": 0.1926,
-   "US_EQUITY": 0.163,
+   "US_EQUITY": 0.1631,
    "GOLD": 0.1098,
    "KOREA_EQUITY": 0.0805,
    "BITCOIN": 0.0464
