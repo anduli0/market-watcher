@@ -4,64 +4,64 @@
   "model": "claude-sonnet-4-6",
   "broker": "paper",
   "live_trading": false,
-  "spot": 1330.31005859375,
+  "spot": 1326.800048828125,
   "realized_vol_krw": 7.941,
-  "data_last_collected": "2026-12-31T23:43:53.314417",
+  "data_last_collected": "2027-01-01T07:14:29.322600",
   "agent_count": 23
  },
  "/api/forecast": {
   "horizons": {
    "1w": {
     "published_delta_krw": 5.0,
-    "implied_rate": 1335.57,
-    "confidence": 0.461,
+    "implied_rate": 1338.06,
+    "confidence": 0.396,
     "signal": "neutral",
-    "unchanged_streak_days": 3,
-    "spot_at_run": 1330.5699462890625,
-    "target_date": "2026-12-31",
+    "unchanged_streak_days": 4,
+    "spot_at_run": 1333.06,
+    "target_date": "2027-01-01",
     "change_justification": null
    },
    "1m": {
     "published_delta_krw": 4.0,
-    "implied_rate": 1334.57,
-    "confidence": 0.52,
+    "implied_rate": 1337.06,
+    "confidence": 0.439,
     "signal": "neutral",
-    "unchanged_streak_days": 2,
-    "spot_at_run": 1330.5699462890625,
-    "target_date": "2026-12-31",
+    "unchanged_streak_days": 3,
+    "spot_at_run": 1333.06,
+    "target_date": "2027-01-01",
     "change_justification": null
    },
    "3m": {
-    "published_delta_krw": -51.0,
-    "implied_rate": 1279.57,
-    "confidence": 0.145,
+    "published_delta_krw": -53.0,
+    "implied_rate": 1280.06,
+    "confidence": 0.223,
     "signal": "krw_strong",
-    "unchanged_streak_days": 3,
-    "spot_at_run": 1330.5699462890625,
-    "target_date": "2026-12-31",
-    "change_justification": null
+    "unchanged_streak_days": 0,
+    "spot_at_run": 1333.06,
+    "target_date": "2027-01-01",
+    "change_justification": "반도체 수출 사이클에 따른 달러 공급이 강달러 속에서도 원화의 단독 랠리를 이끌고 있으며, 3년래 고점 부근의 위안화 강세(6.6785)와 BOK의 금리 인상 기조가 이를 뒷받침합니다. 이 요인들이 미국 캐리(US10Y−KR10Y 금리차)를 압도한다는 판단에 따라 3개월 예측이 -51.0원에서 -53.0원으로 소폭 하향(원화 강세 방향)됐습니다."
    },
    "12m": {
-    "published_delta_krw": -5.0,
-    "implied_rate": 1325.57,
-    "confidence": 0.484,
-    "signal": "neutral",
-    "unchanged_streak_days": 2,
-    "spot_at_run": 1330.5699462890625,
-    "target_date": "2026-12-31",
-    "change_justification": null
+    "published_delta_krw": -6.0,
+    "implied_rate": 1327.06,
+    "confidence": 0.462,
+    "signal": "krw_strong",
+    "unchanged_streak_days": 0,
+    "spot_at_run": 1333.06,
+    "target_date": "2027-01-01",
+    "change_justification": "12m 예측이 -5.0원에서 -6.0원으로 원화 강세 쪽으로 1원 더 내려간 것은, 반도체 수출발 달러 공급, 3년래 고점 부근의 위안화, 한은 금리 인상이 미국 캐리(US10Y−KR10Y 스프레드)를 압도한다는 중기 원화 강세론(Consensus -55원, Desk_GS -60원, Desk_MS -48원)에 따른 판단입니다. 다만 미국 금리(2Y 4.83%, 10Y 5.06%)에 기댄 단기 달러 강세 압력이 남아 있고 오늘 별도 이벤트는 없어, 제시된 자료만으로는 이번 1원 변화를 촉발한 특정 신규 드라이버를 확인할 수 없습니다."
    }
   },
-  "report_ko": "### 전망 요약\n스팟 1,330.6원 기준으로 1주 +6원(1,337원, 신뢰도 0.43), 1개월 +11원(1,342원, 0.45), 3개월 -3원(1,328원, 0.35), 12개월 -35원(1,296원, 0.44)을 제시합니다. 원화 급강세 이후 한 달가량 되돌림이 나타나고, 3개월까지 반등분을 반납한 뒤 완만한 원화 강세로 이어지는 경로입니다. 모든 구간의 신뢰도가 낮아 방향보다 레벨 대응이 중요합니다.\n\n### 핵심 동인\n첫째, 미국 금리 우위(2년 4.85%, 10년 5.07%)와 결제·해외투자 환전 수요는 단기 원화 약세 요인입니다. 둘째, 광의 달러 약세와 위안화 강세(USD/CNY 6.68)는 상단을 제한합니다. 셋째, 반도체발 달러 공급과 BOK 긴축 기대는 중기 강세 요인입니다. 넷째, 경상흑자는 국내 환류분만 외환공급입니다. 해외증권투자 급증과 미국 재투자는 강세 폭을 제약합니다.\n\n### 섹터 이견과 가중\n단기는 세 섹터가 일치했습니다. 3개월은 학계(캐리·평균회귀, 약세), 퍼블릭(중립), 프라이빗(강세 재개)이 갈려 중립에 가까운 소폭 강세로 정리했습니다. 12개월은 방향이 같고 폭만 달라, 환류 갭을 감안해 앵커 -45원보다 보수적으로 잡았습니다.\n\n### 트레이딩 함의\n추격 매도는 피하고 1,342~1,348원 반등 시 소규모 달러 숏을 분할 구축합니다. 1차 목표는 1,328원, 장기 목표는 1,300원 부근입니다. 1,325원 아래에서는 관망합니다. 1,365원 상향 안착 시 숏 논리를 철회합니다. 달러 숏은 금리차 캐리를 부담하므로 선물환 포인트를 확인한 뒤 기간을 정해야 합니다.\n\n### 리스크·관전 포인트\n① 미 금리 추가 상승이나 달러 반등은 3개월 전망을 약세로 뒤집을 수 있습니다. ② 위안화 반락과 수출기업 환전 지연은 강세 시나리오를 약화시킵니다. ③ 당국의 속도조절과 연말·연초 얇은 유동성에 유의해야 합니다. 한국 금리는 11월 월간치로 시차가 있고, BOK·BOJ·ECB 경로 검토도 충분하지 않습니다.",
-  "report_en": "### Outlook summary\nSpot 1,330.6. 1w +6 (conf. 0.43), 1m +11 (0.45), 3m -3 (0.35), 12m -35 (0.44). A near-term rebound, then gradual KRW strength.\n\n### Key drivers\nUS rate premium and FX demand lift USD/KRW near term. Softer broad dollar, firm CNY and chip-related USD supply pull it lower later. Offshore reinvestment limits how much of the surplus is converted.\n\n### Sector divergence & weighting\nAll agree on 1w–1m weakness. At 3m, Academic +5, Public -1, Private -8: near-neutral. At 12m, trimmed versus the -45 anchor.\n\n### Trading implication\nScale into small USD shorts at 1,342–1,348; targets 1,328, then about 1,300. Stand aside below 1,325. Invalid on a sustained break above 1,365. Check forward carry.\n\n### Risks\nHigher US yields, CNY reversal, delayed exporter conversion, and thin year-end liquidity."
+  "report_ko": "## 전망 요약\n현재 1,333.06원 기준으로 1주는 -1.5원(약 1,332원, 신뢰도 0.37), 1개월은 -3.5원(약 1,330원, 0.38)으로 사실상 보합에 가까운 완만한 하락을 봅니다. 3개월은 -14원(약 1,319원, 0.44), 12개월은 -39원(약 1,294원, 0.42)입니다. 단기의 팽팽한 힘겨루기를 지나 점진적으로 원화가 강해지는 경로이며, 모든 구간의 확신은 낮습니다.\n\n## 핵심 동인\n첫째, 반도체 수출발 달러 공급과 한은 긴축은 원화 강세 요인입니다. 둘째, USD/CNY 6.6785의 견조한 위안화도 원화를 지지합니다. 셋째, 미 10년물 5.06%, 광의 달러지수 125.37, 금리차 1.16%p는 하락 속도를 제한합니다(한국 10년물은 11월 월간치). 넷째, 해외증권투자와 수출기업의 미국 재투자는 흑자의 환류를 줄여 중장기 강세 폭을 깎습니다.\n\n## 섹터 이견과 가중\n학계는 단기 +1원, 퍼블릭과 프라이빗은 소폭 하락입니다. 1주·1개월은 프라이빗·퍼블릭에 무게를 두되 보합 쪽으로 눌렀습니다. 3개월은 학계의 신중론을 섞었고, 12개월은 세 섹터의 합의보다 구조적 달러 수요를 더 반영했습니다.\n\n## 트레이딩 함의\n1주·1개월은 관망이 기본입니다. 3개월 관점에서는 1,340~1,348원 반등 시 소규모 분할 숏, 1차 목표 1,320원을 제안합니다. 사이즈는 평소의 절반 이하가 적절합니다. 1,360원 상향 안착이나 위안화 약세 전환이 겹치면 숏 논리는 무효로 보고 청산합니다. 1,315원 아래에서의 추격 매도는 피합니다.\n\n## 리스크·관전 포인트\n연준의 매파적 재평가와 미 장기금리 추가 상승이 가장 큰 상방 위험입니다. 수출대금의 실제 환전 규모와 해외투자 흐름, 반도체 사이클 둔화 여부를 확인해야 합니다. 섹터들이 같은 재료를 공유해 합의가 한꺼번에 틀릴 수 있습니다.",
+  "report_en": "## Outlook summary\nSpot 1,333.06. 1w -1.5 (conf. 0.37), 1m -3.5 (0.38), 3m -14 (0.44), 12m -39 (0.42): near flat, then gradual KRW gains.\n\n## Key drivers\nChip exports, BOK tightening and a firm CNY support KRW. High US yields and a strong dollar slow it. Unrepatriated earnings and outbound investment cap medium-term gains.\n\n## Sector divergence & weighting\nAcademic sees +1 near term; Public and Private see mild declines. We lean to the latter for 1w/1m, temper 3m with Academic caution, and trim 12m below all three for structural USD demand.\n\n## Trading implication\nStand aside short term. For 3m, scale into small shorts at 1,340-1,348, targeting 1,320. Exit on a sustained break above 1,360 with CNY weakening.\n\n## Risks\nHawkish Fed repricing, weaker chip cycle, low export-dollar conversion. Sector views share inputs, so consensus is not independent proof."
  },
  "/api/accuracy": {
   "forecast": {
    "horizons": {
     "1w": {
      "samples": 300,
-     "directional_hit_rate": 0.525,
-     "mae_krw": 14.4
+     "directional_hit_rate": 0.523,
+     "mae_krw": 14.41
     },
     "1m": {
      "samples": 300,
@@ -71,7 +71,7 @@
     "3m": {
      "samples": 300,
      "directional_hit_rate": 0.01,
-     "mae_krw": 130.83
+     "mae_krw": 130.24
     },
     "12m": {
      "samples": 0
@@ -204,36 +204,36 @@
  },
  "/api/briefing/latest": {
   "brief": {
-   "date": "2026-12-31",
-   "title": "원화 급강세 뒤 숨 고르기, 단기는 1,330원대 중반·중기 강세는 확신 낮아",
-   "headline": "단기에는 미국 금리 우위와 결제·해외투자 환전 수요가 원/달러를 소폭 되돌릴 수 있으나, 위안화 강세와 반도체발 달러 공급이 상단을 제한할 전망입니다.",
-   "forecast_summary": "현재 1,330.3원인 원/달러는 1주 뒤 약 1,335.6원(+5원), 1개월 뒤 약 1,334.6원(+4원)으로 완만한 되돌림이 예상되나 판단은 중립입니다. 3개월 정량 전망은 약 1,279.6원(-51원)의 원화 강세를 가리키지만 신뢰도가 14%에 불과해 방향성 참고치로만 보셔야 합니다. 1년 뒤는 약 1,325.6원(-5원)으로 현 수준에 가까워, 추세적 강세보다는 등락 후 제자리에 가까운 그림입니다.",
+   "date": "2027-01-01",
+   "title": "원화 급등 뒤 숨 고르기, 1,330원대에서 되돌림과 재강세를 저울질",
+   "headline": "단기에는 금리차와 결제·해외투자 환전 수요가 원/달러 하단을 받치겠지만, 위안화 강세와 반도체발 달러 공급이 상단을 눌러 뚜렷한 방향보다 레벨 대응이 유효한 장세입니다.",
+   "forecast_summary": "원/달러는 1주 약 1,336원(+5원), 1개월 약 1,335원(+4원)으로 급락분을 소폭 되돌리는 중립 흐름이 예상되며, 3개월에는 약 1,280원(-51원)까지 원화 강세를 열어두되 신뢰도가 14%에 불과해 확정적 목표로 보기는 어렵습니다. 1년 뒤에는 약 1,326원(-5원)으로 현 수준 부근에 머물 전망입니다(목표 레벨과 등락폭은 산출 기준 1,330.6원 대비이며, 현재 스팟은 1,333.06원입니다).",
    "horizon_breakdown": {
-    "1w": "원화 급강세 이후의 수급 되돌림에 결제·해외투자 환전 수요와 당국의 속도조절 경계가 더해지며 소폭 반등 압력이 우세합니다(신뢰도 46%).",
-    "1m": "미국 2년물 4.85%, 10년물 5.07%의 금리 우위와 연초 기관의 해외투자 환전이 달러를 받치지만, 위안화 강세와 수출 달러 공급이 상승 폭을 제한합니다(신뢰도 52%).",
-    "3m": "반도체 수출 달러, 위안화 강세, 한국은행 긴축 기대가 원화 강세 요인이지만, 미국과의 금리차와 엇갈리는 내부 견해를 감안하면 -51원이라는 폭은 확신하기 어렵습니다(신뢰도 14%).",
-    "12m": "경상흑자와 광의 달러 약세는 원화에 우호적이나, 해외증권투자 확대와 수출 대기업의 미국 재투자로 흑자의 국내 환류가 제한돼 강세 폭은 작게 봅니다(신뢰도 48%)."
+    "1w": "원화 급강세 이후의 수급 되돌림과 결제·서학개미의 달러 매수가 소폭 반등을 이끌겠지만, 위안화 강세가 폭을 제한할 전망입니다(신뢰도 46%).",
+    "1m": "미 국채 2년 4.85%, 10년 5.07%의 금리 우위와 연초 기관의 해외투자 환전이 하단을 지지하는 반면, 반도체 수출 달러가 상단을 막아 중립 흐름이 예상됩니다(신뢰도 52%).",
+    "3m": "반도체발 달러 공급, 위안화 강세, 한은 긴축 기대가 원화 강세를 재개시킬 수 있으나, 캐리·평균회귀를 근거로 한 반대 견해가 맞서 신뢰도가 매우 낮습니다(14%).",
+    "12m": "경상흑자와 투자소득이 늘어도 해외 재투자와 수출 대기업의 미국 투자로 국내에 환류되지 않는 몫이 커, 원화 강세 폭은 제한적일 전망입니다(신뢰도 48%)."
    },
-   "analysis": "단기 원/달러의 무게중심은 금리차에 있습니다. 미국 10년물이 5.07%로 한국(3.902%, 11월 월간치)을 1.17%p 웃돌아 달러 보유의 캐리 매력이 여전하며, 시차가 있는 지표라는 점은 감안해야 합니다. 여기에 결제와 서학개미의 달러 매수, 3분기 기록적 달러 매수 보도가 시사하는 당국의 속도조절 의지가 하단을 받치는 요인입니다. 반면 USD/CNY 6.68의 위안화 강세와 광의 달러지수 소폭 하락, 반도체 수출에서 나오는 달러 공급은 원화의 추세적 약세 전환을 가로막고 있습니다. 중기로 갈수록 관건은 흑자의 크기보다 그 돈이 실제 국내에서 환전되느냐인데, 해외증권투자가 2024년 670억 달러에서 2025년 1,403억 달러로 급증했고 반도체 대기업도 미국 재투자를 계획하고 있어 장부상 흑자가 그대로 원화 매수로 이어지기는 어렵습니다. 따라서 위안화와 수출 달러가 이끄는 강세 여지는 열어두되, 1년 시계에서는 환류 갭이 그 폭을 상당 부분 상쇄할 것으로 봅니다. 이번에는 위원회의 수석 종합이 완료되지 않아 수치는 정량 앵커를 따랐으며, 개별 분석에서도 단기 되돌림과 중기 강세 사이의 견해차가 남아 있어 방향보다 레벨에 맞춘 대응이 바람직합니다. 엔캐리와 일본·유럽 통화정책 경로는 충분히 검토되지 않은 변수입니다.",
-   "key_levels": "하단은 1,325원이 1차 지지선으로, 이를 밑돌면 1,300원 부근까지 열릴 수 있으나 추격 매도보다는 관망이 유리합니다. 상단은 1,342~1,348원이 1차 저항이며, 1,365원 위에 안착하면 원화 강세 논리를 접고 약세 전환을 경계해야 합니다.",
+   "analysis": "오늘의 출발점은 원화 급등의 속도를 시장이 얼마나 되돌리느냐이며, 이번 전망은 수석 종합이 이뤄지지 않아 정량 앵커를 기준으로 하고 개별 데스크 의견을 참고했다는 점을 먼저 밝힙니다. 단기 달러 지지력의 핵심은 금리차로, 미 10년물 5.07%는 11월 월간치인 한국 10년물 3.902%를 약 1.17%p 웃돌고 미 2년물 4.85%도 실효 연방기금금리 4.14%를 크게 상회합니다. 여기에 결제 수요와 해외증권투자 환전이 더해지고, 3분기 한국의 기록적인 달러 매수 보도까지 감안하면 1,300원대 초중반에서는 하단 경계감이 작지 않습니다. 반면 USD/CNY 6.68의 위안화 강세와 반도체 수출에서 나오는 달러 공급은 상단을 누르는 힘이어서, 되돌림이 곧 추세적 원화 약세로 이어진다고 보기는 어렵습니다. 중기로 가면 반도체 사이클과 한은의 추가 긴축 기대가 원화에 우호적이지만, 흑자의 규모보다 중요한 것은 그 돈이 실제로 환전되어 들어오는지입니다. 해외증권투자가 2025년 1,403억 달러로 전년의 두 배 이상 늘었고 수출 대기업의 미국 현지 재투자도 이어질 예정이어서, 장부상 흑자를 곧바로 원화 강세로 환산해서는 안 됩니다. 통화량과 엔캐리, BOJ 경로는 이번에 충분히 점검하지 못해 방향 판단의 근거에서 비중을 두지 않았습니다.",
+   "key_levels": "하단은 1,325원을 1차 지지선, 1,300원 부근을 다음 지지선으로 보며, 1,325원을 밑돌면 추격 매도보다 관망이 낫습니다. 상단은 1,342~1,348원이 반등 저항 구간이고, 1,365원 위에 안착하면 원화 강세 논리를 접고 추가 약세를 열어둬야 합니다.",
    "scenario": {
-    "base": "미국 금리 우위와 실수요 매수로 1,330원대에서 완만하게 반등한 뒤, 위안화 강세와 수출 달러 공급에 막혀 상단이 제한되는 경로를 가장 유력하게 봅니다.",
-    "bull_usd": "미국 금리의 추가 상승이나 달러 반등에 위안화 반락, 수출기업의 환전 지연, 해외투자 환전 확대가 겹치면 1,365원 상향 돌파를 시도할 수 있습니다.",
-    "bear_usd": "미국 금리가 내려가고 위안화 강세가 이어지는 가운데 수출기업 네고가 몰리고 한국은행의 추가 인상 기대가 커지면 1,300원을 하향 시험할 수 있습니다."
+    "base": "1,325~1,348원 범위에서 되돌림과 매도 대응이 반복된 뒤, 반도체 달러 공급과 위안화 강세가 유지되면 완만하게 하단을 낮춰가는 경로가 가장 유력합니다.",
+    "bull_usd": "미 국채금리 추가 상승이나 달러 반등에 해외투자 환전 확대, 수출기업의 환전 지연이 겹치면 1,365원 돌파를 시도할 수 있습니다.",
+    "bear_usd": "위안화 추가 강세와 반도체 네고 물량 확대, 한은 긴축 기대 강화가 맞물리면 1,300원을 하향 돌파해 3개월 목표인 1,280원 부근까지 내려갈 수 있습니다."
    },
    "news_digest": [
-    "원/달러가 7.1원 내린 1,325.9원에 마감한 뒤 야간거래에서 1,327.4원을 기록했고 현재 1,330원대에 있어, 급강세 이후 하단을 확인하며 속도를 조절하는 국면으로 읽힙니다.",
-    "한국이 원화 급등 속에 3분기 기록적 규모의 달러를 사들였다는 블룸버그 보도는 당국이 가파른 강세를 완충할 수 있다는 신호여서, 하락 속도에 대한 기대는 낮출 필요가 있습니다.",
-    "5대 금융회장 전망 기사에서 거론된 1~2차례 추가 금리 인상과 1,300원대 환율 관측은, 긴축 기대가 원화를 지지하더라도 1,300원 아래를 기본값으로 삼기는 이르다는 시각을 보여줍니다.",
-    "S&P 500이 올라도 원화 환산으로는 손실이 날 수 있다는 분석은 환차손에 대한 해외투자자의 관심을 보여주며, 환헤지가 늘면 원화 강세 요인이 되고 저가 달러 매수가 늘면 하단 지지 요인이 됩니다.",
-    "달러지수가 107.00을 넘었다는 전망 기사는 게재 시점이 확인되지 않고 광의 달러지수의 최근 소폭 하락(125.37, -0.33)과도 결이 달라, 달러 강세 전환의 근거로 삼기에는 신중해야 합니다."
+    "원/달러가 7.1원 내린 1,325.9원에 마감하고 야간거래를 1,327.40원에 마친 뒤 현재 1,333원대로 올라, 급락 이후의 되돌림 가능성을 보여주고 있습니다.",
+    "블룸버그는 원화 급등 국면이던 3분기에 한국이 기록적인 규모의 달러를 사들였다고 보도했는데, 이는 급격한 원화 강세에 대한 속도조절 경계감을 키우는 재료입니다.",
+    "5대 금융지주 회장 전망에서는 기준금리 1~2차례 추가 인상과 1,300원대 환율이 거론돼, 긴축 기대가 원화를 받치더라도 1,300원 아래를 기본값으로 보기는 이르다는 시각이 읽힙니다.",
+    "KB국민은행과 우리은행의 2027년 환율 전망이 180원이나 벌어진 것으로 보도된 만큼, 중기 방향에 대한 불확실성이 커 헤지 비율을 한쪽으로 몰지 않는 편이 바람직합니다.",
+    "S&P 500이 올라도 원화 환산으로는 손실이 날 수 있다는 분석은, 환헤지를 하지 않은 해외주식 투자자에게 원화 강세가 실질적인 수익률 위험임을 일깨웁니다."
    ],
-   "trading_view": "1,325~1,335원에서의 추격 매도는 피하고, 1,342~1,348원 반등 시 소규모 달러 숏을 분할 구축하는 전략을 권합니다. 1차 목표는 1,328원, 확장 목표는 1,300원 부근이며 1,365원 상향 안착 시에는 손절하고, 3개월 수치 1,279.6원은 신뢰도가 낮아 목표가로 쓰지 않는 편이 좋습니다. 달러 숏은 금리차만큼의 캐리 부담이 있으므로 선물환 포인트를 확인한 뒤 만기를 정하시기 바랍니다.",
+   "trading_view": "현 수준에서 달러를 추격 매도하기보다는 1,342~1,348원 반등 시 소규모 숏을 분할로 구축하고, 1차 목표 1,328원, 장기 목표 1,300원 부근을 보는 전략을 권합니다. 1,365원 상향 안착 시에는 숏 논리를 철회해야 하며, 달러 숏은 금리차 캐리를 부담하므로 선물환 포인트를 확인한 뒤 기간과 규모를 보수적으로 정하시기 바랍니다.",
    "risks": [
-    "미국 금리의 추가 상승이나 달러의 전반적 반등은 중기 원화 강세 전망을 뒤집을 수 있습니다.",
-    "위안화가 반락하거나 수출기업의 환전이 지연되고 흑자의 해외 유보가 늘면 원화 강세 시나리오가 약해집니다.",
-    "연말·연초의 얇은 유동성에서는 결제 수요나 당국 관련 소식만으로도 변동 폭이 커질 수 있습니다.",
-    "수석 종합 미완료와 3개월 전망의 낮은 신뢰도(14%), 시차가 있는 한국 금리 지표, 일본·유럽 통화정책 검토 부족을 감안해 포지션 크기를 평소보다 줄일 필요가 있습니다."
+    "미 국채금리 추가 상승이나 달러지수 반등은 3개월 원화 강세 전망을 약세로 뒤집을 수 있습니다.",
+    "위안화가 반락하거나 수출기업의 환전이 지연되고 해외 재투자가 늘면 원화 강세 시나리오가 약해집니다.",
+    "당국의 속도조절과 연초의 얇은 유동성, NPS·기관의 해외투자 환전이 단기 변동성을 키울 수 있습니다.",
+    "3개월 전망은 신뢰도가 14%로 매우 낮고 한국 금리 지표에 시차가 있으며 BOK·BOJ·ECB 경로 점검도 충분하지 않아, 목표치보다 레벨 확인을 우선해야 합니다."
    ],
    "sources": [
     {
@@ -250,6 +250,11 @@
      "source": "원/달러 환율",
      "title": "S&P 500이 올랐는데 원화로는 왜 손실일까? - 네이버 프리미엄콘텐츠",
      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMjBBV05yREJxNXB4OTEyVXdnWDR2MTQwWktRVy15T0IyLXIyUW1ObEdybzl2cHN4c09YMGtPZGQtSi11czYteXZYQ1VvWFd0bVRVR0FOYXNWMzgxN1BYODJnWExraktaN0hCbGIzVDBfWGJRNUQybU1tWDYyNHp5QkE5ZjM5ZUhJRUVoOVRzR04?oc=5"
+    },
+    {
+     "source": "원/달러 환율",
+     "title": "[2027 환율 전망①] KB국민·우리은행 180원 갈렸다 - 자본시장뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BOWFTbjA3UDZBZExWQXRubThCTlJtWWhGY3NucWNlWTBkSGpidVZsdXd1UU1NVmxGU0MzazNuY0FMcVBZNDBXZHNfcXRXY3ZJdlU2Vk9QVkc0WUxxNHBGckY0NFZUNTN5?oc=5"
     },
     {
      "source": "원/달러 환율",
@@ -280,11 +285,6 @@
      "source": "Bloomberg — KRW / Asia FX",
      "title": "South Korea Buys Record Dollars in Third Quarter as Won Surges - Bloomberg.com",
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS2hIdGppd1pDeEFwaXpBaFl0UDFONU5PdFlFN0VvbW4wNTRLWFFxUnFjZ3BmcG9IUG5NLUtRV2VLZTRXQmVMaVRYcWwzTVpMVTlsRmdRYmZYTWN2V3lCc3pKQVk3UFd4eWI3ODNPdTR5SU5PM0FPYmpvU25pWDduZjBwMm4xWUlPcEJ3TmdfeHFsY1FqYUJSUnliSFlyTW9nU1Z3c3BybG8wcWdRV0ltQzVJZw?oc=5"
-    },
-    {
-     "source": "Yonhap News (한국 영문)",
-     "title": "N. Korea faces rising inflation, weakening currency amid tighter state control: BOK report - Yonhap News Agency",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hM2RIWE5Tc0ZOSnR2bWFWYVRvdHBfeVh0WjlIZ2RvSjBOSlh3RW1FZkIzcDFIVEYteDdzT2V5WXJPNFVwV2lLUXJCb205R25XMlE4SFl1WlQzZw?oc=5"
     }
    ],
    "fc_lines": [
