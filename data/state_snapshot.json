@@ -1,6 +1,6 @@
 {
- "as_of_utc": "2027-01-02T04:58:52.670268+00:00",
- "as_of_kst": "2027-01-02T13:58:52.670268+09:00",
+ "as_of_utc": "2027-01-02T12:00:27.198445+00:00",
+ "as_of_kst": "2027-01-02T21:00:27.198445+09:00",
  "warming": false,
  "mode": "READ_ONLY",
  "live_armed": false,
@@ -30,8 +30,8 @@
    "regime": "hawkish",
    "expected_move": "50.0",
    "unit": "BPS",
-   "data_quality": 0.79,
-   "age_seconds": 13642,
+   "data_quality": 0.93,
+   "age_seconds": 4422,
    "stale": false
   },
   {
@@ -39,12 +39,12 @@
    "target": "US_POLICY_RATE_PATH",
    "horizon": "12M",
    "direction": "UP",
-   "confidence": 0.962,
+   "confidence": 0.957,
    "regime": "hawkish",
    "expected_move": "50.0",
    "unit": "BPS",
-   "data_quality": 0.79,
-   "age_seconds": 13642,
+   "data_quality": 0.93,
+   "age_seconds": 4422,
    "stale": false
   },
   {
@@ -56,8 +56,8 @@
    "regime": "neutral",
    "expected_move": "0.0",
    "unit": "BPS",
-   "data_quality": 0.79,
-   "age_seconds": 13642,
+   "data_quality": 0.93,
+   "age_seconds": 4422,
    "stale": false
   },
   {
@@ -69,8 +69,8 @@
    "regime": "neutral",
    "expected_move": "0.0",
    "unit": "BPS",
-   "data_quality": 0.79,
-   "age_seconds": 13642,
+   "data_quality": 0.93,
+   "age_seconds": 4422,
    "stale": false
   },
   {
@@ -78,12 +78,12 @@
    "target": "USD_KRW",
    "horizon": "1W",
    "direction": "NEUTRAL",
-   "confidence": 0.489,
+   "confidence": 0.512,
    "regime": "neutral",
    "expected_move": "5.0",
    "unit": "KRW",
-   "data_quality": 0.79,
-   "age_seconds": 7468,
+   "data_quality": 0.92,
+   "age_seconds": 2900,
    "stale": false
   },
   {
@@ -91,12 +91,12 @@
    "target": "USD_KRW",
    "horizon": "1M",
    "direction": "NEUTRAL",
-   "confidence": 0.387,
+   "confidence": 0.589,
    "regime": "neutral",
-   "expected_move": "4.0",
+   "expected_move": "5.0",
    "unit": "KRW",
-   "data_quality": 0.79,
-   "age_seconds": 7468,
+   "data_quality": 0.92,
+   "age_seconds": 2900,
    "stale": false
   },
   {
@@ -104,12 +104,12 @@
    "target": "USD_KRW",
    "horizon": "3M",
    "direction": "DOWN",
-   "confidence": 0.17,
+   "confidence": 0.228,
    "regime": "krw_strong",
-   "expected_move": "-54.0",
+   "expected_move": "-50.0",
    "unit": "KRW",
-   "data_quality": 0.79,
-   "age_seconds": 7468,
+   "data_quality": 0.92,
+   "age_seconds": 2900,
    "stale": false
   },
   {
@@ -117,12 +117,12 @@
    "target": "USD_KRW",
    "horizon": "12M",
    "direction": "NEUTRAL",
-   "confidence": 0.495,
+   "confidence": 0.429,
    "regime": "neutral",
    "expected_move": "-5.0",
    "unit": "KRW",
-   "data_quality": 0.79,
-   "age_seconds": 7468,
+   "data_quality": 0.92,
+   "age_seconds": 2900,
    "stale": false
   },
   {
@@ -130,12 +130,12 @@
    "target": "KOSPI200",
    "horizon": "D5",
    "direction": "NEUTRAL",
-   "confidence": 0.49,
+   "confidence": 0.46,
    "regime": "SIDEWAYS_HIGH_VOL",
    "expected_move": null,
    "unit": null,
-   "data_quality": 0.92,
-   "age_seconds": 8181,
+   "data_quality": 0.97,
+   "age_seconds": 3525,
    "stale": false
   },
   {
@@ -148,7 +148,7 @@
    "expected_move": "-35.7",
    "unit": "SCORE",
    "data_quality": 0.54,
-   "age_seconds": 10743,
+   "age_seconds": 5063,
    "stale": false
   }
  ],
@@ -157,19 +157,19 @@
   "primary_ko": "경기침체 위험",
   "secondary": "HAWKISH_SLOWDOWN",
   "secondary_ko": "긴축 속 경기 둔화",
-  "confidence": 0.696,
+  "confidence": 0.699,
   "coverage": 1.0,
-  "transition_risk": 0.51,
+  "transition_risk": 0.5,
   "probabilities": {
-   "RECESSION_RISK": 0.2923,
-   "HAWKISH_SLOWDOWN": 0.1949,
-   "KOREA_DECOUPLING": 0.1949,
-   "DEFENSIVE_ROTATION": 0.1559,
-   "REGIME_UNCERTAIN": 0.1232,
-   "KRW_STRENGTH": 0.0389
+   "RECESSION_RISK": 0.2948,
+   "HAWKISH_SLOWDOWN": 0.1965,
+   "KOREA_DECOUPLING": 0.1965,
+   "DEFENSIVE_ROTATION": 0.1572,
+   "REGIME_UNCERTAIN": 0.1111,
+   "KRW_STRENGTH": 0.0438
   },
   "supporting": [
-   "9ee6f0f0b6c05065a912b8377938b0f7"
+   "10d50be458a45ff08de9ef3fe9bc6ddc"
   ],
   "contradictory": [],
   "invalidations": [
@@ -193,17 +193,17 @@
  },
  "cio": {
   "strategy_brief": "오늘의 전략 — 시장은 '경기침체 위험' 국면(확신 70%)으로, 방어적 기조가 적절합니다. 현금은 약 36% 확보한 채, 늘릴 곳은 [US_LONG_TREASURY, US_INTERMEDIATE_TREASURY, CASH], 줄일 곳은 [KOREA_LARGE_CAP, US_LARGE_CAP]입니다. 위험회피 국면이라 방어자산(금·달러·국채·현금)으로 무게를 옮기고 위험자산은 줄이세요. (매일 갱신되는 참고 전략이며 투자 권유가 아닙니다.)",
-  "risk_on_score": -0.2974,
-  "target_cash_ratio": 0.3595,
+  "risk_on_score": -0.3002,
+  "target_cash_ratio": 0.36,
   "asset_class_allocation": {
-   "EQUITY": 0.2856,
-   "BOND": 0.3549,
-   "CASH": 0.3595
+   "EQUITY": 0.2848,
+   "BOND": 0.3552,
+   "CASH": 0.36
   },
   "country_allocation": {
-   "KOREA": 0.2882,
-   "US": 0.3523,
-   "CASH": 0.3595
+   "KOREA": 0.288,
+   "US": 0.352,
+   "CASH": 0.36
   },
   "style_tilts": {
    "GROWTH": 0.0,
@@ -212,52 +212,52 @@
   "sector_tilts": {
    "DEFENSIVES": 0.04
   },
-  "portfolio_confidence": 0.6955,
+  "portfolio_confidence": 0.6992,
   "watcher_weights": [
    {
     "watcher": "FED_WATCHER",
-    "weight": 0.1796,
+    "weight": 0.2146,
     "components": {
      "accuracy": 0.5148,
      "regime_suitability": 0.8,
      "horizon_suitability": 1.0,
-     "freshness": 0.7895,
+     "freshness": 0.9318,
      "independence": 0.9,
      "calibration": 0.7
     }
    },
    {
     "watcher": "KOSPI_WATCHER",
-    "weight": 0.2751,
+    "weight": 0.2915,
     "components": {
      "accuracy": 0.5388,
      "regime_suitability": 1.0,
      "horizon_suitability": 1.0,
-     "freshness": 0.9243,
+     "freshness": 0.9674,
      "independence": 0.9,
      "calibration": 0.7
     }
    },
    {
     "watcher": "KRW_WATCHER",
-    "weight": 0.2837,
+    "weight": 0.2135,
     "components": {
-     "accuracy": 0.81,
+     "accuracy": 0.519,
      "regime_suitability": 0.8,
      "horizon_suitability": 1.0,
-     "freshness": 0.7926,
+     "freshness": 0.9194,
      "independence": 0.9,
      "calibration": 0.7
     }
    },
    {
     "watcher": "US_WATCHER",
-    "weight": 0.2616,
+    "weight": 0.2804,
     "components": {
      "accuracy": 0.526,
      "regime_suitability": 1.0,
      "horizon_suitability": 1.0,
-     "freshness": 0.9005,
+     "freshness": 0.9531,
      "independence": 0.9,
      "calibration": 0.7
     }
@@ -389,8 +389,8 @@
  },
  "portfolio": {
   "headline": "위험회피 우위 — 원화 현금·금·현금 등 방어자산 비중 확대",
-  "risk_on_score": -0.297,
-  "confidence": 0.6955,
+  "risk_on_score": -0.3,
+  "confidence": 0.6992,
   "coverage": 1.0,
   "notes": [
    "‘달러(USD)’는 달러 보유(환차익·안전판), ‘원화 현금’은 환노출 없는 원화 보유 — 역할이 다릅니다.",
@@ -401,10 +401,10 @@
    {
     "asset": "CASH",
     "label_ko": "원화 현금",
-    "weight": 0.1996,
+    "weight": 0.2008,
     "neutral_weight": 0.1,
     "stance": "OVERWEIGHT",
-    "score": 0.363,
+    "score": 0.367,
     "rationale": "[RECESSION_RISK·OVERWEIGHT] 원화 현금 — 환노출 없는 방어 버퍼(전환 위험·불확실성 대비 드라이파우더)",
     "drivers": [
      "원화 방향",
@@ -412,25 +412,12 @@
     ]
    },
    {
-    "asset": "USD",
-    "label_ko": "달러(USD)",
-    "weight": 0.1896,
-    "neutral_weight": 0.1,
-    "stance": "OVERWEIGHT",
-    "score": 0.318,
-    "rationale": "[RECESSION_RISK·OVERWEIGHT] 달러(USD) 보유 — 위험회피·달러 강세 국면의 안전판이자 미국 자산 환헤지",
-    "drivers": [
-     "달러 강세",
-     "안전자산 수요"
-    ]
-   },
-   {
     "asset": "US_TREASURY",
     "label_ko": "미국채",
-    "weight": 0.1894,
+    "weight": 0.1899,
     "neutral_weight": 0.12,
     "stance": "OVERWEIGHT",
-    "score": 0.158,
+    "score": 0.159,
     "rationale": "[RECESSION_RISK·OVERWEIGHT] 완화적 통화정책·경기둔화 시 금리 하락(채권가격 상승) 수혜",
     "drivers": [
      "금리 방향",
@@ -438,12 +425,25 @@
     ]
    },
    {
+    "asset": "USD",
+    "label_ko": "달러(USD)",
+    "weight": 0.1887,
+    "neutral_weight": 0.1,
+    "stance": "OVERWEIGHT",
+    "score": 0.312,
+    "rationale": "[RECESSION_RISK·OVERWEIGHT] 달러(USD) 보유 — 위험회피·달러 강세 국면의 안전판이자 미국 자산 환헤지",
+    "drivers": [
+     "달러 강세",
+     "안전자산 수요"
+    ]
+   },
+   {
     "asset": "US_EQUITY",
     "label_ko": "미국 주식",
-    "weight": 0.1447,
+    "weight": 0.1441,
     "neutral_weight": 0.35,
     "stance": "UNDERWEIGHT",
-    "score": -1.013,
+    "score": -1.015,
     "rationale": "[RECESSION_RISK·UNDERWEIGHT] 위험회피 국면에서 비중 축소",
     "drivers": [
      "위험선호",
@@ -453,10 +453,10 @@
    {
     "asset": "GOLD",
     "label_ko": "금",
-    "weight": 0.1245,
+    "weight": 0.1247,
     "neutral_weight": 0.1,
     "stance": "OVERWEIGHT",
-    "score": -0.05,
+    "score": -0.048,
     "rationale": "[RECESSION_RISK·OVERWEIGHT] 달러 강세·실질금리 상방에 매력 제한",
     "drivers": [
      "실질금리/달러",
@@ -466,10 +466,10 @@
    {
     "asset": "KOREA_EQUITY",
     "label_ko": "한국 주식",
-    "weight": 0.1211,
+    "weight": 0.1208,
     "neutral_weight": 0.15,
     "stance": "UNDERWEIGHT",
-    "score": -0.428,
+    "score": -0.43,
     "rationale": "[RECESSION_RISK·UNDERWEIGHT] 달러 강세·위험회피에 수급 부담",
     "drivers": [
      "위험선호",
@@ -479,10 +479,10 @@
    {
     "asset": "BITCOIN",
     "label_ko": "비트코인",
-    "weight": 0.0311,
+    "weight": 0.031,
     "neutral_weight": 0.08,
     "stance": "UNDERWEIGHT",
-    "score": -1.066,
+    "score": -1.068,
     "rationale": "[RECESSION_RISK·UNDERWEIGHT] 달러 강세·긴축·유동성 스트레스에 비중 축소",
     "drivers": [
      "위험선호/유동성",
@@ -494,15 +494,15 @@
  "report": {
   "title": "MARKET WATCHER — 자산시장 종합 애널리스트 리포트",
   "headline": "위험회피 우위 — 원화 현금·금·현금 등 방어자산 비중 확대",
-  "summary": "한마디로 지금은 '방향이 뚜렷하지 않은 혼조 분위기'입니다. 네 개 시장 신호(미국 금리·환율·한국 증시·미국 증시)를 합쳐 보면 '경기침체 위험' 국면이고, 신호들의 확신도는 70% 수준입니다. 그래서 권하는 비중 1위 자산은 원화 현금(20%)입니다. 한쪽에 크게 베팅하기보다 골고루 나눠 담고 현금을 넉넉히 두는 편이 안전합니다.",
+  "summary": "한마디로 지금은 '몸을 사려야 하는 분위기'입니다. 네 개 시장 신호(미국 금리·환율·한국 증시·미국 증시)를 합쳐 보면 '경기침체 위험' 국면이고, 신호들의 확신도는 70% 수준입니다. 그래서 권하는 비중 1위 자산은 원화 현금(20%)입니다. 방어 자산(금·달러·현금·국채) 비중을 늘리고 위험자산은 줄이는 편이 안전합니다.",
   "sections": [
    {
     "heading": "자산별 배분 및 근거",
     "body": "7개 자산에 어느 정도 비중을 두면 좋을지와 그 이유입니다(비중·중립 대비 방향·근거).",
     "bullets": [
      "원화 현금 20% (비중 확대) — [RECESSION_RISK·OVERWEIGHT] 원화 현금 — 환노출 없는 방어 버퍼(전환 위험·불확실성 대비 드라이파우더)",
-     "달러(USD) 19% (비중 확대) — [RECESSION_RISK·OVERWEIGHT] 달러(USD) 보유 — 위험회피·달러 강세 국면의 안전판이자 미국 자산 환헤지",
      "미국채 19% (비중 확대) — [RECESSION_RISK·OVERWEIGHT] 완화적 통화정책·경기둔화 시 금리 하락(채권가격 상승) 수혜",
+     "달러(USD) 19% (비중 확대) — [RECESSION_RISK·OVERWEIGHT] 달러(USD) 보유 — 위험회피·달러 강세 국면의 안전판이자 미국 자산 환헤지",
      "미국 주식 14% (비중 축소) — [RECESSION_RISK·UNDERWEIGHT] 위험회피 국면에서 비중 축소",
      "금 12% (비중 확대) — [RECESSION_RISK·OVERWEIGHT] 달러 강세·실질금리 상방에 매력 제한",
      "한국 주식 12% (비중 축소) — [RECESSION_RISK·UNDERWEIGHT] 달러 강세·위험회피에 수급 부담",
@@ -511,7 +511,7 @@
    },
    {
     "heading": "시장 상황 진단",
-    "body": "지금 시장은 '경기침체 위험' 국면입니다. 쉽게 말해, 경기침체 위험이 커 안전자산(국채·금·현금) 중심이 안전합니다. 국면이 바뀔 위험은 51%로 비교적 낮아, 현재 판단을 유지할 만합니다.",
+    "body": "지금 시장은 '경기침체 위험' 국면입니다. 쉽게 말해, 경기침체 위험이 커 안전자산(국채·금·현금) 중심이 안전합니다. 국면이 바뀔 위험은 50%로 비교적 낮아, 현재 판단을 유지할 만합니다.",
     "bullets": []
    },
    {
@@ -535,8 +535,8 @@
      "[Fed] 2026 was eventful year for Federal Reserve; 2027 could be much of the same - Baltimore Sun",
      "[환율] 미국 고금리와 환전 수요가 단기 반등을 받치겠지만, 수출 달러 공급과 위안 강세가 상단을 제한해 추격 매매보다 반등 시 대응이 유리해 보입니다.",
      "[환율] 원/달러 1,330원 안팎 숨 고르기, 중기 원화 강세는 확신 낮은 전망",
-     "[국장] 투자자 관점 — 레버리지·인버스 모두 무리하지 말고, 방향이 확인된 뒤 비중을 조절하세요. (다음 개장일 종합 판단: 코스피 중립, 확신도 49%)",
-     "[국장] 2027-01-02 한국 증시 데일리 브리핑입니다. 오늘은 증시 휴장일이라 거래는 없었습니다. 오늘 수집한 증시 뉴스 16건을 종합하면, 다음 개장일 기준으로는 뚜렷한 방향이 없는 변동성이 큰 채 방향이 엇갈리는 흐름이 예상됩니다. 종합 판단을 한 줄로 옮기면 '코스피 중립·중간확신 — 고변동성 횡보 국면'입니다.  오늘",
+     "[국장] 투자자 관점 — 레버리지·인버스 모두 무리하지 말고, 방향이 확인된 뒤 비중을 조절하세요. (다음 개장일 종합 판단: 코스피 중립, 확신도 46%)",
+     "[국장] 2027-01-02 한국 증시 데일리 브리핑입니다. 오늘은 증시 휴장일이라 거래는 없었습니다. 오늘 수집한 증시 뉴스 17건을 종합하면, 다음 개장일 기준으로는 뚜렷한 방향이 없는 변동성이 큰 채 방향이 엇갈리는 흐름이 예상됩니다. 종합 판단을 한 줄로 옮기면 '코스피 중립·중간확신 — 고변동성 횡보 국면'입니다.  오늘",
      "[미장] [월요일 1/4 장 예측] 하락 우위 — 구조적 약세 국면 · 종합점수 -36 · 신뢰도 47%"
     ]
    },
@@ -546,7 +546,7 @@
     "bullets": []
    }
   ],
-  "markdown": "# MARKET WATCHER — 자산시장 종합 애널리스트 리포트\n\n**위험회피 우위 — 원화 현금·금·현금 등 방어자산 비중 확대**\n\n한마디로 지금은 '방향이 뚜렷하지 않은 혼조 분위기'입니다. 네 개 시장 신호(미국 금리·환율·한국 증시·미국 증시)를 합쳐 보면 '경기침체 위험' 국면이고, 신호들의 확신도는 70% 수준입니다. 그래서 권하는 비중 1위 자산은 원화 현금(20%)입니다. 한쪽에 크게 베팅하기보다 골고루 나눠 담고 현금을 넉넉히 두는 편이 안전합니다.\n\n## 자산별 배분 및 근거\n7개 자산에 어느 정도 비중을 두면 좋을지와 그 이유입니다(비중·중립 대비 방향·근거).\n- 원화 현금 20% (비중 확대) — [RECESSION_RISK·OVERWEIGHT] 원화 현금 — 환노출 없는 방어 버퍼(전환 위험·불확실성 대비 드라이파우더)\n- 달러(USD) 19% (비중 확대) — [RECESSION_RISK·OVERWEIGHT] 달러(USD) 보유 — 위험회피·달러 강세 국면의 안전판이자 미국 자산 환헤지\n- 미국채 19% (비중 확대) — [RECESSION_RISK·OVERWEIGHT] 완화적 통화정책·경기둔화 시 금리 하락(채권가격 상승) 수혜\n- 미국 주식 14% (비중 축소) — [RECESSION_RISK·UNDERWEIGHT] 위험회피 국면에서 비중 축소\n- 금 12% (비중 확대) — [RECESSION_RISK·OVERWEIGHT] 달러 강세·실질금리 상방에 매력 제한\n- 한국 주식 12% (비중 축소) — [RECESSION_RISK·UNDERWEIGHT] 달러 강세·위험회피에 수급 부담\n- 비트코인 3% (비중 축소) — [RECESSION_RISK·UNDERWEIGHT] 달러 강세·긴축·유동성 스트레스에 비중 축소\n\n## 시장 상황 진단\n지금 시장은 '경기침체 위험' 국면입니다. 쉽게 말해, 경기침체 위험이 커 안전자산(국채·금·현금) 중심이 안전합니다. 국면이 바뀔 위험은 51%로 비교적 낮아, 현재 판단을 유지할 만합니다.\n\n## 자산 배분 판단\n위험을 감수할지 말지를 점수로 보면 -0.30입니다(+는 공격적, −는 방어적). 이에 맞춰 현금은 약 36% 정도 들고 가기를 권합니다. 확신이 낮을수록 현금을 늘려 변동성에 대비하는 뜻입니다.\n\n## 무엇을 지켜봐야 하나\n- 현재 특별히 어긋나는 신호는 없습니다. 정기 점검만 유지하면 됩니다.\n- 환율이 크게 움직이거나 미국 금리 방향이 바뀌면 위 판단을 다시 봐야 합니다.\n\n## 뉴스 흐름\n- [Fed] 10년물 5.2%대로 닫은 2026년, 추가 인상 예고 속에 맞는 2027년\n- [Fed] 2026 was eventful year for Federal Reserve; 2027 could be much of the same - Baltimore Sun\n- [환율] 미국 고금리와 환전 수요가 단기 반등을 받치겠지만, 수출 달러 공급과 위안 강세가 상단을 제한해 추격 매매보다 반등 시 대응이 유리해 보입니다.\n- [환율] 원/달러 1,330원 안팎 숨 고르기, 중기 원화 강세는 확신 낮은 전망\n- [국장] 투자자 관점 — 레버리지·인버스 모두 무리하지 말고, 방향이 확인된 뒤 비중을 조절하세요. (다음 개장일 종합 판단: 코스피 중립, 확신도 49%)\n- [국장] 2027-01-02 한국 증시 데일리 브리핑입니다. 오늘은 증시 휴장일이라 거래는 없었습니다. 오늘 수집한 증시 뉴스 16건을 종합하면, 다음 개장일 기준으로는 뚜렷한 방향이 없는 변동성이 큰 채 방향이 엇갈리는 흐름이 예상됩니다. 종합 판단을 한 줄로 옮기면 '코스피 중립·중간확신 — 고변동성 횡보 국면'입니다.  오늘\n- [미장] [월요일 1/4 장 예측] 하락 우위 — 구조적 약세 국면 · 종합점수 -36 · 신뢰도 47%\n\n## 면책\n이 글은 공개 데이터와 자동 모델로 만든 참고 자료이며 투자 권유가 아닙니다. 비트코인·금 비중은 거시 흐름에서 추론한 값입니다. © 2026 YellowScale."
+  "markdown": "# MARKET WATCHER — 자산시장 종합 애널리스트 리포트\n\n**위험회피 우위 — 원화 현금·금·현금 등 방어자산 비중 확대**\n\n한마디로 지금은 '몸을 사려야 하는 분위기'입니다. 네 개 시장 신호(미국 금리·환율·한국 증시·미국 증시)를 합쳐 보면 '경기침체 위험' 국면이고, 신호들의 확신도는 70% 수준입니다. 그래서 권하는 비중 1위 자산은 원화 현금(20%)입니다. 방어 자산(금·달러·현금·국채) 비중을 늘리고 위험자산은 줄이는 편이 안전합니다.\n\n## 자산별 배분 및 근거\n7개 자산에 어느 정도 비중을 두면 좋을지와 그 이유입니다(비중·중립 대비 방향·근거).\n- 원화 현금 20% (비중 확대) — [RECESSION_RISK·OVERWEIGHT] 원화 현금 — 환노출 없는 방어 버퍼(전환 위험·불확실성 대비 드라이파우더)\n- 미국채 19% (비중 확대) — [RECESSION_RISK·OVERWEIGHT] 완화적 통화정책·경기둔화 시 금리 하락(채권가격 상승) 수혜\n- 달러(USD) 19% (비중 확대) — [RECESSION_RISK·OVERWEIGHT] 달러(USD) 보유 — 위험회피·달러 강세 국면의 안전판이자 미국 자산 환헤지\n- 미국 주식 14% (비중 축소) — [RECESSION_RISK·UNDERWEIGHT] 위험회피 국면에서 비중 축소\n- 금 12% (비중 확대) — [RECESSION_RISK·OVERWEIGHT] 달러 강세·실질금리 상방에 매력 제한\n- 한국 주식 12% (비중 축소) — [RECESSION_RISK·UNDERWEIGHT] 달러 강세·위험회피에 수급 부담\n- 비트코인 3% (비중 축소) — [RECESSION_RISK·UNDERWEIGHT] 달러 강세·긴축·유동성 스트레스에 비중 축소\n\n## 시장 상황 진단\n지금 시장은 '경기침체 위험' 국면입니다. 쉽게 말해, 경기침체 위험이 커 안전자산(국채·금·현금) 중심이 안전합니다. 국면이 바뀔 위험은 50%로 비교적 낮아, 현재 판단을 유지할 만합니다.\n\n## 자산 배분 판단\n위험을 감수할지 말지를 점수로 보면 -0.30입니다(+는 공격적, −는 방어적). 이에 맞춰 현금은 약 36% 정도 들고 가기를 권합니다. 확신이 낮을수록 현금을 늘려 변동성에 대비하는 뜻입니다.\n\n## 무엇을 지켜봐야 하나\n- 현재 특별히 어긋나는 신호는 없습니다. 정기 점검만 유지하면 됩니다.\n- 환율이 크게 움직이거나 미국 금리 방향이 바뀌면 위 판단을 다시 봐야 합니다.\n\n## 뉴스 흐름\n- [Fed] 10년물 5.2%대로 닫은 2026년, 추가 인상 예고 속에 맞는 2027년\n- [Fed] 2026 was eventful year for Federal Reserve; 2027 could be much of the same - Baltimore Sun\n- [환율] 미국 고금리와 환전 수요가 단기 반등을 받치겠지만, 수출 달러 공급과 위안 강세가 상단을 제한해 추격 매매보다 반등 시 대응이 유리해 보입니다.\n- [환율] 원/달러 1,330원 안팎 숨 고르기, 중기 원화 강세는 확신 낮은 전망\n- [국장] 투자자 관점 — 레버리지·인버스 모두 무리하지 말고, 방향이 확인된 뒤 비중을 조절하세요. (다음 개장일 종합 판단: 코스피 중립, 확신도 46%)\n- [국장] 2027-01-02 한국 증시 데일리 브리핑입니다. 오늘은 증시 휴장일이라 거래는 없었습니다. 오늘 수집한 증시 뉴스 17건을 종합하면, 다음 개장일 기준으로는 뚜렷한 방향이 없는 변동성이 큰 채 방향이 엇갈리는 흐름이 예상됩니다. 종합 판단을 한 줄로 옮기면 '코스피 중립·중간확신 — 고변동성 횡보 국면'입니다.  오늘\n- [미장] [월요일 1/4 장 예측] 하락 우위 — 구조적 약세 국면 · 종합점수 -36 · 신뢰도 47%\n\n## 면책\n이 글은 공개 데이터와 자동 모델로 만든 참고 자료이며 투자 권유가 아닙니다. 비트코인·금 비중은 거시 흐름에서 추론한 값입니다. © 2026 YellowScale."
  },
  "news": [
   {
@@ -567,11 +567,11 @@
   },
   {
    "source": "국장",
-   "text": "투자자 관점 — 레버리지·인버스 모두 무리하지 말고, 방향이 확인된 뒤 비중을 조절하세요. (다음 개장일 종합 판단: 코스피 중립, 확신도 49%)"
+   "text": "투자자 관점 — 레버리지·인버스 모두 무리하지 말고, 방향이 확인된 뒤 비중을 조절하세요. (다음 개장일 종합 판단: 코스피 중립, 확신도 46%)"
   },
   {
    "source": "국장",
-   "text": "2027-01-02 한국 증시 데일리 브리핑입니다. 오늘은 증시 휴장일이라 거래는 없었습니다. 오늘 수집한 증시 뉴스 16건을 종합하면, 다음 개장일 기준으로는 뚜렷한 방향이 없는 변동성이 큰 채 방향이 엇갈리는 흐름이 예상됩니다. 종합 판단을 한 줄로 옮기면 '코스피 중립·중간확신 — 고변동성 횡보 국면'입니다.  오늘"
+   "text": "2027-01-02 한국 증시 데일리 브리핑입니다. 오늘은 증시 휴장일이라 거래는 없었습니다. 오늘 수집한 증시 뉴스 17건을 종합하면, 다음 개장일 기준으로는 뚜렷한 방향이 없는 변동성이 큰 채 방향이 엇갈리는 흐름이 예상됩니다. 종합 판단을 한 줄로 옮기면 '코스피 중립·중간확신 — 고변동성 횡보 국면'입니다.  오늘"
   },
   {
    "source": "미장",
@@ -579,7 +579,7 @@
   }
  ],
  "synthesis": {
-  "headline": "4개 워처 종합 — '경기침체 위험' 국면, 교차 인사이트 2건",
+  "headline": "4개 워처 종합 — '경기침체 위험' 국면, 교차 인사이트 3건",
   "bottom_line": "개별로는 '미장 약세' 같은 신호가 두드러지지만, 종합하면 '경기침체 위험' 국면(확신 70%)입니다. 단일 시장만 보면 환율 전이·한·미 디커플링·둔화 속 금리 같은 교차 효과를 놓치기 쉬우므로, 자산배분은 종합 신호에 맞춰야 합니다.",
   "takeaways": [
    {
@@ -593,7 +593,7 @@
     "watcher": "KRW_WATCHER",
     "label_ko": "원/달러 환율",
     "present": true,
-    "standalone": "환율 중립",
+    "standalone": "원화 강세·달러 약세",
     "in_context": "원화 강세는 국장·신흥국에 우호적이며, 미장 언헤지 환차손 요인입니다."
    },
    {
@@ -613,6 +613,11 @@
   ],
   "insights": [
    {
+    "kind": "TRANSMISSION",
+    "title": "환율이 미국 매크로를 한국 자산으로 전달",
+    "detail": "달러 약세 국면: 국장·신흥국에 우호적이고, 미장 언헤지 포지션은 환차손에 노출됩니다."
+   },
+   {
     "kind": "REGIME_NUANCE",
     "title": "둔화발 금리 — '금리↑=주식↓' 단순화 금지",
     "detail": "금리 상방과 증시 약세가 동시에 나타납니다. 성장발 금리 상승이면 주식과 양립하지만, 지금은 둔화발에 가까워 미국채·현금·금 선호로 읽는 것이 정합적입니다."
@@ -620,12 +625,12 @@
    {
     "kind": "UNCERTAINTY",
     "title": "신호 엇갈림·부재 → 종합 확신 하향",
-    "detail": "전환 위험 51%, 커버리지 100%. 개별 워처가 또렷해 보여도 종합하면 확신이 제한되므로 현금·분산 비중을 키우는 것이 합리적입니다."
+    "detail": "전환 위험 50%, 커버리지 100%. 개별 워처가 또렷해 보여도 종합하면 확신이 제한되므로 현금·분산 비중을 키우는 것이 합리적입니다."
    }
   ]
  },
  "realestate": {
-  "as_of": "2027-01-02T04:58:52.670268Z",
+  "as_of": "2027-01-02T12:00:27.198445Z",
   "stance": {
    "kr_rate_env": "긴축·금리 인상 (2026년 약 2회 인상 전망)",
    "us_rate_env": "긴축·고금리",
@@ -1313,10 +1318,10 @@
   ]
  },
  "geopolitics": {
-  "as_of": "2027-01-02T04:58:52.670268Z",
+  "as_of": "2027-01-02T12:00:27.198445Z",
   "risk_level": "높음",
   "risk_rationale": "위험회피·경기/유동성 스트레스 국면 — 지정학 충격이 자산시장에 크게 전이되기 쉽습니다. 달러·금·현금 등 안전판을 의식하세요.",
-  "synthesis": "종합하면, 현재 세계 정세의 자산시장 함의는 '경기침체 위험' 국면과 결합해 지정학 위험도 '높음'로 평가됩니다. 가장 구조적인 축은 미·중 기술 패권과 중앙은행 정책 차별화이며, 단기 변동성의 방아쇠는 중동·유가와 엔 캐리입니다. 환율이 중립이라 지정학 변수는 개별 이벤트 중심으로 작용합니다. 리스크가 커지는 국면에서는 금·달러·미국채 같은 안전판과 방산·에너지 같은 사건 대응 자산이 방어력을 제공하고, 긴장이 완화되면 그간 눌렸던 한국·신흥국 위험자산의 반등 탄력이 큽니다.",
+  "synthesis": "종합하면, 현재 세계 정세의 자산시장 함의는 '경기침체 위험' 국면과 결합해 지정학 위험도 '높음'로 평가됩니다. 가장 구조적인 축은 미·중 기술 패권과 중앙은행 정책 차별화이며, 단기 변동성의 방아쇠는 중동·유가와 엔 캐리입니다. 달러 약세 흐름이라 신흥국·원화 자산엔 숨통이 트이나, 유가·중동 변수는 여전히 경계 대상입니다. 리스크가 커지는 국면에서는 금·달러·미국채 같은 안전판과 방산·에너지 같은 사건 대응 자산이 방어력을 제공하고, 긴장이 완화되면 그간 눌렸던 한국·신흥국 위험자산의 반등 탄력이 큽니다.",
   "themes": [
    {
     "title": "미·중 전략 경쟁 (반도체·기술 패권)",
@@ -1440,8 +1445,8 @@
   "headline": "세계 경제 조망 — 위험회피 우위 · 수렴(4R)",
   "overview": "네 시장(미국 금리·환율·한국 증시·미국 증시)에서 모은 정보를 데스크별로 검토하고 수석이 조율한 결과, 세계 경제는 '경기침체 위험' 국면이며 종합 위험선호는 -0.84(위험회피 우위)입니다. 섹터 데스크 4곳이 같은 방향, 1곳이 반대 의견입니다.",
   "bottom_line": "글로벌 조망을 각 시장에 되돌려 재검토하는 과정을 4라운드 거쳐 개별시장 시각과 전체 시각이 수렴했습니다(최종 -0.84). 즉 시장 간 신호가 대체로 정합적이라는 뜻입니다.",
-  "converged_risk_on": -0.8428,
-  "confidence": 0.7868499999999999,
+  "converged_risk_on": -0.8415,
+  "confidence": 0.7894399999999999,
   "converged": true,
   "iterations": 4,
   "desks": [
@@ -1461,9 +1466,9 @@
    {
     "desk": "FX",
     "label_ko": "환율·달러 데스크",
-    "lean_label": "중립",
-    "lean_score": 0.06982397317686505,
-    "conviction": 0.42987426655490363,
+    "lean_label": "원화 강세",
+    "lean_score": 0.07800586510263928,
+    "conviction": 0.4357184750733138,
     "summary": "달러 강세는 미국 자산(언헤지)엔 유리하나 한국 증시 수급엔 역풍입니다.",
     "drivers": [
      "달러 방향",
@@ -1514,8 +1519,8 @@
     "desk": "RISK",
     "label_ko": "리스크·방어 데스크",
     "lean_label": "방어 강화",
-    "lean_score": -0.9025711309620581,
-    "conviction": 0.9012855654810291,
+    "lean_score": -0.9017323577655234,
+    "conviction": 0.9008661788827618,
     "summary": "위험회피·전환위험이 높으면 금·달러·현금 등 방어자산을 키웁니다.",
     "drivers": [
      "위험회피 강도",
@@ -1537,30 +1542,30 @@
   "rounds": [
    {
     "round_no": 1,
-    "global_score": -0.7316,
+    "global_score": -0.7292,
     "global_label": "위험회피 우위",
     "delta": 1.0,
     "note": "각 데스크 원안을 신뢰도 가중 종합"
    },
    {
     "round_no": 2,
-    "global_score": -0.777,
+    "global_score": -0.775,
     "global_label": "위험회피 우위",
-    "delta": 0.0454,
+    "delta": 0.0458,
     "note": "글로벌 조망을 각 시장에 환류 — 합의 미달 시각은 비중↓, 일치 시각은 비중↑ 후 재계산"
    },
    {
     "round_no": 3,
-    "global_score": -0.8137,
+    "global_score": -0.8121,
     "global_label": "위험회피 우위",
-    "delta": 0.0368,
+    "delta": 0.0371,
     "note": "글로벌 조망을 각 시장에 환류 — 합의 미달 시각은 비중↓, 일치 시각은 비중↑ 후 재계산"
    },
    {
     "round_no": 4,
-    "global_score": -0.8428,
+    "global_score": -0.8415,
     "global_label": "위험회피 우위",
-    "delta": 0.0291,
+    "delta": 0.0294,
     "note": "글로벌 조망을 각 시장에 환류 — 합의 미달 시각은 비중↓, 일치 시각은 비중↑ 후 재계산"
    }
   ],
@@ -1600,7 +1605,7 @@
     "standalone_lean": "국장 중립",
     "notes": [
      "코스피 중립·중간확신 — 고변동성 횡보 국면",
-     "【총평】 코스피200 지수 방향 (KODEX 200 추종 기준)에 대한 오늘의 종합 판단은 '뚜렷한 방향성 부재(중립)'입니다. 분석 에이전트 21인이 5개 데스크로 나눠 검토하고 수석이 최종 조율한 결과로, 확신도는 49%(중간확신)이며 지금 장세는 변동성이 큰 채 방향이 엇갈리는 국",
+     "【총평】 코스피200 지수 방향 (KODEX 200 추종 기준)에 대한 오늘의 종합 판단은 '뚜렷한 방향성 부재(중립)'입니다. 분석 에이전트 21인이 5개 데스크로 나눠 검토하고 수석이 최종 조율한 결과로, 확신도는 46%(중간확신)이며 지금 장세는 변동성이 큰 채 방향이 엇갈리는 국",
      "리스크·레드팀 데스크"
     ],
     "endpoints": [
@@ -1625,7 +1630,7 @@
   ]
  },
  "news_brief": {
-  "as_of": "2027-01-02T04:58:52.670268Z",
+  "as_of": "2027-01-02T12:00:27.198445Z",
   "title": "MARKET WATCHER — 데일리 분석 브리프",
   "market_read": "오늘 수집한 뉴스 7건을 종합하면, 흐름의 무게중심은 '통화정책·금리'에 있습니다. 이를 시장 국면('경기침체 위험', 종합 위험회피)과 겹쳐 보면 세계 경제 조망 — 위험회피 우위 · 수렴(4R). 개별 헤드라인을 나열하기보다, 아래처럼 주제별로 묶어 '그래서 자산에 어떤 의미인지'로 재해석했습니다.",
   "themes": [
@@ -1649,8 +1654,8 @@
     "title": "증시·기업",
     "body": "2건 — 증시·실적 뉴스는 위험선호의 온도계입니다.",
     "items": [
-     "[국장] 투자자 관점 — 레버리지·인버스 모두 무리하지 말고, 방향이 확인된 뒤 비중을 조절하세요. (다음 개장일 종합 판단: 코스피 중립, 확신도 49%)",
-     "[국장] 2027-01-02 한국 증시 데일리 브리핑입니다. 오늘은 증시 휴장일이라 거래는 없었습니다. 오늘 수집한 증시 뉴스 16건을 종합하면, 다음 개장일 기준으로는 뚜렷한 방향이 없는 변동성이 큰 채 방향이 엇갈리는 흐름이 예상됩니다. 종합 판단을 한 줄로 옮기면 '코스피 중립·중간확신 — 고변동성 횡보 국면'입니다.  오늘"
+     "[국장] 투자자 관점 — 레버리지·인버스 모두 무리하지 말고, 방향이 확인된 뒤 비중을 조절하세요. (다음 개장일 종합 판단: 코스피 중립, 확신도 46%)",
+     "[국장] 2027-01-02 한국 증시 데일리 브리핑입니다. 오늘은 증시 휴장일이라 거래는 없었습니다. 오늘 수집한 증시 뉴스 17건을 종합하면, 다음 개장일 기준으로는 뚜렷한 방향이 없는 변동성이 큰 채 방향이 엇갈리는 흐름이 예상됩니다. 종합 판단을 한 줄로 옮기면 '코스피 중립·중간확신 — 고변동성 횡보 국면'입니다.  오늘"
     ]
    },
    {
