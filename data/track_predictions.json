@@ -3950,5 +3950,31 @@
    "KOREA_EQUITY": 0.15,
    "BITCOIN": 0.08
   }
+ },
+ "2027-01-03": {
+  "date": "2027-01-03",
+  "regime": "RECESSION_RISK",
+  "secondary": "HAWKISH_SLOWDOWN",
+  "confidence": 0.6993,
+  "risk_on": -0.2993,
+  "coverage": 1.0,
+  "weights": {
+   "CASH": 0.2015,
+   "US_TREASURY": 0.1899,
+   "USD": 0.1877,
+   "US_EQUITY": 0.1443,
+   "GOLD": 0.1247,
+   "KOREA_EQUITY": 0.121,
+   "BITCOIN": 0.031
+  },
+  "neutral": {
+   "CASH": 0.1,
+   "US_TREASURY": 0.12,
+   "USD": 0.1,
+   "US_EQUITY": 0.35,
+   "GOLD": 0.1,
+   "KOREA_EQUITY": 0.15,
+   "BITCOIN": 0.08
+  }
  }
 }
