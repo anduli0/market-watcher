@@ -3929,25 +3929,25 @@
   "date": "2027-01-02",
   "regime": "RECESSION_RISK",
   "secondary": "HAWKISH_SLOWDOWN",
-  "confidence": 0.6947,
-  "risk_on": -0.2771,
+  "confidence": 0.6955,
+  "risk_on": -0.2974,
   "coverage": 1.0,
   "weights": {
-   "CASH": 0.2132,
-   "US_TREASURY": 0.1883,
-   "USD": 0.1701,
-   "US_EQUITY": 0.1487,
-   "KOREA_EQUITY": 0.1241,
-   "GOLD": 0.1236,
-   "BITCOIN": 0.0321
+   "CASH": 0.1996,
+   "USD": 0.1896,
+   "US_TREASURY": 0.1894,
+   "US_EQUITY": 0.1447,
+   "GOLD": 0.1245,
+   "KOREA_EQUITY": 0.1211,
+   "BITCOIN": 0.0311
   },
   "neutral": {
    "CASH": 0.1,
-   "US_TREASURY": 0.12,
    "USD": 0.1,
+   "US_TREASURY": 0.12,
    "US_EQUITY": 0.35,
-   "KOREA_EQUITY": 0.15,
    "GOLD": 0.1,
+   "KOREA_EQUITY": 0.15,
    "BITCOIN": 0.08
   }
  }
